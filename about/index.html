@@ -1,22 +1,23 @@
 <!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About – My Budget Deal 99</title>
-  <meta name="description" content="My Budget Deal 99 ke baare me jaanein — humari Amazon affiliate policy, honest Hinglish product guides aur no fake price/rating commitment.">
+  <meta name="description" content="Learn how My Budget Deal 99 curates affiliate shopping picks across Amazon, Flipkart, Ajio, and Myntra with full disclosure and no fake prices or ratings.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://adarshchauhan095.github.io/my-budget-deal-99/about/">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <meta property="og:site_name" content="My Budget Deal 99">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About – My Budget Deal 99">
-  <meta property="og:description" content="My Budget Deal 99 ke baare me jaanein — humari Amazon affiliate policy, honest Hinglish product guides aur no fake price/rating commitment.">
+  <meta property="og:description" content="Learn how My Budget Deal 99 curates affiliate shopping picks across Amazon, Flipkart, Ajio, and Myntra with full disclosure and no fake prices or ratings.">
   <meta property="og:url" content="https://adarshchauhan095.github.io/my-budget-deal-99/about/">
+  <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="About – My Budget Deal 99">
-  <meta name="twitter:description" content="My Budget Deal 99 ke baare me jaanein — humari Amazon affiliate policy, honest Hinglish product guides aur no fake price/rating commitment.">
-  <meta name="theme-color" content="#18181b">
+  <meta name="twitter:description" content="Learn how My Budget Deal 99 curates affiliate shopping picks across Amazon, Flipkart, Ajio, and Myntra with full disclosure and no fake prices or ratings.">
+  <meta name="theme-color" content="#0f172a">
   <link rel="stylesheet" href="../assets/styles.css">
   
 </head>
@@ -24,22 +25,37 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="disclosure-bar" role="note" aria-label="Affiliate disclosure">
     <div class="container">
-      <p>#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.</p>
+      <p><span class="disclosure-tag">#ad</span>Ad — As an Amazon Associate I earn from qualifying purchases. Other links are affiliate links; we may earn a commission at no extra cost to you.</p>
     </div>
   </div>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container header-main">
       <a class="brand" href="../">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#18181b"/><path d="M18 22h28l-3 26H21l-3-26z" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/><path d="M24 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="36" r="4.5" fill="#f59e0b"/></svg>
-        <span>My Budget Deal 99</span>
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mbd-logo-g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#mbd-logo-g)" stroke="#f59e0b" stroke-width="2"/><path d="M17 22h30l-3.2 26H20.2L17 22z" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/><path d="M24 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="35.5" r="4.5" fill="#f59e0b"/></svg>
+        <span class="brand-text">
+          <span class="brand-name">My Budget Deal 99</span>
+          <span class="brand-sub">Curated Multi-Store Picks</span>
+        </span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+      <form id="header-search-form" class="header-search" role="search" data-home-url="../">
+        <label class="sr-only" for="product-search">Search products, brands, or stores</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="product-search" class="header-search-input" type="search" placeholder="Search brands, products, categories, or stores..." autocomplete="off">
+        <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+      </form>
+      <button class="nav-toggle" type="button" aria-label="Toggle store links" aria-expanded="false" aria-controls="header-stores">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="../">All Deals</a><a href="../category/kitchen/">Kitchen</a><a href="../category/home/">Home</a><a href="../about/" aria-current="page">About</a><a href="../contact/">Contact</a>
+      <nav id="header-stores" class="header-stores" aria-label="Store links">
+        <a href="../" data-header-store="all">All</a>
+        <a href="../?store=amazon" data-header-store="amazon">Amazon</a><a href="../?store=flipkart" data-header-store="flipkart">Flipkart</a><a href="../?store=ajio" data-header-store="ajio">Ajio</a><a href="../?store=myntra" data-header-store="myntra">Myntra</a>
       </nav>
     </div>
+    <nav class="subnav" aria-label="Categories">
+      <div class="container subnav-inner">
+        <a href="../">All Deals</a><a href="../category/fashion/">Fashion</a><a href="../category/footwear/">Footwear</a><a href="../category/watches-sunglasses/">Watches &amp; Sunglasses</a><a href="../category/bags/">Bags</a><a href="../category/beauty/">Beauty</a><a href="../category/home-kitchen/">Home &amp; Kitchen</a><span class="subnav-spacer" aria-hidden="true"></span><a href="../about/" aria-current="page">About</a><a href="../contact/">Contact</a>
+      </div>
+    </nav>
   </header>
 
   <main id="main-content">
@@ -51,26 +67,27 @@
       <span>About</span>
     </nav>
     <h1>About My Budget Deal 99</h1>
-    <p>Instagram Reels aur YouTube Shorts ke saath ab seedhi Google search-friendly deals guide — taaki aapko kharidne se pehle sahi jaankari mile.</p>
+    <p>A clean, straightforward shopping guide featuring curated picks from Amazon, Flipkart, Ajio, and Myntra.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="prose-card">
-      <h2>Hum Kya Karte Hain?</h2>
-      <p><strong>My Budget Deal 99</strong> par hum roz ke kaam aane wale useful Amazon products ko simple Hindi + English (Hinglish) me samjhate hain — unke fayde, kiske liye sahi hain, kaise use karein, aur order karne se pehle Amazon par kya check karna chahiye.</p>
+      <h2>What We Do</h2>
+      <p><strong>My Budget Deal 99</strong> brings together 53 practical everyday products across fashion, footwear, watches, sunglasses, bags, beauty, and home &amp; kitchen. Each listing links directly to the official retailer so you can inspect current pricing, variants, and verified buyer feedback in one place.</p>
 
-      <h2>Hamari Imandari Ki Policy</h2>
+      <h2>Our Transparency Standards</h2>
       <ul>
-        <li><strong>Fixed price nahi likhte:</strong> Amazon par price, coupon aur bank offers badalte rehte hain, isliye galat ya purana price dikhane ke bajay hum hamesha Amazon par check karne ko kehte hain.</li>
-        <li><strong>Fake rating ya review nahi:</strong> Hum koi bhi nakli star rating ya fake customer review nahi lagate.</li>
-        <li><strong>Sirf asli listed products:</strong> Yahan sirf wahi products add hote hain jinka official Amazon affiliate link available hai. Khaali categories ke liye fake "coming soon" pages nahi banate.</li>
+        <li><strong>No hardcoded prices:</strong> Online prices and promotions change frequently across retailers. We never list fixed or outdated prices — always check the live price on the store page.</li>
+        <li><strong>No fake ratings or discounts:</strong> We do not publish invented star ratings, review counts, or discount percentages.</li>
+        <li><strong>No hotlinked product images:</strong> Clean category placeholder artwork keeps pages fast and respects retailer image policies.</li>
+        <li><strong>Honest category pages:</strong> Category pages are generated strictly from active products listed in our catalog.</li>
       </ul>
 
-      <h2>Amazon Affiliate Disclosure</h2>
-      <p>#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.</p>
-      <p>Jab aap hamare Amazon affiliate link par click karke kuch kharidte hain, to hume Amazon ki taraf se chhota commission mil sakta hai — isse aapke product price par koi extra charge nahi lagta.</p>
+      <h2>Affiliate Disclosure</h2>
+      <p>Ad — As an Amazon Associate I earn from qualifying purchases. Other links are affiliate links; we may earn a commission at no extra cost to you.</p>
+      <p>Clicking a deal link and completing a qualifying purchase may earn us a small commission from the retailer or affiliate network at zero additional cost to you.</p>
     </div>
   </div>
 </section>
@@ -81,18 +98,31 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">My Budget Deal 99</div>
-          <p class="footer-text">Roz ke kaam ke useful Amazon products — seedhi jaankari, bina fake price aur bina fake rating ke.</p>
+          <p class="footer-text">Curated fashion, footwear, watches, sunglasses, bags, beauty, and home essentials across Amazon, Flipkart, Ajio, and Myntra. No hardcoded prices or fake ratings.</p>
+        </div>
+        <div>
+          <h3>Stores</h3>
+          <ul class="footer-links">
+            <li><a href="../">All Stores</a></li>
+            <li><a href="../?store=amazon">Amazon Deals</a></li>
+<li><a href="../?store=flipkart">Flipkart Deals</a></li>
+<li><a href="../?store=ajio">Ajio Deals</a></li>
+<li><a href="../?store=myntra">Myntra Deals</a></li>
+          </ul>
         </div>
         <div>
           <h3>Categories</h3>
           <ul class="footer-links">
-            <li><a href="../">All Deals</a></li>
-            <li><a href="../category/kitchen/">Kitchen</a></li>
-<li><a href="../category/home/">Home</a></li>
+            <li><a href="../category/fashion/">Fashion</a></li>
+<li><a href="../category/footwear/">Footwear</a></li>
+<li><a href="../category/watches-sunglasses/">Watches &amp; Sunglasses</a></li>
+<li><a href="../category/bags/">Bags</a></li>
+<li><a href="../category/beauty/">Beauty</a></li>
+<li><a href="../category/home-kitchen/">Home &amp; Kitchen</a></li>
           </ul>
         </div>
         <div>
-          <h3>Info</h3>
+          <h3>Company</h3>
           <ul class="footer-links">
             <li><a href="../about/">About</a></li>
             <li><a href="../privacy/">Privacy Policy</a></li>
@@ -109,8 +139,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p class="footer-disclosure">#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.</p>
-        <p>&copy; 2026 My Budget Deal 99. Product names aur trademarks unke respective owners ke hain.</p>
+        <p class="footer-disclosure">Ad — As an Amazon Associate I earn from qualifying purchases. Other links are affiliate links; we may earn a commission at no extra cost to you.</p>
+        <p>&copy; 2026 My Budget Deal 99. All product names, brands, and trademarks belong to their respective owners.</p>
       </div>
     </div>
   </footer>

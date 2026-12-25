@@ -1,16 +1,12 @@
 #!/usr/bin/env python3
-"""Static site generator for My Budget Deal 99.
+"""Static e-commerce site generator for My Budget Deal 99.
 
-Zero external dependencies. Reads data/products.json and generates:
-- index.html
-- products/<slug>/index.html
-- category/<categorySlug>/index.html (only for non-empty categories)
-- about/index.html
-- privacy/index.html
-- contact/index.html
-- 404.html
-- sitemap.xml
-- robots.txt
+Zero external dependencies. Reads data/products.json (single source of truth) and generates:
+- index.html (storefront with live search, store filter, category chips, sort)
+- category/<categorySlug>/index.html (active categories with store filter, search, sort)
+- products/<slug>/index.html (SEO product pages without prices or fake ratings)
+- about/index.html, privacy/index.html, contact/index.html, 404.html
+- sitemap.xml, robots.txt
 """
 
 from __future__ import annotations
@@ -27,15 +23,18 @@ SITE_SUBPATH = "/my-budget-deal-99"
 
 ICON_LOGO = (
     '<svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">'
-    '<rect width="64" height="64" rx="14" fill="#18181b"/>'
-    '<path d="M18 22h28l-3 26H21l-3-26z" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/>'
+    '<defs><linearGradient id="mbd-logo-g" x1="0%" y1="0%" x2="100%" y2="100%">'
+    '<stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/>'
+    "</linearGradient></defs>"
+    '<rect width="64" height="64" rx="14" fill="url(#mbd-logo-g)" stroke="#f59e0b" stroke-width="2"/>'
+    '<path d="M17 22h30l-3.2 26H20.2L17 22z" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/>'
     '<path d="M24 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>'
-    '<circle cx="32" cy="36" r="4.5" fill="#f59e0b"/>'
+    '<circle cx="32" cy="35.5" r="4.5" fill="#f59e0b"/>'
     "</svg>"
 )
 
 ICON_SEARCH = (
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" '
     'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
     '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>'
 )
@@ -53,26 +52,81 @@ ICON_EXTERNAL = (
     '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>'
 )
 
-ICON_KITCHEN = (
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
-    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-    '<path d="M7 9h10l-1 9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2L7 9Z"/>'
-    '<path d="M6 9h12"/><path d="M9 5h6l1 4H8l1-4Z"/><path d="M12 12v4"/></svg>'
-)
-
-ICON_HOME = (
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
-    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-    '<path d="M4 13v-2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/>'
-    '<path d="M2 13a2 2 0 0 1 2 2v3h16v-3a2 2 0 1 1 4 0v2"/>'
-    '<path d="M5 18v2M19 18v2"/><path d="M7 13h10"/></svg>'
-)
-
 ICON_TAG = (
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
     'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
     '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8Z"/>'
     '<circle cx="7.5" cy="7.5" r="1.5"/></svg>'
+)
+
+ICON_SHIELD = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>'
+)
+
+ICON_STORE = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9"/>'
+    '<path d="M9 21v-6h6v6"/></svg>'
+)
+
+# Clean emoji-free category SVGs
+ICON_FASHION = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M20.4 5.5 16 3l-4 3-4-3-4.4 2.5L2 9.5l3.5 1.8V21h13v-9.7L22 9.5l-1.6-4Z"/>'
+    '<path d="M9 3a3 3 0 0 0 6 0"/></svg>'
+)
+
+ICON_FOOTWEAR = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M3 16.5V12l4-1 3 3h5l4 1.5c1.2.4 2 1.5 2 2.8V19H3v-2.5Z"/>'
+    '<path d="M3 19h18M9 14l1.5-2M12.5 14l1.5-2"/></svg>'
+)
+
+ICON_WATCH = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<circle cx="12" cy="12" r="6"/><path d="M12 9v3l2 1.2"/>'
+    '<path d="M9.5 6.3 10 2h4l.5 4.3M9.5 17.7 10 22h4l.5-4.3"/></svg>'
+)
+
+ICON_SUNGLASSES = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M3 10h18"/><path d="M4 10l1 5a3 3 0 0 0 6 0l1-5"/>'
+    '<path d="M12 10l1 5a3 3 0 0 0 6 0l1-5"/><path d="M3 10 5 6h2M21 10l-2-4h-2"/></svg>'
+)
+
+ICON_BAG = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M6 8h12l1.2 12H4.8L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
+    '<path d="M9.5 12h5"/></svg>'
+)
+
+ICON_BEAUTY = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M12 2.5s6 6.7 6 11a6 6 0 1 1-12 0c0-4.3 6-11 6-11Z"/>'
+    '<path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg>'
+)
+
+ICON_HOME_KITCHEN = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/>'
+    '<path d="M9.5 20v-6h5v6"/></svg>'
+)
+
+ICON_KITCHEN = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M7 9h10l-1 9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2L7 9Z"/>'
+    '<path d="M6 9h12"/><path d="M9 5h6l1 4H8l1-4Z"/><path d="M12 12v4"/></svg>'
 )
 
 ICON_IG = (
@@ -100,19 +154,42 @@ def e(text: str) -> str:
 
 
 def cat_visual_class(slug: str) -> str:
-    if slug == "kitchen":
-        return "kitchen"
-    if slug == "home":
-        return "home"
-    return "other"
+    allowed = {"fashion", "footwear", "watches-sunglasses", "bags", "beauty", "home-kitchen"}
+    return slug if slug in allowed else "fashion"
+
+
+def product_icon(product: dict) -> str:
+    sub = (product.get("subCategory") or "").lower()
+    cat = (product.get("categorySlug") or "").lower()
+    if "sunglass" in sub:
+        return ICON_SUNGLASSES
+    if "watch" in sub:
+        return ICON_WATCH
+    if "kitchen" in sub or "chopper" in product.get("name", "").lower():
+        return ICON_KITCHEN
+    if cat == "footwear":
+        return ICON_FOOTWEAR
+    if cat == "bags":
+        return ICON_BAG
+    if cat == "beauty":
+        return ICON_BEAUTY
+    if cat == "home-kitchen":
+        return ICON_HOME_KITCHEN
+    if cat == "watches-sunglasses":
+        return ICON_WATCH
+    return ICON_FASHION
 
 
 def cat_icon(slug: str) -> str:
-    if slug == "kitchen":
-        return ICON_KITCHEN
-    if slug == "home":
-        return ICON_HOME
-    return ICON_TAG
+    mapping = {
+        "fashion": ICON_FASHION,
+        "footwear": ICON_FOOTWEAR,
+        "watches-sunglasses": ICON_WATCH,
+        "bags": ICON_BAG,
+        "beauty": ICON_BEAUTY,
+        "home-kitchen": ICON_HOME_KITCHEN,
+    }
+    return mapping.get(slug, ICON_TAG)
 
 
 def write_file(path: Path, content: str) -> None:
@@ -139,35 +216,41 @@ def render_shell(
     extra_head: str = "",
     robots: str = "index, follow",
 ) -> str:
-    canonical_url = site["baseUrl"].rstrip("/") + canonical_path
+    base_url = site["baseUrl"].rstrip("/")
+    canonical_url = base_url + canonical_path
     disclosure = e(site["disclosure"])
     site_name = e(site["name"])
+    home_href = prefix if prefix else "./"
+    socials = site["socials"]
+    stores = site["stores"]
 
-    nav_items = [
-        ("home", "All Deals", f"{prefix}"),
+    store_links = "".join(
+        f'<a href="{e(home_href)}?store={e(st["slug"])}" data-header-store="{e(st["slug"])}">{e(st["name"])}</a>'
+        for st in stores
+    )
+
+    subnav_links = [
+        f'<a href="{e(home_href)}"' + (' aria-current="page"' if active_nav == "home" else "") + ">All Deals</a>"
     ]
     for cat in active_categories:
-        nav_items.append((f"cat:{cat['slug']}", cat["name"], f"{prefix}category/{cat['slug']}/"))
-    nav_items.append(("about", "About", f"{prefix}about/"))
-    nav_items.append(("contact", "Contact", f"{prefix}contact/"))
-
-    nav_links = []
-    for key, label, href in nav_items:
-        current = ' aria-current="page"' if key == active_nav else ""
-        # prefix "" for root homepage link should be "./"
-        safe_href = href if href else "./"
-        nav_links.append(f'<a href="{e(safe_href)}"{current}>{e(label)}</a>')
+        current = ' aria-current="page"' if active_nav == f"cat:{cat['slug']}" else ""
+        subnav_links.append(f'<a href="{e(prefix)}category/{e(cat["slug"])}/"{current}>{e(cat["name"])}</a>')
+    subnav_links.append('<span class="subnav-spacer" aria-hidden="true"></span>')
+    for key, label in (("about", "About"), ("contact", "Contact")):
+        current = ' aria-current="page"' if active_nav == key else ""
+        subnav_links.append(f'<a href="{e(prefix)}{key}/"{current}>{label}</a>')
 
     footer_cat_links = "\n".join(
         f'<li><a href="{e(prefix)}category/{e(cat["slug"])}/">{e(cat["name"])}</a></li>'
         for cat in active_categories
     )
-
-    home_href = prefix if prefix else "./"
-    socials = site["socials"]
+    footer_store_links = "\n".join(
+        f'<li><a href="{e(home_href)}?store={e(st["slug"])}">{e(st["name"])} Deals</a></li>'
+        for st in stores
+    )
 
     return f"""<!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -181,10 +264,11 @@ def render_shell(
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(description)}">
   <meta property="og:url" content="{e(canonical_url)}">
+  <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(description)}">
-  <meta name="theme-color" content="#18181b">
+  <meta name="theme-color" content="#0f172a">
   <link rel="stylesheet" href="{e(prefix)}assets/styles.css">
   {extra_head}
 </head>
@@ -192,22 +276,37 @@ def render_shell(
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="disclosure-bar" role="note" aria-label="Affiliate disclosure">
     <div class="container">
-      <p>{disclosure}</p>
+      <p><span class="disclosure-tag">#ad</span>{disclosure}</p>
     </div>
   </div>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container header-main">
       <a class="brand" href="{e(home_href)}">
         {ICON_LOGO}
-        <span>{site_name}</span>
+        <span class="brand-text">
+          <span class="brand-name">{site_name}</span>
+          <span class="brand-sub">Curated Multi-Store Picks</span>
+        </span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+      <form id="header-search-form" class="header-search" role="search" data-home-url="{e(home_href)}">
+        <label class="sr-only" for="product-search">Search products, brands, or stores</label>
+        {ICON_SEARCH}
+        <input id="product-search" class="header-search-input" type="search" placeholder="Search brands, products, categories, or stores..." autocomplete="off">
+        <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+      </form>
+      <button class="nav-toggle" type="button" aria-label="Toggle store links" aria-expanded="false" aria-controls="header-stores">
         {ICON_MENU}
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        {"".join(nav_links)}
+      <nav id="header-stores" class="header-stores" aria-label="Store links">
+        <a href="{e(home_href)}" data-header-store="all">All</a>
+        {store_links}
       </nav>
     </div>
+    <nav class="subnav" aria-label="Categories">
+      <div class="container subnav-inner">
+        {"".join(subnav_links)}
+      </div>
+    </nav>
   </header>
 
   <main id="main-content">
@@ -219,17 +318,23 @@ def render_shell(
       <div class="footer-grid">
         <div>
           <div class="footer-brand">{site_name}</div>
-          <p class="footer-text">Roz ke kaam ke useful Amazon products — seedhi jaankari, bina fake price aur bina fake rating ke.</p>
+          <p class="footer-text">Curated fashion, footwear, watches, sunglasses, bags, beauty, and home essentials across Amazon, Flipkart, Ajio, and Myntra. No hardcoded prices or fake ratings.</p>
+        </div>
+        <div>
+          <h3>Stores</h3>
+          <ul class="footer-links">
+            <li><a href="{e(home_href)}">All Stores</a></li>
+            {footer_store_links}
+          </ul>
         </div>
         <div>
           <h3>Categories</h3>
           <ul class="footer-links">
-            <li><a href="{e(home_href)}">All Deals</a></li>
             {footer_cat_links}
           </ul>
         </div>
         <div>
-          <h3>Info</h3>
+          <h3>Company</h3>
           <ul class="footer-links">
             <li><a href="{e(prefix)}about/">About</a></li>
             <li><a href="{e(prefix)}privacy/">Privacy Policy</a></li>
@@ -247,7 +352,7 @@ def render_shell(
       </div>
       <div class="footer-bottom">
         <p class="footer-disclosure">{disclosure}</p>
-        <p>&copy; {date.today().year} {site_name}. Product names aur trademarks unke respective owners ke hain.</p>
+        <p>&copy; {date.today().year} {site_name}. All product names, brands, and trademarks belong to their respective owners.</p>
       </div>
     </div>
   </footer>
@@ -260,110 +365,219 @@ def render_shell(
 def render_product_card(product: dict, prefix: str) -> str:
     slug = product["slug"]
     cat_slug = product["categorySlug"]
+    store_slug = product["storeSlug"]
+    store_name = product["store"]
     vclass = cat_visual_class(cat_slug)
     detail_url = f"{prefix}products/{slug}/"
     cat_url = f"{prefix}category/{cat_slug}/"
+    sub_tag = product.get("subCategory") or product["category"]
     search_blob = " ".join(
         [
             product["name"],
             product["brand"],
             product["category"],
-            product["shortBenefit"],
+            sub_tag,
+            store_name,
             product.get("searchKeywords", ""),
         ]
     ).lower()
 
-    return f"""<article class="product-card" data-product-card data-category="{e(cat_slug)}" data-search="{e(search_blob)}">
-  <a class="card-visual card-visual--{vclass}" href="{e(detail_url)}" aria-label="{e(product['name'])} details dekhein">
-    <span class="card-icon">{cat_icon(cat_slug)}</span>
-    <span class="card-tag">{e(product.get('cardTag', product['category']))}</span>
+    return f"""<article class="product-card" data-product-card data-category="{e(cat_slug)}" data-store="{e(store_slug)}" data-name="{e(product['name'].lower())}" data-brand="{e(product['brand'].lower())}" data-search="{e(search_blob)}">
+  <a class="card-visual card-visual--{vclass}" href="{e(detail_url)}" aria-label="View details for {e(product['name'])}">
+    <span class="card-visual-top">
+      <span class="store-badge store-badge--{e(store_slug)}">{e(store_name)}</span>
+      <span class="subcat-tag">{e(sub_tag)}</span>
+    </span>
+    <span class="card-icon">{product_icon(product)}</span>
+    <span class="card-brand-watermark">{e(product['brand'])}</span>
   </a>
   <div class="card-body">
-    <a class="badge badge--{vclass}" href="{e(cat_url)}">{e(product['category'])}</a>
-    <h3 class="card-title"><a href="{e(detail_url)}">{e(product['name'])}</a></h3>
-    <p class="card-benefit">{e(product['shortBenefit'])}</p>
-    <div class="card-actions">
-      <a class="btn btn-amazon" href="{e(product['affiliateUrl'])}" target="_blank" rel="nofollow sponsored noopener">
-        <span>Amazon par dekho</span>{ICON_EXTERNAL}
-      </a>
-      <a class="btn btn-secondary" href="{e(detail_url)}">Details aur FAQ dekhein</a>
-      <p class="ad-note">#ad • Price &amp; availability Amazon par check karein.</p>
+    <div class="card-meta-row">
+      <span class="card-brand">{e(product['brand'])}</span>
+      <a class="cat-badge" href="{e(cat_url)}">{e(product['category'])}</a>
     </div>
+    <h3 class="card-title"><a href="{e(detail_url)}">{e(product['name'])}</a></h3>
+    <p class="card-price-note">{ICON_TAG}<span>Check price on {e(store_name)}</span></p>
+    <div class="card-actions">
+      <a class="btn btn-primary" href="{e(product['affiliateUrl'])}" target="_blank" rel="nofollow sponsored noopener">
+        <span>View Deal</span>{ICON_EXTERNAL}
+      </a>
+      <a class="btn btn-secondary" href="{e(detail_url)}">Details</a>
+    </div>
+    <p class="card-ad-line">#ad &middot; Affiliate link</p>
   </div>
 </article>"""
 
 
 def build_homepage(site: dict, products: list[dict], active_categories: list[dict]) -> str:
-    counts: dict[str, int] = {}
+    base_url = site["baseUrl"].rstrip("/")
+    cat_counts: dict[str, int] = {}
+    store_counts: dict[str, int] = {}
     for p in products:
-        counts[p["categorySlug"]] = counts.get(p["categorySlug"], 0) + 1
+        cat_counts[p["categorySlug"]] = cat_counts.get(p["categorySlug"], 0) + 1
+        store_counts[p["storeSlug"]] = store_counts.get(p["storeSlug"], 0) + 1
 
-    chips = [
-        f'<button type="button" class="chip active" aria-pressed="true" data-filter-chip="all">All <span class="chip-count">({len(products)})</span></button>'
+    cat_tiles_html = "\n".join(
+        f"""<a class="cat-tile" href="category/{e(cat['slug'])}/">
+  <span class="cat-tile-ico card-visual--{cat_visual_class(cat['slug'])}">{cat_icon(cat['slug'])}</span>
+  <strong>{e(cat['name'])}</strong>
+  <span>{cat_counts[cat['slug']]} {("item" if cat_counts[cat['slug']] == 1 else "items")}</span>
+</a>"""
+        for cat in active_categories
+    )
+
+    store_chips = [
+        f'<button type="button" class="store-chip active" aria-pressed="true" data-filter-store="all"><span class="store-dot store-dot--all"></span>All <span class="chip-count">({len(products)})</span></button>'
     ]
-    for cat in site["allCategories"]:
-        c = counts.get(cat["slug"], 0)
-        count_html = f' <span class="chip-count">({c})</span>' if c > 0 else ""
-        chips.append(
-            f'<button type="button" class="chip" aria-pressed="false" data-filter-chip="{e(cat["slug"])}">{e(cat["name"])}{count_html}</button>'
+    for st in site["stores"]:
+        cnt = store_counts.get(st["slug"], 0)
+        store_chips.append(
+            f'<button type="button" class="store-chip" aria-pressed="false" data-filter-store="{e(st["slug"])}">'
+            f'<span class="store-dot store-dot--{e(st["slug"])}"></span>{e(st["name"])} <span class="chip-count">({cnt})</span></button>'
         )
+
+    cat_chips = [
+        f'<button type="button" class="chip active" aria-pressed="true" data-filter-category="all">All Categories <span class="chip-count">({len(products)})</span></button>'
+    ]
+    for cat in active_categories:
+        cnt = cat_counts.get(cat["slug"], 0)
+        cat_chips.append(
+            f'<button type="button" class="chip" aria-pressed="false" data-filter-category="{e(cat["slug"])}">{e(cat["name"])} <span class="chip-count">({cnt})</span></button>'
+        )
+
+    hero_store_pills = "".join(
+        f'<a class="hero-store-pill" href="?store={e(st["slug"])}">{e(st["name"])} &middot; {store_counts.get(st["slug"], 0)}</a>'
+        for st in site["stores"]
+    )
 
     cards_html = "\n".join(render_product_card(p, "") for p in products)
 
-    schema = json_ld_script(
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": site["name"],
-            "url": site["baseUrl"].rstrip("/") + "/",
-            "description": "Useful Amazon kitchen aur home deals — honest Hindi+English guide bina fake price aur bina fake rating ke.",
-        }
-    )
+    website_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": site["name"],
+        "url": base_url + "/",
+        "description": "Curated shopping picks across Amazon, Flipkart, Ajio, and Myntra with live prices checked directly on each retailer.",
+    }
+    item_list_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": f"{site['name']} Curated Deals",
+        "numberOfItems": len(products),
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "name": p["name"],
+                "url": f"{base_url}/products/{p['slug']}/",
+            }
+            for idx, p in enumerate(products, start=1)
+        ],
+    }
+    extra_head = json_ld_script(website_ld) + "\n  " + json_ld_script(item_list_ld)
 
     body = f"""<section class="hero">
-  <div class="container hero-inner">
-    <span class="eyebrow">My Budget Deal 99</span>
-    <h1>Kaam Ke Amazon Deals, Seedhi Hindi + English Guide</h1>
-    <p class="hero-lead">Pyaaz kaatne ki machine se lekar sofa cover waterproof options tak — har product ki saaf detail, fayde aur FAQ. Price aur stock hamesha Amazon par check karein.</p>
-    <div class="search-box" role="search">
-      <label class="sr-only" for="product-search">Products search karein</label>
-      {ICON_SEARCH}
-      <input id="product-search" class="search-input" type="search" placeholder="Search: chopper, sofa cover, pet cover..." autocomplete="off">
-      <button id="search-clear" class="search-clear" type="button" aria-label="Search clear karein">&times;</button>
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-eyebrow">Multi-Store Curated Deals</span>
+      <h1>Discover Everyday Essentials Across Top Indian Stores</h1>
+      <p class="hero-lead">Browse {len(products)} handpicked products across fashion, footwear, watches, sunglasses, bags, beauty, and home &amp; kitchen. Every link goes straight to the official retailer so you always see the live price, size, and availability.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#catalog">Browse All {len(products)} Picks</a>
+        <a class="btn btn-outline-light btn-lg" href="category/fashion/">Explore Fashion</a>
+      </div>
     </div>
-    <div class="chip-row" role="group" aria-label="Category filters">
-      {"".join(chips)}
+    <div class="hero-panel" aria-label="Catalog summary">
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>{len(products)}</strong>
+          <span>Products</span>
+        </div>
+        <div class="hero-stat">
+          <strong>{len(site['stores'])}</strong>
+          <span>Stores</span>
+        </div>
+        <div class="hero-stat">
+          <strong>{len(active_categories)}</strong>
+          <span>Categories</span>
+        </div>
+      </div>
+      <div class="hero-store-pills">
+        {hero_store_pills}
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section id="catalog" class="catalog-section">
   <div class="container">
-    <div class="section-head">
-      <h2>Curated Products</h2>
-      <p id="result-count" class="result-count">{len(products)} products</p>
-    </div>
-    <div class="product-grid">
-      {cards_html}
-    </div>
-    <div id="empty-state" class="empty-state" hidden>
-      <h3 id="empty-title">Is category me abhi koi product listed nahi hai</h3>
-      <p id="empty-text">Abhi sirf verified active deals hi dikhai ja rahi hain.</p>
-      <button id="reset-filters" type="button" class="btn btn-secondary">Sabhi Products Dekhein</button>
+    <div class="cat-tiles" aria-label="Shop by category">
+      {cat_tiles_html}
     </div>
 
-    <div class="trust-grid" aria-label="Hamari policy">
+    <div class="filter-panel" aria-label="Filter deals">
+      <div class="filter-row">
+        <div class="filter-group" role="group" aria-label="Store filter">
+          <span class="filter-label">Store</span>
+          {"".join(store_chips)}
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group" role="group" aria-label="Category filter">
+          <span class="filter-label">Category</span>
+          {"".join(cat_chips)}
+        </div>
+      </div>
+    </div>
+
+    <div class="catalog-head">
+      <div class="catalog-head-left">
+        <h2>All Curated Deals</h2>
+        <p id="result-count" class="result-count">Showing {len(products)} of {len(products)} products</p>
+      </div>
+      <div class="sort-wrap">
+        <label for="sort-select">Sort by</label>
+        <select id="sort-select" class="sort-select">
+          <option value="featured">Featured</option>
+          <option value="name-asc">Name: A to Z</option>
+          <option value="name-desc">Name: Z to A</option>
+          <option value="store">Store</option>
+          <option value="brand">Brand: A to Z</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="product-grid" class="product-grid">
+      {cards_html}
+    </div>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <h3 id="empty-title">No matching products found</h3>
+      <p id="empty-text">Try clearing your search or resetting filters.</p>
+      <button id="reset-filters" type="button" class="btn btn-dark">Reset All Filters</button>
+    </div>
+
+    <div class="trust-grid" aria-label="Our editorial policy">
       <div class="trust-card">
-        <h3>Koi Fixed Price Nahi</h3>
-        <p>Amazon par price aur offers roz badalte hain, isliye yahan purana ya galat price nahi likha jata.</p>
+        <span class="trust-ico">{ICON_TAG}</span>
+        <div>
+          <h3>No Hardcoded Prices</h3>
+          <p>Prices and offers change constantly across stores, so we always direct you to check the live price on the retailer page.</p>
+        </div>
       </div>
       <div class="trust-card">
-        <h3>Koi Fake Rating Nahi</h3>
-        <p>Asli buyer reviews aur star ratings seedha Amazon product page par hi dekhein.</p>
+        <span class="trust-ico">{ICON_SHIELD}</span>
+        <div>
+          <h3>No Fake Ratings or Reviews</h3>
+          <p>We never publish made-up star ratings, discount claims, or fake testimonials. Read verified buyer reviews directly on each store.</p>
+        </div>
       </div>
       <div class="trust-card">
-        <h3>Seedhe Official Links</h3>
-        <p>Har 'Amazon par dekho' button seedha official Amazon affiliate link par khulta hai.</p>
+        <span class="trust-ico">{ICON_STORE}</span>
+        <div>
+          <h3>Direct Affiliate Links</h3>
+          <p>Every View Deal button opens an official affiliate link for Amazon, Flipkart, Ajio, or Myntra at no extra cost to you.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -372,13 +586,13 @@ def build_homepage(site: dict, products: list[dict], active_categories: list[dic
     return render_shell(
         site=site,
         active_categories=active_categories,
-        title="My Budget Deal 99 – Useful Kitchen & Home Amazon Deals India",
-        description="My Budget Deal 99 par useful Amazon kitchen aur home products ki saaf Hinglish guide — electric chopper, waterproof sofa cover, recliner pet cover aur FAQ. Price Amazon par check karein.",
+        title="My Budget Deal 99 – Curated Deals Across Amazon, Flipkart, Ajio & Myntra",
+        description=f"Browse {len(products)} curated picks across fashion, footwear, watches, sunglasses, bags, beauty, and home & kitchen from Amazon, Flipkart, Ajio, and Myntra. Check live prices directly on each store.",
         canonical_path="/",
         prefix="",
         body_html=body,
         active_nav="home",
-        extra_head=schema,
+        extra_head=extra_head,
     )
 
 
@@ -389,19 +603,57 @@ def build_category_page(
     active_categories: list[dict],
 ) -> str:
     prefix = "../../"
-    cards_html = "\n".join(render_product_card(p, prefix) for p in cat_products)
+    base_url = site["baseUrl"].rstrip("/")
     canonical_path = f"/category/{category['slug']}/"
 
-    breadcrumbs_ld = json_ld_script(
-        {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": site["name"], "item": site["baseUrl"].rstrip("/") + "/"},
-                {"@type": "ListItem", "position": 2, "name": category["name"], "item": site["baseUrl"].rstrip("/") + canonical_path},
-            ],
-        }
-    )
+    store_counts: dict[str, int] = {}
+    for p in cat_products:
+        store_counts[p["storeSlug"]] = store_counts.get(p["storeSlug"], 0) + 1
+
+    store_chips = [
+        f'<button type="button" class="store-chip active" aria-pressed="true" data-filter-store="all"><span class="store-dot store-dot--all"></span>All <span class="chip-count">({len(cat_products)})</span></button>'
+    ]
+    for st in site["stores"]:
+        cnt = store_counts.get(st["slug"], 0)
+        if cnt > 0:
+            store_chips.append(
+                f'<button type="button" class="store-chip" aria-pressed="false" data-filter-store="{e(st["slug"])}">'
+                f'<span class="store-dot store-dot--{e(st["slug"])}"></span>{e(st["name"])} <span class="chip-count">({cnt})</span></button>'
+            )
+
+    cards_html = "\n".join(render_product_card(p, prefix) for p in cat_products)
+
+    collection_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": f"{category['name']} – {site['name']}",
+        "description": category["description"],
+        "url": base_url + canonical_path,
+    }
+    item_list_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": f"{category['name']} Products",
+        "numberOfItems": len(cat_products),
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "name": p["name"],
+                "url": f"{base_url}/products/{p['slug']}/",
+            }
+            for idx, p in enumerate(cat_products, start=1)
+        ],
+    }
+    breadcrumb_ld = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": site["name"], "item": base_url + "/"},
+            {"@type": "ListItem", "position": 2, "name": category["name"], "item": base_url + canonical_path},
+        ],
+    }
+    extra_head = json_ld_script(collection_ld) + "\n  " + json_ld_script(item_list_ld) + "\n  " + json_ld_script(breadcrumb_ld)
 
     body = f"""<section class="page-hero">
   <div class="container">
@@ -410,19 +662,47 @@ def build_category_page(
       <span aria-hidden="true">/</span>
       <span>{e(category['name'])}</span>
     </nav>
-    <h1>{e(category['name'])} Deals</h1>
+    <h1>{e(category['name'])}</h1>
     <p>{e(category['description'])}</p>
   </div>
 </section>
 
-<section class="section">
+<section class="catalog-section">
   <div class="container">
-    <div class="section-head">
-      <h2>{e(category['name'])} Products</h2>
-      <p class="result-count">{len(cat_products)} {("product" if len(cat_products) == 1 else "products")}</p>
+    <div class="filter-panel">
+      <div class="filter-row">
+        <div class="filter-group" role="group" aria-label="Store filter">
+          <span class="filter-label">Store</span>
+          {"".join(store_chips)}
+        </div>
+        <div class="sort-wrap">
+          <label for="sort-select">Sort by</label>
+          <select id="sort-select" class="sort-select">
+            <option value="featured">Featured</option>
+            <option value="name-asc">Name: A to Z</option>
+            <option value="name-desc">Name: Z to A</option>
+            <option value="store">Store</option>
+            <option value="brand">Brand: A to Z</option>
+          </select>
+        </div>
+      </div>
     </div>
-    <div class="product-grid">
+
+    <div class="catalog-head">
+      <div class="catalog-head-left">
+        <h2>{e(category['name'])} Picks</h2>
+        <p id="result-count" class="result-count">Showing {len(cat_products)} of {len(cat_products)} products</p>
+      </div>
+    </div>
+
+    <div id="product-grid" class="product-grid">
       {cards_html}
+    </div>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <h3 id="empty-title">No matching products found</h3>
+      <p id="empty-text">Try resetting filters to browse all items in this category.</p>
+      <button id="reset-filters" type="button" class="btn btn-dark">Reset Filters</button>
     </div>
   </div>
 </section>"""
@@ -431,12 +711,12 @@ def build_category_page(
         site=site,
         active_categories=active_categories,
         title=f"{category['name']} Deals – {site['name']}",
-        description=f"{category['name']} ke useful Amazon products ki Hindi+English guide, fayde aur FAQ. Latest price aur availability Amazon par check karein.",
+        description=f"Browse {len(cat_products)} {category['name'].lower()} picks from top Indian stores. Check live prices, sizes, and buyer reviews directly on each retailer.",
         canonical_path=canonical_path,
         prefix=prefix,
         body_html=body,
         active_nav=f"cat:{category['slug']}",
-        extra_head=breadcrumbs_ld,
+        extra_head=extra_head,
     )
 
 
@@ -447,43 +727,40 @@ def build_product_page(
     active_categories: list[dict],
 ) -> str:
     prefix = "../../"
+    base_url = site["baseUrl"].rstrip("/")
     slug = product["slug"]
     cat_slug = product["categorySlug"]
+    store_slug = product["storeSlug"]
+    store_name = product["store"]
     vclass = cat_visual_class(cat_slug)
     canonical_path = f"/products/{slug}/"
-    product_url = site["baseUrl"].rstrip("/") + canonical_path
+    product_url = base_url + canonical_path
 
-    # JSON-LD Product schema strictly WITHOUT fake price or fake rating/review
+    # Product schema intentionally excludes offers/price and aggregateRating
     product_ld = {
         "@context": "https://schema.org",
         "@type": "Product",
         "name": product["name"],
         "description": product["seoDescription"],
         "category": product["category"],
-        "brand": {
-            "@type": "Brand",
-            "name": product["brand"],
-        },
+        "brand": {"@type": "Brand", "name": product["brand"]},
         "url": product_url,
     }
-
     breadcrumb_ld = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": site["name"], "item": site["baseUrl"].rstrip("/") + "/"},
-            {"@type": "ListItem", "position": 2, "name": product["category"], "item": f"{site['baseUrl'].rstrip('/')}/category/{cat_slug}/"},
-            {"@type": "ListItem", "position": 3, "name": product["name"], "item": product_url},
+            {"@type": "ListItem", "position": 1, "name": site["name"], "item": base_url + "/"},
+            {"@type": "ListItem", "position": 2, "name": product["category"], "item": f"{base_url}/category/{cat_slug}/"},
+            {"@type": "ListItem", "position": 3, "name": product["shortName"], "item": product_url},
         ],
     }
-
     extra_head = json_ld_script(product_ld) + "\n  " + json_ld_script(breadcrumb_ld)
 
     benefits_html = "\n".join(f"<li>{e(item)}</li>" for item in product["benefits"])
     best_for_html = "\n".join(f"<li>{e(item)}</li>" for item in product["bestFor"])
     how_to_html = "\n".join(f"<li>{e(item)}</li>" for item in product["howToUse"])
     check_html = "\n".join(f"<li>{e(item)}</li>" for item in product["checkBeforeBuying"])
-
     faqs_html = "\n".join(
         f"""<details class="faq-item">
   <summary>{e(faq['q'])}</summary>
@@ -492,22 +769,14 @@ def build_product_page(
         for faq in product["faqs"]
     )
 
-    related = [p for p in all_products if p["slug"] != slug][:3]
-    related_html = ""
-    if related:
-        related_cards = "\n".join(render_product_card(p, prefix) for p in related)
-        related_html = f"""<section aria-labelledby="related-heading">
-  <div class="section-head">
-    <h2 id="related-heading">Aur Useful Products</h2>
-  </div>
-  <div class="product-grid">
-    {related_cards}
-  </div>
-</section>"""
+    same_cat = [p for p in all_products if p["categorySlug"] == cat_slug and p["slug"] != slug]
+    other_cat = [p for p in all_products if p["categorySlug"] != cat_slug]
+    related = (same_cat + other_cat)[:4]
+    related_cards = "\n".join(render_product_card(p, prefix) for p in related)
 
     body = f"""<section class="section">
   <div class="container">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <nav class="breadcrumbs breadcrumbs--light" aria-label="Breadcrumb">
       <a href="../../">All Deals</a>
       <span aria-hidden="true">/</span>
       <a href="../../category/{e(cat_slug)}/">{e(product['category'])}</a>
@@ -516,45 +785,55 @@ def build_product_page(
     </nav>
 
     <article class="product-hero">
-      <div class="product-meta-row">
-        <a class="badge badge--{vclass}" href="../../category/{e(cat_slug)}/">{e(product['category'])}</a>
-        <span class="badge badge--brand">Brand: {e(product['brand'])}</span>
-        <span class="badge badge--brand">{e(product.get('cardTag', product['category']))}</span>
+      <div class="card-visual product-hero-visual card-visual--{vclass}">
+        <span class="card-visual-top">
+          <span class="store-badge store-badge--{e(store_slug)}">{e(store_name)}</span>
+          <span class="subcat-tag">{e(product.get('subCategory', product['category']))}</span>
+        </span>
+        <span class="card-icon">{product_icon(product)}</span>
+        <span class="card-brand-watermark">{e(product['brand'])}</span>
       </div>
-      <h1>{e(product['name'])}</h1>
-      <p class="product-intro">{e(product['intro'])}</p>
-      <div class="disclosure-inline" role="note">
-        {e(site['disclosure'])}
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-amazon btn-lg" href="{e(product['affiliateUrl'])}" target="_blank" rel="nofollow sponsored noopener">
-          <span>Amazon par dekho</span>{ICON_EXTERNAL}
-        </a>
-        <p class="detail-note">Exact price, size/specs, delivery date aur reviews Amazon par check karein.</p>
+      <div>
+        <div class="product-meta-row">
+          <span class="store-badge store-badge--{e(store_slug)}">{e(store_name)}</span>
+          <a class="cat-badge" href="../../category/{e(cat_slug)}/">{e(product['category'])}</a>
+          <span class="cat-badge">Brand: {e(product['brand'])}</span>
+        </div>
+        <h1>{e(product['name'])}</h1>
+        <p class="product-intro">{e(product['intro'])}</p>
+        <div class="disclosure-inline" role="note">
+          <strong>#ad</strong> &mdash; {e(site['disclosure'])}
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="{e(product['affiliateUrl'])}" target="_blank" rel="nofollow sponsored noopener">
+            <span>View Deal on {e(store_name)}</span>{ICON_EXTERNAL}
+          </a>
+          <p class="detail-note">Check price on {e(store_name)}, along with size, availability, and buyer reviews.</p>
+        </div>
       </div>
     </article>
 
     <div class="detail-grid">
       <section class="content-card">
-        <h2>Fayde (Key Benefits)</h2>
+        <h2>Key Highlights</h2>
         <ul class="clean-list">
           {benefits_html}
         </ul>
       </section>
       <section class="content-card">
-        <h2>Kiske Liye Hai?</h2>
+        <h2>Best Suited For</h2>
         <ul class="clean-list">
           {best_for_html}
         </ul>
       </section>
       <section class="content-card">
-        <h2>Kaise Use Karein?</h2>
+        <h2>Usage &amp; Care Tips</h2>
         <ol class="clean-list">
           {how_to_html}
         </ol>
       </section>
       <section class="content-card">
-        <h2>Kharidne Se Pehle Amazon Par Kya Check Karein?</h2>
+        <h2>What to Check on {e(store_name)} Before Buying</h2>
         <ul class="clean-list">
           {check_html}
         </ul>
@@ -562,20 +841,27 @@ def build_product_page(
     </div>
 
     <section class="faq-section" aria-labelledby="faq-heading">
-      <h2 id="faq-heading">Aam Sawal (FAQ)</h2>
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
       {faqs_html}
     </section>
 
     <section class="bottom-cta">
-      <h2>Latest Price aur Stock Check Karein</h2>
-      <p>{e(product['name'])} ki taaza availability, current price aur buyer reviews seedha Amazon par dekhein.</p>
-      <a class="btn btn-amazon btn-lg" href="{e(product['affiliateUrl'])}" target="_blank" rel="nofollow sponsored noopener">
-        <span>Amazon par dekho</span>{ICON_EXTERNAL}
+      <h2>Check Live Price &amp; Availability</h2>
+      <p>View current pricing, delivery estimates, size charts, and verified customer reviews for {e(product['name'])} directly on {e(store_name)}.</p>
+      <a class="btn btn-primary btn-lg" href="{e(product['affiliateUrl'])}" target="_blank" rel="nofollow sponsored noopener">
+        <span>View Deal on {e(store_name)}</span>{ICON_EXTERNAL}
       </a>
-      <p class="ad-note">{e(site['disclosure'])}</p>
+      <p class="ad-note">#ad &mdash; {e(site['disclosure'])}</p>
     </section>
 
-    {related_html}
+    <section aria-labelledby="related-heading">
+      <div class="section-head">
+        <h2 id="related-heading">You May Also Like</h2>
+      </div>
+      <div class="product-grid">
+        {related_cards}
+      </div>
+    </section>
   </div>
 </section>"""
 
@@ -593,7 +879,7 @@ def build_product_page(
     )
 
 
-def build_about_page(site: dict, active_categories: list[dict]) -> str:
+def build_about_page(site: dict, products: list[dict], active_categories: list[dict]) -> str:
     prefix = "../"
     body = f"""<section class="page-hero">
   <div class="container">
@@ -603,26 +889,27 @@ def build_about_page(site: dict, active_categories: list[dict]) -> str:
       <span>About</span>
     </nav>
     <h1>About {e(site['name'])}</h1>
-    <p>Instagram Reels aur YouTube Shorts ke saath ab seedhi Google search-friendly deals guide — taaki aapko kharidne se pehle sahi jaankari mile.</p>
+    <p>A clean, straightforward shopping guide featuring curated picks from Amazon, Flipkart, Ajio, and Myntra.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="prose-card">
-      <h2>Hum Kya Karte Hain?</h2>
-      <p><strong>{e(site['name'])}</strong> par hum roz ke kaam aane wale useful Amazon products ko simple Hindi + English (Hinglish) me samjhate hain — unke fayde, kiske liye sahi hain, kaise use karein, aur order karne se pehle Amazon par kya check karna chahiye.</p>
+      <h2>What We Do</h2>
+      <p><strong>{e(site['name'])}</strong> brings together {len(products)} practical everyday products across fashion, footwear, watches, sunglasses, bags, beauty, and home &amp; kitchen. Each listing links directly to the official retailer so you can inspect current pricing, variants, and verified buyer feedback in one place.</p>
 
-      <h2>Hamari Imandari Ki Policy</h2>
+      <h2>Our Transparency Standards</h2>
       <ul>
-        <li><strong>Fixed price nahi likhte:</strong> Amazon par price, coupon aur bank offers badalte rehte hain, isliye galat ya purana price dikhane ke bajay hum hamesha Amazon par check karne ko kehte hain.</li>
-        <li><strong>Fake rating ya review nahi:</strong> Hum koi bhi nakli star rating ya fake customer review nahi lagate.</li>
-        <li><strong>Sirf asli listed products:</strong> Yahan sirf wahi products add hote hain jinka official Amazon affiliate link available hai. Khaali categories ke liye fake "coming soon" pages nahi banate.</li>
+        <li><strong>No hardcoded prices:</strong> Online prices and promotions change frequently across retailers. We never list fixed or outdated prices — always check the live price on the store page.</li>
+        <li><strong>No fake ratings or discounts:</strong> We do not publish invented star ratings, review counts, or discount percentages.</li>
+        <li><strong>No hotlinked product images:</strong> Clean category placeholder artwork keeps pages fast and respects retailer image policies.</li>
+        <li><strong>Honest category pages:</strong> Category pages are generated strictly from active products listed in our catalog.</li>
       </ul>
 
-      <h2>Amazon Affiliate Disclosure</h2>
+      <h2>Affiliate Disclosure</h2>
       <p>{e(site['disclosure'])}</p>
-      <p>Jab aap hamare Amazon affiliate link par click karke kuch kharidte hain, to hume Amazon ki taraf se chhota commission mil sakta hai — isse aapke product price par koi extra charge nahi lagta.</p>
+      <p>Clicking a deal link and completing a qualifying purchase may earn us a small commission from the retailer or affiliate network at zero additional cost to you.</p>
     </div>
   </div>
 </section>"""
@@ -631,7 +918,7 @@ def build_about_page(site: dict, active_categories: list[dict]) -> str:
         site=site,
         active_categories=active_categories,
         title=f"About – {site['name']}",
-        description=f"{site['name']} ke baare me jaanein — humari Amazon affiliate policy, honest Hinglish product guides aur no fake price/rating commitment.",
+        description=f"Learn how {site['name']} curates affiliate shopping picks across Amazon, Flipkart, Ajio, and Myntra with full disclosure and no fake prices or ratings.",
         canonical_path="/about/",
         prefix=prefix,
         body_html=body,
@@ -656,21 +943,21 @@ def build_privacy_page(site: dict, active_categories: list[dict]) -> str:
 <section class="section">
   <div class="container">
     <div class="prose-card">
-      <h2>Simple Static Website</h2>
-      <p><strong>{e(site['name'])}</strong> ek static HTML/CSS/JS website hai jo GitHub Pages par host ki gayi hai. Is website par koi login, account signup, payment checkout ya backend contact form nahi hai jo aapka personal data store kare.</p>
+      <h2>Static Website</h2>
+      <p><strong>{e(site['name'])}</strong> is a static HTML, CSS, and JavaScript website hosted on GitHub Pages. There are no user accounts, login forms, payment checkouts, or backend databases storing personal information.</p>
 
-      <h2>Cookies &amp; Tracking</h2>
-      <p>Hum khud koi advertising cookie, third-party analytics script ya paid tracking pixel run nahi karte. Search aur category filter aapke browser me locally kaam karte hain — aapka search text kisi server par nahi bheja jata.</p>
+      <h2>Cookies &amp; Local Filtering</h2>
+      <p>We do not run third-party advertising cookies or analytics trackers on this site. Search, category filters, store filters, and sorting all execute locally inside your browser — your search queries are never transmitted to any server.</p>
 
-      <h2>Amazon Affiliate Links</h2>
-      <p>Is website par diye gaye <strong>'Amazon par dekho'</strong> links official Amazon affiliate links hain. {e(site['disclosure'])}</p>
-      <p>Jab aap kisi external link (Amazon, Instagram, YouTube ya Telegram) par click karte hain, to us platform ki apni privacy policy aur cookies lagu hoti hain.</p>
+      <h2>Affiliate &amp; External Links</h2>
+      <p>Product buttons link to external retailers (Amazon, Flipkart, Ajio, and Myntra) and affiliate link shorteners. {e(site['disclosure'])}</p>
+      <p>Once you click through to an external retailer or social media platform (Instagram, YouTube, or Telegram), that platform&rsquo;s own privacy policy and cookie practices apply.</p>
 
       <h2>Hosting Logs</h2>
-      <p>Kyunki ye site GitHub Pages par hosted hai, standard web request logs (jaise IP address ya browser type) GitHub ki apni privacy policy ke tahat process ho sakte hain.</p>
+      <p>Because this site is hosted on GitHub Pages, standard technical request logs (such as IP address and browser user agent) may be processed by GitHub in accordance with GitHub&rsquo;s privacy statement.</p>
 
-      <h2>Sawal Ya Update Ke Liye</h2>
-      <p>Privacy policy se juda koi sawal ho to hamare <a href="../contact/">Contact page</a> par diye gaye official social channels ke zariye sampark karein.</p>
+      <h2>Questions</h2>
+      <p>For questions about this policy, reach out through the official social channels listed on our <a href="../contact/">Contact page</a>.</p>
     </div>
   </div>
 </section>"""
@@ -679,7 +966,7 @@ def build_privacy_page(site: dict, active_categories: list[dict]) -> str:
         site=site,
         active_categories=active_categories,
         title=f"Privacy Policy – {site['name']}",
-        description=f"{site['name']} ki Privacy Policy — static site, no personal data collection, aur Amazon Associates disclosure ki jaankari.",
+        description=f"Privacy Policy for {site['name']} — static storefront with local browser filtering, no personal data collection, and clear affiliate disclosures.",
         canonical_path="/privacy/",
         prefix=prefix,
         body_html=body,
@@ -697,15 +984,15 @@ def build_contact_page(site: dict, active_categories: list[dict]) -> str:
       <span>Contact</span>
     </nav>
     <h1>Contact {e(site['name'])}</h1>
-    <p>Kisi product link ki shikayat, sawal ya daily deals update ke liye seedha hamare official channels par message ya follow karein.</p>
+    <p>Reach out for broken link reports, product suggestions, or daily shopping updates through our official social channels.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="prose-card">
-      <h2>Official Social Channels</h2>
-      <p>Is static site par fake contact form nahi lagaya gaya hai. Aap neeche diye gaye official channels par humse seedha jud sakte hain:</p>
+      <h2>Official Channels</h2>
+      <p>This static website does not include a backend contact form. You can connect with us directly on any of these official profiles:</p>
 
       <div class="social-cards">
         <a class="social-card" href="{e(socials['instagram'])}" target="_blank" rel="noopener noreferrer">
@@ -722,8 +1009,8 @@ def build_contact_page(site: dict, active_categories: list[dict]) -> str:
         </a>
       </div>
 
-      <h2>Order Ya Delivery Support Ke Liye</h2>
-      <p>Agar aapne Amazon par koi order place kiya hai aur return, refund, warranty ya delivery ke baare me help chahiye, to seedha Amazon app/website ke <strong>Your Orders</strong> section se customer support ko contact karein. Hum direct seller nahi hain.</p>
+      <h2>Orders, Returns &amp; Warranty Support</h2>
+      <p>{e(site['name'])} is not a direct seller. For order tracking, returns, refunds, delivery issues, or warranty claims, please contact customer support directly inside the store where you placed your order (Amazon, Flipkart, Ajio, or Myntra).</p>
     </div>
   </div>
 </section>"""
@@ -732,7 +1019,7 @@ def build_contact_page(site: dict, active_categories: list[dict]) -> str:
         site=site,
         active_categories=active_categories,
         title=f"Contact – {site['name']}",
-        description=f"{site['name']} se Instagram, YouTube aur Telegram par sampark karein.",
+        description=f"Connect with {site['name']} on Instagram, YouTube, and Telegram for deal updates or link inquiries.",
         canonical_path="/contact/",
         prefix=prefix,
         body_html=body,
@@ -741,20 +1028,19 @@ def build_contact_page(site: dict, active_categories: list[dict]) -> str:
 
 
 def build_404_page(site: dict, active_categories: list[dict]) -> str:
-    # Absolute subpath ensures 404.html loads CSS/JS/links correctly from any broken URL depth on GitHub Pages
     prefix = f"{SITE_SUBPATH}/"
     cat_buttons = "\n".join(
-        f'<a class="btn btn-secondary" href="{e(prefix)}category/{e(cat["slug"])}/">{e(cat["name"])} Deals</a>'
+        f'<a class="btn btn-secondary" href="{e(prefix)}category/{e(cat["slug"])}/">{e(cat["name"])}</a>'
         for cat in active_categories
     )
     body = f"""<section class="section">
   <div class="container">
     <div class="error-wrap">
       <div class="error-code">404</div>
-      <h1>Ye Page Nahi Mila</h1>
-      <p>Shayad link purana hai ya URL me typo ho gaya hai. Neeche se homepage ya active category par wapas jayein.</p>
+      <h1>Page Not Found</h1>
+      <p>The page you are looking for may have moved or the URL might be misspelled. Return to the storefront or explore a category below.</p>
       <div class="error-actions">
-        <a class="btn btn-amazon" href="{e(prefix)}">Homepage Par Jayein</a>
+        <a class="btn btn-primary" href="{e(prefix)}">Back to All Deals</a>
         {cat_buttons}
       </div>
     </div>
@@ -765,7 +1051,7 @@ def build_404_page(site: dict, active_categories: list[dict]) -> str:
         site=site,
         active_categories=active_categories,
         title=f"Page Not Found (404) – {site['name']}",
-        description="Maaf kijiye, ye page nahi mila. My Budget Deal 99 homepage par wapas jayein.",
+        description="The requested page could not be found on My Budget Deal 99.",
         canonical_path="/404.html",
         prefix=prefix,
         body_html=body,
@@ -776,13 +1062,11 @@ def build_404_page(site: dict, active_categories: list[dict]) -> str:
 def build_sitemap(site: dict, products: list[dict], active_categories: list[dict]) -> str:
     base = site["baseUrl"].rstrip("/")
     today = date.today().isoformat()
-    urls = [
-        (f"{base}/", today, "1.0"),
-    ]
+    urls = [(f"{base}/", today, "1.0")]
     for cat in active_categories:
-        urls.append((f"{base}/category/{cat['slug']}/", today, "0.8"))
+        urls.append((f"{base}/category/{cat['slug']}/", today, "0.85"))
     for p in products:
-        urls.append((f"{base}/products/{p['slug']}/", p.get("dateAdded", today), "0.9"))
+        urls.append((f"{base}/products/{p['slug']}/", p.get("dateAdded", today), "0.8"))
     for page in ("about", "privacy", "contact"):
         urls.append((f"{base}/{page}/", today, "0.5"))
 
@@ -816,50 +1100,52 @@ def main() -> None:
     site = data["site"]
     products = data["products"]
 
-    # Determine only non-empty categories for navigation & category pages
+    # Validate uniqueness & required fields
+    seen_slugs: set[str] = set()
+    for p in products:
+        slug = p["slug"]
+        if slug in seen_slugs:
+            raise ValueError(f"Duplicate product slug: {slug}")
+        seen_slugs.add(slug)
+        if not p["affiliateUrl"].startswith(("https://", "http://")):
+            raise ValueError(f"Invalid affiliateUrl for {slug}")
+
     by_cat: dict[str, list[dict]] = {}
     for p in products:
         by_cat.setdefault(p["categorySlug"], []).append(p)
 
     active_categories = [
-        cat for cat in site["allCategories"] if cat["slug"] in by_cat and len(by_cat[cat["slug"]]) > 0
+        cat for cat in site["allCategories"] if by_cat.get(cat["slug"])
     ]
 
-    # Clean generated folders so removed products/categories don't leave stale files behind
     for folder in (ROOT / "products", ROOT / "category"):
         if folder.exists():
             shutil.rmtree(folder)
 
-    # Homepage
     write_file(ROOT / "index.html", build_homepage(site, products, active_categories))
 
-    # Active category pages only
     for cat in active_categories:
         write_file(
             ROOT / "category" / cat["slug"] / "index.html",
             build_category_page(site, cat, by_cat[cat["slug"]], active_categories),
         )
 
-    # Individual product pages
     for p in products:
         write_file(
             ROOT / "products" / p["slug"] / "index.html",
             build_product_page(site, p, products, active_categories),
         )
 
-    # Static trust pages
-    write_file(ROOT / "about" / "index.html", build_about_page(site, active_categories))
+    write_file(ROOT / "about" / "index.html", build_about_page(site, products, active_categories))
     write_file(ROOT / "privacy" / "index.html", build_privacy_page(site, active_categories))
     write_file(ROOT / "contact" / "index.html", build_contact_page(site, active_categories))
-
-    # 404, sitemap, robots
     write_file(ROOT / "404.html", build_404_page(site, active_categories))
     write_file(ROOT / "sitemap.xml", build_sitemap(site, products, active_categories))
     write_file(ROOT / "robots.txt", build_robots(site))
 
     total_pages = 1 + len(active_categories) + len(products) + 3 + 1
     print(
-        f"Build complete: {len(products)} products, {len(active_categories)} active categories, "
+        f"Build complete: {len(products)} products, {len(active_categories)} categories, "
         f"{total_pages} HTML pages + sitemap.xml + robots.txt"
     )
 

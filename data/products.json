@@ -2,14 +2,56 @@
   "site": {
     "name": "My Budget Deal 99",
     "baseUrl": "https://adarshchauhan095.github.io/my-budget-deal-99",
-    "disclosure": "#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.",
+    "disclosure": "Ad — As an Amazon Associate I earn from qualifying purchases. Other links are affiliate links; we may earn a commission at no extra cost to you.",
+    "stores": [
+      {
+        "slug": "amazon",
+        "name": "Amazon"
+      },
+      {
+        "slug": "flipkart",
+        "name": "Flipkart"
+      },
+      {
+        "slug": "ajio",
+        "name": "Ajio"
+      },
+      {
+        "slug": "myntra",
+        "name": "Myntra"
+      }
+    ],
     "allCategories": [
-      { "slug": "kitchen", "name": "Kitchen", "description": "Roz ke kitchen kaam ko aasan banane wale useful tools aur electric choppers." },
-      { "slug": "home", "name": "Home", "description": "Ghar aur furniture ko safe aur saaf rakhne wale practical covers aur essentials." },
-      { "slug": "beauty", "name": "Beauty", "description": "Daily beauty aur skincare utility finds." },
-      { "slug": "personal-care", "name": "Personal Care", "description": "Grooming aur self-care ke useful products." },
-      { "slug": "fashion", "name": "Fashion", "description": "Everyday wear aur practical fashion picks." },
-      { "slug": "toys", "name": "Toys", "description": "Kids ke liye fun aur useful toys." }
+      {
+        "slug": "fashion",
+        "name": "Fashion",
+        "description": "Everyday T-shirts, polo tees, printed kurtas, and classic jeans curated across Flipkart, Ajio, and Myntra."
+      },
+      {
+        "slug": "footwear",
+        "name": "Footwear",
+        "description": "Casual sneakers, sports shoes, and athletic footwear picks from Ajio and Myntra."
+      },
+      {
+        "slug": "watches-sunglasses",
+        "name": "Watches & Sunglasses",
+        "description": "Analog wristwatches, wayfarer frames, and aviator sunglasses curated on Flipkart."
+      },
+      {
+        "slug": "bags",
+        "name": "Bags",
+        "description": "Everyday backpacks, handbags, satchels, and shoulder bags across Flipkart, Ajio, and Myntra."
+      },
+      {
+        "slug": "beauty",
+        "name": "Beauty",
+        "description": "Daily skincare face washes and grooming essentials listed on Flipkart."
+      },
+      {
+        "slug": "home-kitchen",
+        "name": "Home & Kitchen",
+        "description": "Practical electric kitchen appliances and waterproof recliner slipcovers available on Amazon."
+      }
     ],
     "socials": {
       "instagram": "https://www.instagram.com/mybudgetdeal99",
@@ -23,56 +65,54 @@
       "name": "Pigeon Ultra Fast Electric Chopper 400W 600ml",
       "shortName": "Pigeon 400W Electric Chopper (600ml)",
       "brand": "Pigeon",
-      "category": "Kitchen",
-      "categorySlug": "kitchen",
+      "store": "Amazon",
+      "storeSlug": "amazon",
+      "category": "Home & Kitchen",
+      "categorySlug": "home-kitchen",
+      "subCategory": "Kitchen Appliance",
       "affiliateUrl": "https://link.amazon/B0imZzfRz",
-      "shortBenefit": "400W motor aur 600ml bowl ke saath pyaaz, lasun aur sabzi jaldi chop karein.",
-      "cardTag": "400W • 600ml",
-      "searchKeywords": "pyaaz kaatne ki machine electric chopper vegetable chopper sabzi chopper lasun mirchi chopper pigeon 400w 600ml kitchen chopper",
-      "seoTitle": "Pigeon Ultra Fast Electric Chopper 400W 600ml | Kitchen Deal – My Budget Deal 99",
-      "seoDescription": "Pigeon Ultra Fast Electric Chopper 400W 600ml ke fayde, kiske liye sahi hai, use karne ka tarika aur FAQ. Latest price aur availability Amazon par dekhein.",
-      "intro": "Agar roz pyaaz kaatne me waqt lagta hai ya aankhon me jalan hoti hai, to Pigeon Ultra Fast Electric Chopper 400W 600ml ek practical kitchen helper hai. 600ml capacity roz ki sabzi tadka, chutney aur salad prep ke liye kaam aati hai.",
+      "searchKeywords": "electric chopper vegetable chopper onion chopper garlic chopper pigeon 400w 600ml kitchen appliance amazon",
+      "seoTitle": "Pigeon Ultra Fast Electric Chopper 400W 600ml | Amazon – My Budget Deal 99",
+      "seoDescription": "Key highlights, usage tips, and FAQs for the Pigeon Ultra Fast Electric Chopper 400W 600ml. Check live price, warranty, and reviews directly on Amazon.",
+      "intro": "If daily onion and vegetable chopping takes too much time, the Pigeon Ultra Fast Electric Chopper 400W 600ml is a practical kitchen helper. Its 600ml bowl handles everyday cooking prep, chutneys, and salad ingredients with ease.",
       "benefits": [
-        "400W electric motor se pyaaz, lasun, adrak, mirchi aur naram sabziyan haath se kaatne ke muqable kaafi jaldi chop hoti hain.",
-        "600ml bowl size Indian family ke rozana tadka, salsa ya gravy base banane ke liye balanced capacity deta hai.",
-        "Compact design hone ki wajah se chhoti kitchen shelf ya slab par aasani se store ho jata hai.",
-        "Electric operation se manual string-pull chopper jaisi baar-baar kheenchne ki mehnat nahi lagti.",
-        "Cooking prep ka time bachane ke liye kaam aata hai, khaaskar subah ke breakfast aur office tiffin ke dauran."
+        "400W electric motor chops onions, garlic, ginger, chilies, and soft vegetables far faster than manual dicing.",
+        "600ml bowl capacity fits daily meal prep, gravies, and chutneys for small to medium households.",
+        "Compact footprint stores easily on kitchen countertops or inside cabinets.",
+        "One-press electric operation avoids the effort of manual string-pull choppers."
       ],
       "bestFor": [
-        "Jin gharo me roz tadka, pyaaz-tamatar masala ya chutney banti hai.",
-        "Working professionals aur students jo jaldi khana banana chahte hain.",
-        "Jo manual chopper ya chaaku se pyaaz kaatne ki jagah simple electric option chahte hain.",
-        "Chhoti se medium family jinki daily chopping need 600ml bowl me poori ho jati hai."
+        "Households that prepare daily onion-tomato bases, tadkas, and fresh chutneys.",
+        "Working professionals and students looking to speed up morning meal prep.",
+        "Anyone switching from knives or manual pull choppers to a compact electric option."
       ],
       "howToUse": [
-        "Pehle sabzi ko chhote-medium tukdon me kaat kar bowl me daalein aur blade properly lock karein.",
-        "Bowl ko overfill na karein; lid ko sahi se band karke hi motor unit upar lagayein.",
-        "Chhote pulses (2–3 second ke intervals) me chalayein taaki pyaaz paste na ban jaye aur texture aapki pasand ka rahe.",
-        "Kaam hone ke baad plug nikaal kar blade ko savdhani se alag karein aur bowl saaf kar lein (motor unit ko paani me na duboyein)."
+        "Cut vegetables into medium pieces before placing them in the bowl and ensure the blade is locked properly.",
+        "Do not overfill the bowl; close the lid firmly before attaching the motor head.",
+        "Run in short 2–3 second pulses so onions stay chopped rather than turning into a paste.",
+        "Unplug before removing the blade, and wash only the bowl and blade (keep the motor unit dry)."
       ],
       "checkBeforeBuying": [
-        "Amazon page par blade material, bowl material (plastic/glass) aur box contents confirm kar lein.",
-        "Warranty duration aur Pigeon service center availability apne shehar me check karein.",
-        "Motor overheat protection aur exact wattage/plug specs listing me padh lein.",
-        "Current price, delivery date aur return policy hamesha Amazon par check karein."
+        "Confirm bowl material, blade type, and included accessories on the Amazon listing.",
+        "Check manufacturer warranty duration and service center availability in your city.",
+        "Review live price, delivery date, and return policy on Amazon."
       ],
       "faqs": [
         {
-          "q": "Kya isme pyaaz, lasun aur tamatar aasani se chop ho sakte hain?",
-          "a": "Haan, 400W electric chopper pyaaz, lasun, adrak, mirchi aur aam sabziyon ki chopping ke liye hi design hota hai. Behtar result ke liye sabzi ko chhote tukdon me daal kar pulse mode me chalayein."
+          "q": "Can it chop onions, garlic, and tomatoes easily?",
+          "a": "Yes. A 400W electric chopper is built for onions, garlic, ginger, chilies, and soft vegetables. Use short pulses for even chopping."
         },
         {
-          "q": "600ml capacity kitne logon ke khane ke liye sahi rehti hai?",
-          "a": "600ml bowl daily tadka, chutney aur 2–4 logon ki sabzi prep ke liye practical size maana jata hai. Ek saath bahut zyada quantity chop karne se pehle batch me chalana behtar rehta hai."
+          "q": "Is the 600ml bowl enough for a small family?",
+          "a": "Yes, 600ml is practical for daily meal prep and chutneys for roughly 2–4 people. For larger quantities, chop in small batches."
         },
         {
-          "q": "Kya motor unit ko paani se dho sakte hain?",
-          "a": "Nahi, kisi bhi electric chopper ke motor head ko paani ke neeche nahi dhona chahiye. Sirf bowl aur blade ko dhoyein aur motor unit ko halka geela ya sukhe kapde se saaf karein."
+          "q": "Can the motor unit be washed under water?",
+          "a": "No. Never submerge or rinse the electric motor unit. Wash only the bowl and blade, and wipe the motor head with a dry or slightly damp cloth."
         },
         {
-          "q": "Pigeon 400W Electric Chopper ka latest price aur warranty kaise check karein?",
-          "a": "Price aur offers badalte rehte hain, isliye hum yahan fixed price nahi likhte. Sahi price, warranty aur customer reviews dekhne ke liye upar ya neeche diye gaye 'Amazon par dekho' button par click karein."
+          "q": "Where can I check the current price and warranty?",
+          "a": "Prices and offers change regularly, so we do not hardcode prices. Click 'View Deal on Amazon' to check the latest price and verified reviews."
         }
       ],
       "dateAdded": "2026-12-24"
@@ -82,56 +122,50 @@
       "name": "TAOCOCO Polyester Recliner Slipcover Waterproof 2 Seater Brown",
       "shortName": "TAOCOCO Waterproof 2 Seater Recliner Cover (Brown)",
       "brand": "TAOCOCO",
-      "category": "Home",
-      "categorySlug": "home",
+      "store": "Amazon",
+      "storeSlug": "amazon",
+      "category": "Home & Kitchen",
+      "categorySlug": "home-kitchen",
+      "subCategory": "Furniture Cover",
       "affiliateUrl": "https://link.amazon/B0hrgRB87",
-      "shortBenefit": "2 seater recliner ko paani ke chhinte aur dhool se bachaye — waterproof brown cover.",
-      "cardTag": "2 Seater • Waterproof",
-      "searchKeywords": "sofa cover waterproof recliner cover 2 seater recliner slipcover brown sofa protector polyester sofa cover taococo",
-      "seoTitle": "TAOCOCO Polyester Recliner Slipcover Waterproof 2 Seater Brown | Home Deal – My Budget Deal 99",
-      "seoDescription": "TAOCOCO 2 seater waterproof recliner sofa cover (Brown) ki khaas baatein, fitting tips, use karne ka tarika aur FAQ. Price aur size Amazon par check karein.",
-      "intro": "Ghar ke 2 seater recliner sofa ko chai, paani girne, dhool aur roz ke istemaal se bachana chahte hain to waterproof sofa cover ek kaam ki cheez hai. TAOCOCO ka ye brown polyester recliner slipcover furniture ko clean look dene ke liye banaya gaya hai.",
+      "searchKeywords": "sofa cover waterproof recliner cover 2 seater slipcover brown sofa protector polyester taococo amazon home",
+      "seoTitle": "TAOCOCO Waterproof 2 Seater Recliner Slipcover (Brown) | Amazon – My Budget Deal 99",
+      "seoDescription": "Features, sizing tips, and FAQs for the TAOCOCO Polyester Waterproof 2 Seater Recliner Slipcover in Brown. Check live price and dimensions on Amazon.",
+      "intro": "Protect your 2-seater recliner from everyday spills, dust, and wear with the TAOCOCO Polyester Waterproof Recliner Slipcover in Brown. It offers a clean, neutral finish that refreshes living room furniture effortlessly.",
       "benefits": [
-        "Waterproof slipcover design recliner seat ko achanak gire paani, chai ya drinks se bachane me madad karta hai.",
-        "Polyester fabric daily use ke liye smooth aur practical cover layer deta hai.",
-        "2 seater recliner layout ke liye design kiya gaya hai, jo living room ke standard double recliner ko cover karne me madad karta hai.",
-        "Brown color neutral aur earthy look deta hai, jisse zyada tar Indian living room interiors ke saath aasani se match ho jata hai.",
-        "Purane ya thode gande ho chuke sofa ko naya sa dikhane aur naye recliner ko safe rakhne dono ke kaam aata hai."
+        "Waterproof slipcover design helps shield recliner upholstery from accidental tea, water, or drink spills.",
+        "Polyester fabric offers a smooth, practical protective layer for daily lounging.",
+        "Designed specifically for standard 2-seater recliner layouts.",
+        "Neutral brown shade blends easily with most living room decor styles."
       ],
       "bestFor": [
-        "Chhote bachhon wale ghar jahan sofa par paani, juice ya khana girne ka darr rehta hai.",
-        "Jin logon ne naya 2 seater recliner liya hai aur uski original upholstery safe rakhna chahte hain.",
-        "Rented flat ya living room jahan purane sofa ka look refresh karna ho.",
-        "Ghar jahan dhool-mitti ki wajah se sofa jaldi ganda ho jata hai."
+        "Homes with young children where accidental spills are common.",
+        "New recliner owners wanting to protect original upholstery from day one.",
+        "Renters looking to refresh the look of an older sofa without replacing it."
       ],
       "howToUse": [
-        "Cover lagane se pehle apne 2 seater recliner ki chaudai (width) aur backrest ka size naap lein.",
-        "Slipcover ko sofa par phaila kar backrest, seat aur armrests par barabar set karein.",
-        "Amazon listing me bataye gaye straps, flaps ya tuck-in strips (agar included hon) ko sahi jagah fit karein taaki cover baar-baar sarke nahi.",
-        "Safai se pehle product tag/listing ke washing instructions zaroor padhein."
+        "Measure your 2-seater recliner width and backrest height before ordering.",
+        "Spread the slipcover evenly across the backrest, seat cushions, and armrests.",
+        "Secure any included straps, flaps, or tuck-in strips to prevent slipping.",
+        "Follow the care label and product listing for washing guidelines."
       ],
       "checkBeforeBuying": [
-        "Apne 2 seater recliner ka exact size aur seat width Amazon listing ke size chart se zaroor match karein.",
-        "Confirm karein ki aapke recliner me center console hai ya nahi, taaki fitting sahi rahe.",
-        "Listing me waterproof level, strap count aur machine-wash instructions check karein.",
-        "Current price, Brown shade ki real photos aur return policy Amazon par check karein."
+        "Match your recliner seat width carefully against the Amazon size chart.",
+        "Confirm whether your recliner includes a center console before selecting a standard 2-seater cover.",
+        "Verify waterproof specs, strap count, wash instructions, and live price on Amazon."
       ],
       "faqs": [
         {
-          "q": "Kya ye sofa cover 2 seater recliner ke alawa normal sofa par chalega?",
-          "a": "Ye specifically 2 seater recliner slipcover ke taur par listed hai. Normal sofa par fitting alag ho sakti hai, isliye kharidne se pehle Amazon par diya gaya size chart apne sofa ke measurements se zaroor mila lein."
+          "q": "Will this fit a regular non-recliner sofa?",
+          "a": "It is designed for 2-seater recliner sofas. Fit on regular sofas may differ, so compare your measurements with the Amazon size chart first."
         },
         {
-          "q": "Waterproof cover ka matlab kya hai — chai ya paani girne par kya karein?",
-          "a": "Waterproof slipcover surface ko spills se bachane me madad karta hai, lekin kisi bhi liquid ke girte hi usko sukhe kapde se turant ponch dena best practice hai. Exact waterproof specification ke liye Amazon product description check karein."
+          "q": "What should I do if liquid spills on the waterproof cover?",
+          "a": "Wipe up any spill promptly with a dry cloth for best protection, and review the exact waterproof rating listed on the Amazon product page."
         },
         {
-          "q": "Cover ko kaise dhona aur maintain karna chahiye?",
-          "a": "Exact wash temperature aur machine-wash ya gentle-wash guidelines har variant me alag ho sakti hain. Order karne se pehle ya dhone se pehle Amazon listing aur cover ke care label ko zaroor padhein."
-        },
-        {
-          "q": "TAOCOCO 2 Seater Recliner Slipcover ka current price kahan milega?",
-          "a": "Amazon par prices aur discounts samay ke saath badalte rehte hain. Taaza price, delivery time aur stock status dekhne ke liye 'Amazon par dekho' button par click karein."
+          "q": "Where can I check the current price?",
+          "a": "Click 'View Deal on Amazon' to check live pricing, shipping dates, and buyer reviews."
         }
       ],
       "dateAdded": "2026-12-24"
@@ -141,59 +175,2625 @@
       "name": "TAOCOCO Loveseat Recliner Cover with Console Pet Cover Ink Black",
       "shortName": "TAOCOCO Loveseat Recliner Cover with Console (Ink Black)",
       "brand": "TAOCOCO",
-      "category": "Home",
-      "categorySlug": "home",
+      "store": "Amazon",
+      "storeSlug": "amazon",
+      "category": "Home & Kitchen",
+      "categorySlug": "home-kitchen",
+      "subCategory": "Furniture Cover",
       "affiliateUrl": "https://link.amazon/B0e4Pw32W",
-      "shortBenefit": "Console wale loveseat recliner ke liye ink black pet cover — baal aur dhool se safety.",
-      "cardTag": "With Console • Pet Cover",
-      "searchKeywords": "recliner cover with console loveseat recliner cover pet cover for sofa dog cat sofa cover ink black sofa cover taococo",
-      "seoTitle": "TAOCOCO Loveseat Recliner Cover with Console Pet Cover Ink Black | Home Deal – My Budget Deal 99",
-      "seoDescription": "Center console wale loveseat recliner ke liye TAOCOCO Pet Cover (Ink Black) ke fayde, kiske liye sahi hai, fitting guide aur FAQ. Price Amazon par check karein.",
-      "intro": "Center console wale loveseat recliner par normal cover sahi se fit nahi hota. TAOCOCO ka ye Ink Black pet cover khaaskar console wale loveseat recliner ke liye banaya gaya hai, taaki pets ke baal, panje aur roz ki dhool se sofa safe rahe.",
+      "searchKeywords": "recliner cover with console loveseat pet cover sofa dog cat protector ink black taococo amazon home",
+      "seoTitle": "TAOCOCO Loveseat Recliner Cover with Console (Ink Black) | Amazon – My Budget Deal 99",
+      "seoDescription": "Sizing guide, highlights, and FAQs for the TAOCOCO Loveseat Recliner Cover with Console Pet Cover in Ink Black. Check live price on Amazon.",
+      "intro": "Standard flat sofa covers rarely fit loveseat recliners with a center console. The TAOCOCO Ink Black Pet Cover is shaped specifically for console-equipped loveseat recliners to shield upholstery from pet hair, dirt, and daily wear.",
       "benefits": [
-        "Console wale loveseat recliner ke shape ke hisaab se bana hai, jisme regular flat cover ki tarah beech ka hissa ajeeb nahi dikhta.",
-        "Pet cover ke roop me designed hai, jo pets ke baal, dhool aur roz ke nishan se sofa upholstery ko bachane me madad karta hai.",
-        "Ink Black color deep aur classic look deta hai, aur halka daily dirt ya scuff easily nazar nahi aata.",
-        "Armrests aur seating area ke liye dedicated coverage dene se cleaning ka kaam kaafi aasan ho jata hai.",
-        "Ghar me pets ya frequent guests hone par furniture ki original fabric lifespan badhane me helpful option hai."
+        "Tailored for loveseat recliners with a built-in center console for a neater fit.",
+        "Pet-friendly protective layer helps block fur, dust, and everyday scuffs.",
+        "Deep Ink Black color offers a modern look while hiding minor daily marks.",
+        "Easy to shake off, vacuum, or launder as instructed to keep seating fresh."
       ],
       "bestFor": [
-        "Jin logon ke paas center console wala loveseat (2-seater) recliner sofa hai.",
-        "Pet owners (dog/cat wale ghar) jo sofa ko baal aur dirt se bachana chahte hain.",
-        "Dark theme ya modern Ink Black look pasand karne wale living rooms ke liye.",
-        "Jo log sofa clean rakhne ke liye easily removable protector cover chahte hain."
+        "Owners of 2-seater loveseat recliners featuring a center storage console.",
+        "Pet households (dogs or cats) wanting easier upholstery upkeep.",
+        "Living rooms favoring dark, modern Ink Black furniture accents."
       ],
       "howToUse": [
-        "Pehle apne loveseat recliner ke console ki width aur dono seats ka measurement le kar size chart se match karein.",
-        "Cover ko sofa par lagakar console cutout/flap aur armrests ko sahi jagah align karein.",
-        "Slipcover me diye gaye straps ya tuck-in strips ko tightly set karein taaki pet ke koodne par cover baar-baar khiske nahi.",
-        "Pet ke baal jhadne ya kapde se saaf karne ke liye regularly dust off karein aur wash care label follow karein."
+        "Measure both recliner seats and the center console width before ordering.",
+        "Align the console panel/cutout and armrest sections squarely on your loveseat.",
+        "Fasten included straps or tuck-in strips snugly so the cover stays in place.",
+        "Dust off pet hair regularly and follow the wash care tag for cleaning."
       ],
       "checkBeforeBuying": [
-        "Ye confirm zaroor karein ki aapke loveseat recliner me beech ka console hai aur size chart aapke sofa se match karta hai.",
-        "Amazon listing me check karein ki ye variant waterproof ya water-resistant hai ya sirf pet/dirt cover.",
-        "Included pieces count (seat cover, console cover, armrest covers) aur strap design dekh lein.",
-        "Latest price, stock availability aur return policy Amazon product page par check karein."
+        "Confirm your loveseat recliner has a center console and matches the Amazon size chart.",
+        "Verify whether this specific variant is listed as waterproof or water-resistant.",
+        "Check included piece count, live price, and return policy on Amazon."
       ],
       "faqs": [
         {
-          "q": "Kya ye cover bina console wale 2-seater recliner par lag sakta hai?",
-          "a": "Ye model specially 'with Console' loveseat recliner ke liye banaya gaya hai. Agar aapke recliner me center console nahi hai, to standard 2-seater recliner cover zyada sahi fit hoga."
+          "q": "Can I use this on a 2-seater recliner without a center console?",
+          "a": "This model is tailored for loveseats with a center console. Without a console, a standard 2-seater recliner cover will fit better."
         },
         {
-          "q": "Pet cover se sofa ko kya fayda milta hai?",
-          "a": "Pet cover sofa ki original upholstery par ek protective layer banata hai, jisse dogs ya cats ke baal, dhool aur daily wear seedha sofa ke fabric par nahi lagta aur safai aasan ho jati hai."
+          "q": "Is the Ink Black pet cover waterproof?",
+          "a": "The title highlights pet protection and console compatibility. Check the Amazon specifications section to confirm waterproof or water-resistant features."
         },
         {
-          "q": "Kya TAOCOCO Ink Black Loveseat Cover waterproof hai?",
-          "a": "Product title me pet cover aur console compatibility mention hai. Waterproof ya spill-resistant feature confirm karne ke liye hamesha Amazon product description aur specifications section zaroor padhein."
-        },
-        {
-          "q": "Iska exact price aur delivery time kaise pata karein?",
-          "a": "Price aur offers regular basis par badalte hain. Sahi price, pin-code delivery date aur verified buyer reviews dekhne ke liye upar ya neeche diye gaye 'Amazon par dekho' button par click karein."
+          "q": "Where can I check the current price and delivery estimate?",
+          "a": "Click 'View Deal on Amazon' to see live pricing, pin-code delivery timing, and customer reviews."
         }
       ],
       "dateAdded": "2026-12-24"
+    },
+    {
+      "slug": "puma-solid-men-polo-neck-white-t-shirt-ybziw22",
+      "name": "PUMA Solid Men Polo Neck White T-shirt",
+      "shortName": "PUMA Solid Men Polo Neck White T-shirt",
+      "brand": "PUMA",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://fktr.in/YbZiW22",
+      "searchKeywords": "puma solid men polo neck white t-shirt puma flipkart fashion t-shirts men polo white tshirt",
+      "seoTitle": "PUMA Solid Men Polo Neck White T-shirt | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for PUMA Solid Men Polo Neck White T-shirt by PUMA. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The PUMA Solid Men Polo Neck White T-shirt by PUMA is a polo collar staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Flipkart.",
+      "benefits": [
+        "Versatile polo collar styling from PUMA that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Flipkart with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing PUMA t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Flipkart listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of PUMA Solid Men Polo Neck White T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Flipkart' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Flipkart?",
+          "a": "Open the size chart on the Flipkart product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Flipkart seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "rare-rabbit-printed-men-round-neck-grey-t-shirt-wqpz8m5",
+      "name": "Rare Rabbit Printed Men Round Neck Grey T-shirt",
+      "shortName": "Rare Rabbit Printed Men Round Neck Grey T-shirt",
+      "brand": "Rare Rabbit",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://fktr.in/wqPZ8M5",
+      "searchKeywords": "rare rabbit printed men round neck grey t-shirt rare rabbit flipkart fashion t-shirts men printed grey round neck tshirt",
+      "seoTitle": "Rare Rabbit Printed Men Round Neck Grey T-shirt | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Rare Rabbit Printed Men Round Neck Grey T-shirt by Rare Rabbit. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Rare Rabbit Printed Men Round Neck Grey T-shirt by Rare Rabbit is a printed design staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Flipkart.",
+      "benefits": [
+        "Versatile printed design styling from Rare Rabbit that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Flipkart with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing Rare Rabbit t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Flipkart listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of Rare Rabbit Printed Men Round Neck Grey T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Flipkart' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Flipkart?",
+          "a": "Open the size chart on the Flipkart product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Flipkart seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "rare-rabbit-solid-men-polo-neck-white-t-shirt-cb1cjxl",
+      "name": "Rare Rabbit Solid Men Polo Neck White T-shirt",
+      "shortName": "Rare Rabbit Solid Men Polo Neck White T-shirt",
+      "brand": "Rare Rabbit",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://fktr.in/cb1CJxl",
+      "searchKeywords": "rare rabbit solid men polo neck white t-shirt rare rabbit flipkart fashion t-shirts men solid polo white tshirt",
+      "seoTitle": "Rare Rabbit Solid Men Polo Neck White T-shirt | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Rare Rabbit Solid Men Polo Neck White T-shirt by Rare Rabbit. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Rare Rabbit Solid Men Polo Neck White T-shirt by Rare Rabbit is a polo collar staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Flipkart.",
+      "benefits": [
+        "Versatile polo collar styling from Rare Rabbit that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Flipkart with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing Rare Rabbit t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Flipkart listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of Rare Rabbit Solid Men Polo Neck White T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Flipkart' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Flipkart?",
+          "a": "Open the size chart on the Flipkart product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Flipkart seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "puma-solid-men-polo-neck-black-t-shirt-uihhp08",
+      "name": "PUMA Solid Men Polo Neck Black T-shirt",
+      "shortName": "PUMA Solid Men Polo Neck Black T-shirt",
+      "brand": "PUMA",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://fktr.in/UihHp08",
+      "searchKeywords": "puma solid men polo neck black t-shirt puma flipkart fashion t-shirts men solid polo black tshirt",
+      "seoTitle": "PUMA Solid Men Polo Neck Black T-shirt | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for PUMA Solid Men Polo Neck Black T-shirt by PUMA. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The PUMA Solid Men Polo Neck Black T-shirt by PUMA is a polo collar staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Flipkart.",
+      "benefits": [
+        "Versatile polo collar styling from PUMA that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Flipkart with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing PUMA t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Flipkart listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of PUMA Solid Men Polo Neck Black T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Flipkart' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Flipkart?",
+          "a": "Open the size chart on the Flipkart product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Flipkart seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "libas-women-embellished-straight-kurta-uzay8zx",
+      "name": "LIBAS Women Embellished Straight Kurta",
+      "shortName": "LIBAS Women Embellished Straight Kurta",
+      "brand": "LIBAS",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://fktr.in/uZAy8Zx",
+      "searchKeywords": "libas women embellished straight kurta libas flipkart fashion kurtas women ethnic festive kurta",
+      "seoTitle": "LIBAS Women Embellished Straight Kurta | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for LIBAS Women Embellished Straight Kurta by LIBAS. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The LIBAS Women Embellished Straight Kurta from LIBAS offers a embellished ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Flipkart to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic embellished look by LIBAS designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Flipkart provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring LIBAS ethnicwear on Flipkart.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Flipkart.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does LIBAS Women Embellished Straight Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Flipkart."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Flipkart' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "libas-women-floral-printed-straight-kurta-wtw27ma",
+      "name": "LIBAS Women Floral Printed Straight Kurta",
+      "shortName": "LIBAS Women Floral Printed Straight Kurta",
+      "brand": "LIBAS",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://fktr.in/wtW27Ma",
+      "searchKeywords": "libas women floral printed straight kurta libas flipkart fashion kurtas women floral kurta",
+      "seoTitle": "LIBAS Women Floral Printed Straight Kurta | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for LIBAS Women Floral Printed Straight Kurta by LIBAS. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The LIBAS Women Floral Printed Straight Kurta from LIBAS offers a floral printed ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Flipkart to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic floral printed look by LIBAS designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Flipkart provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring LIBAS ethnicwear on Flipkart.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Flipkart.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does LIBAS Women Floral Printed Straight Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Flipkart."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Flipkart' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "libas-women-printed-straight-kurta-r9djgni",
+      "name": "LIBAS Women Printed Straight Kurta",
+      "shortName": "LIBAS Women Printed Straight Kurta (Style 1)",
+      "brand": "LIBAS",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://fktr.in/r9DJgNi",
+      "searchKeywords": "libas women printed straight kurta libas flipkart fashion kurtas women printed straight kurta",
+      "seoTitle": "LIBAS Women Printed Straight Kurta (Style 1) | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for LIBAS Women Printed Straight Kurta (Style 1) by LIBAS. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The LIBAS Women Printed Straight Kurta from LIBAS offers a printed ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Flipkart to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic printed look by LIBAS designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Flipkart provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring LIBAS ethnicwear on Flipkart.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Flipkart.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does LIBAS Women Printed Straight Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Flipkart."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Flipkart' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "libas-women-printed-straight-kurta-lftiset",
+      "name": "LIBAS Women Printed Straight Kurta",
+      "shortName": "LIBAS Women Printed Straight Kurta (Style 2)",
+      "brand": "LIBAS",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://fktr.in/lFTisET",
+      "searchKeywords": "libas women printed straight kurta libas flipkart fashion kurtas women printed straight kurta ethnic",
+      "seoTitle": "LIBAS Women Printed Straight Kurta (Style 2) | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for LIBAS Women Printed Straight Kurta (Style 2) by LIBAS. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The LIBAS Women Printed Straight Kurta from LIBAS offers a printed ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Flipkart to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic printed look by LIBAS designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Flipkart provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring LIBAS ethnicwear on Flipkart.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Flipkart.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does LIBAS Women Printed Straight Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Flipkart."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Flipkart' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-minimalists-analog-watch-men-03337hb",
+      "name": "Fastrack Minimalists Analog Watch Men",
+      "shortName": "Fastrack Minimalists Analog Watch Men",
+      "brand": "Fastrack",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Watches & Sunglasses",
+      "categorySlug": "watches-sunglasses",
+      "subCategory": "Watches",
+      "affiliateUrl": "https://fktr.in/03337HB",
+      "searchKeywords": "fastrack minimalists analog watch men fastrack flipkart watches & sunglasses watches men minimalist analog wristwatch",
+      "seoTitle": "Fastrack Minimalists Analog Watch Men | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Fastrack Minimalists Analog Watch Men by Fastrack. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Fastrack Minimalists Analog Watch Men from Fastrack brings a clean analog wristwatch design for daily wear, college, office, and gifting. View dial size, strap material, water resistance, and live pricing directly on Flipkart.",
+      "benefits": [
+        "Minimal everyday styling from Fastrack that complements both casual and smart-casual outfits.",
+        "Clear dial layout for quick time reading throughout the day.",
+        "Full specifications including warranty period and water-resistance rating are shown on Flipkart."
+      ],
+      "bestFor": [
+        "Men seeking a reliable daily analog wristwatch.",
+        "Gift shoppers comparing classic dial and strap combinations.",
+        "Buyers browsing Fastrack watches with official retailer listings on Flipkart."
+      ],
+      "howToUse": [
+        "Check case diameter against your wrist size before ordering.",
+        "Adjust strap length or have a watch shop size steel bracelets neatly.",
+        "Keep the watch dry if water-resistance ratings are splash-only, and avoid harsh chemicals."
+      ],
+      "checkBeforeBuying": [
+        "Confirm strap material, movement type, case diameter, and water-resistance rating on Flipkart.",
+        "Verify warranty duration and authorized service details.",
+        "Check live price, box contents, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does Fastrack Minimalists Analog Watch Men come with a manufacturer warranty?",
+          "a": "Warranty coverage is listed on the Flipkart product page under specifications. Always keep the invoice for claims."
+        },
+        {
+          "q": "Where can I see the current price?",
+          "a": "Click 'View Deal on Flipkart' to check the latest price, bank offers, and stock status."
+        },
+        {
+          "q": "How do I know if the dial will fit my wrist?",
+          "a": "Check the case diameter in millimeters on the listing and compare it with a watch you already wear comfortably."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-fundamentals-grey-dial-watch-hnbto2p",
+      "name": "Fastrack Fundamentals Grey Dial Watch",
+      "shortName": "Fastrack Fundamentals Grey Dial Watch",
+      "brand": "Fastrack",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Watches & Sunglasses",
+      "categorySlug": "watches-sunglasses",
+      "subCategory": "Watches",
+      "affiliateUrl": "https://fktr.in/hnBto2p",
+      "searchKeywords": "fastrack fundamentals grey dial watch fastrack flipkart watches & sunglasses watches men grey dial watch",
+      "seoTitle": "Fastrack Fundamentals Grey Dial Watch | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Fastrack Fundamentals Grey Dial Watch by Fastrack. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Fastrack Fundamentals Grey Dial Watch from Fastrack brings a clean analog wristwatch design for daily wear, college, office, and gifting. View dial size, strap material, water resistance, and live pricing directly on Flipkart.",
+      "benefits": [
+        "Minimal everyday styling from Fastrack that complements both casual and smart-casual outfits.",
+        "Clear dial layout for quick time reading throughout the day.",
+        "Full specifications including warranty period and water-resistance rating are shown on Flipkart."
+      ],
+      "bestFor": [
+        "Men seeking a reliable daily analog wristwatch.",
+        "Gift shoppers comparing classic dial and strap combinations.",
+        "Buyers browsing Fastrack watches with official retailer listings on Flipkart."
+      ],
+      "howToUse": [
+        "Check case diameter against your wrist size before ordering.",
+        "Adjust strap length or have a watch shop size steel bracelets neatly.",
+        "Keep the watch dry if water-resistance ratings are splash-only, and avoid harsh chemicals."
+      ],
+      "checkBeforeBuying": [
+        "Confirm strap material, movement type, case diameter, and water-resistance rating on Flipkart.",
+        "Verify warranty duration and authorized service details.",
+        "Check live price, box contents, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does Fastrack Fundamentals Grey Dial Watch come with a manufacturer warranty?",
+          "a": "Warranty coverage is listed on the Flipkart product page under specifications. Always keep the invoice for claims."
+        },
+        {
+          "q": "Where can I see the current price?",
+          "a": "Click 'View Deal on Flipkart' to check the latest price, bank offers, and stock status."
+        },
+        {
+          "q": "How do I know if the dial will fit my wrist?",
+          "a": "Check the case diameter in millimeters on the listing and compare it with a watch you already wear comfortably."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-date-black-dial-steel-strap-watch-9yn7os7",
+      "name": "Fastrack Date Black Dial Steel Strap Watch",
+      "shortName": "Fastrack Date Black Dial Steel Strap Watch",
+      "brand": "Fastrack",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Watches & Sunglasses",
+      "categorySlug": "watches-sunglasses",
+      "subCategory": "Watches",
+      "affiliateUrl": "https://fktr.in/9yN7oS7",
+      "searchKeywords": "fastrack date black dial steel strap watch fastrack flipkart watches & sunglasses watches men black dial steel strap analog watch",
+      "seoTitle": "Fastrack Date Black Dial Steel Strap Watch | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Fastrack Date Black Dial Steel Strap Watch by Fastrack. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Fastrack Date Black Dial Steel Strap Watch from Fastrack brings a clean analog wristwatch design for daily wear, college, office, and gifting. View dial size, strap material, water resistance, and live pricing directly on Flipkart.",
+      "benefits": [
+        "Minimal everyday styling from Fastrack that complements both casual and smart-casual outfits.",
+        "Clear dial layout for quick time reading throughout the day.",
+        "Full specifications including warranty period and water-resistance rating are shown on Flipkart."
+      ],
+      "bestFor": [
+        "Men seeking a reliable daily analog wristwatch.",
+        "Gift shoppers comparing classic dial and strap combinations.",
+        "Buyers browsing Fastrack watches with official retailer listings on Flipkart."
+      ],
+      "howToUse": [
+        "Check case diameter against your wrist size before ordering.",
+        "Adjust strap length or have a watch shop size steel bracelets neatly.",
+        "Keep the watch dry if water-resistance ratings are splash-only, and avoid harsh chemicals."
+      ],
+      "checkBeforeBuying": [
+        "Confirm strap material, movement type, case diameter, and water-resistance rating on Flipkart.",
+        "Verify warranty duration and authorized service details.",
+        "Check live price, box contents, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does Fastrack Date Black Dial Steel Strap Watch come with a manufacturer warranty?",
+          "a": "Warranty coverage is listed on the Flipkart product page under specifications. Always keep the invoice for claims."
+        },
+        {
+          "q": "Where can I see the current price?",
+          "a": "Click 'View Deal on Flipkart' to check the latest price, bank offers, and stock status."
+        },
+        {
+          "q": "How do I know if the dial will fit my wrist?",
+          "a": "Check the case diameter in millimeters on the listing and compare it with a watch you already wear comfortably."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-wayfarer-sunglasses-dtsetmk",
+      "name": "Fastrack Wayfarer Sunglasses",
+      "shortName": "Fastrack Wayfarer Sunglasses (Style 1)",
+      "brand": "Fastrack",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Watches & Sunglasses",
+      "categorySlug": "watches-sunglasses",
+      "subCategory": "Sunglasses",
+      "affiliateUrl": "https://fktr.in/DtseTmk",
+      "searchKeywords": "fastrack wayfarer sunglasses fastrack flipkart watches & sunglasses sunglasses wayfarer sunglasses eyewear",
+      "seoTitle": "Fastrack Wayfarer Sunglasses (Style 1) | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Fastrack Wayfarer Sunglasses (Style 1) by Fastrack. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Fastrack Wayfarer Sunglasses by Fastrack features a classic wayfarer frame style suited for sunny commutes, travel, and outdoor weekends. Check lens UV rating, frame width, and live pricing directly on Flipkart.",
+      "benefits": [
+        "Timeless wayfarer frame silhouette from Fastrack that suits a wide range of face shapes.",
+        "Lightweight accessory for commuting, driving, vacations, and daytime outings.",
+        "Official Flipkart listing details lens material, UV protection specs, and frame dimensions."
+      ],
+      "bestFor": [
+        "Buyers looking for classic wayfarer sunglasses for daily outdoor use.",
+        "Travelers and commuters wanting practical eye shade.",
+        "Shoppers who check frame measurements and lens UV ratings before buying."
+      ],
+      "howToUse": [
+        "Verify frame width and bridge size on the product page for a comfortable fit.",
+        "Clean lenses with a microfiber cloth rather than rough fabric or paper towels.",
+        "Store inside a protective case when not in use to prevent scratches."
+      ],
+      "checkBeforeBuying": [
+        "Confirm UV protection rating (e.g., UV400) and whether lenses are polarized on Flipkart.",
+        "Check included case/pouch and manufacturer warranty terms.",
+        "Review live price, color variants, and return window."
+      ],
+      "faqs": [
+        {
+          "q": "Are Fastrack Wayfarer Sunglasses polarized?",
+          "a": "Polarization varies by exact SKU. Check the lens specifications on the Flipkart listing to confirm."
+        },
+        {
+          "q": "Where can I check the latest price?",
+          "a": "Click 'View Deal on Flipkart' to inspect live pricing and current availability."
+        },
+        {
+          "q": "How should I clean sunglasses lenses?",
+          "a": "Rinse dust off with plain water if needed and wipe gently using a clean microfiber cloth."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-wayfarer-sunglasses-omztjdb",
+      "name": "Fastrack Wayfarer Sunglasses",
+      "shortName": "Fastrack Wayfarer Sunglasses (Style 2)",
+      "brand": "Fastrack",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Watches & Sunglasses",
+      "categorySlug": "watches-sunglasses",
+      "subCategory": "Sunglasses",
+      "affiliateUrl": "https://fktr.in/omzTJdB",
+      "searchKeywords": "fastrack wayfarer sunglasses fastrack flipkart watches & sunglasses sunglasses wayfarer sunglasses uv eyewear",
+      "seoTitle": "Fastrack Wayfarer Sunglasses (Style 2) | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Fastrack Wayfarer Sunglasses (Style 2) by Fastrack. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Fastrack Wayfarer Sunglasses by Fastrack features a classic wayfarer frame style suited for sunny commutes, travel, and outdoor weekends. Check lens UV rating, frame width, and live pricing directly on Flipkart.",
+      "benefits": [
+        "Timeless wayfarer frame silhouette from Fastrack that suits a wide range of face shapes.",
+        "Lightweight accessory for commuting, driving, vacations, and daytime outings.",
+        "Official Flipkart listing details lens material, UV protection specs, and frame dimensions."
+      ],
+      "bestFor": [
+        "Buyers looking for classic wayfarer sunglasses for daily outdoor use.",
+        "Travelers and commuters wanting practical eye shade.",
+        "Shoppers who check frame measurements and lens UV ratings before buying."
+      ],
+      "howToUse": [
+        "Verify frame width and bridge size on the product page for a comfortable fit.",
+        "Clean lenses with a microfiber cloth rather than rough fabric or paper towels.",
+        "Store inside a protective case when not in use to prevent scratches."
+      ],
+      "checkBeforeBuying": [
+        "Confirm UV protection rating (e.g., UV400) and whether lenses are polarized on Flipkart.",
+        "Check included case/pouch and manufacturer warranty terms.",
+        "Review live price, color variants, and return window."
+      ],
+      "faqs": [
+        {
+          "q": "Are Fastrack Wayfarer Sunglasses polarized?",
+          "a": "Polarization varies by exact SKU. Check the lens specifications on the Flipkart listing to confirm."
+        },
+        {
+          "q": "Where can I check the latest price?",
+          "a": "Click 'View Deal on Flipkart' to inspect live pricing and current availability."
+        },
+        {
+          "q": "How should I clean sunglasses lenses?",
+          "a": "Rinse dust off with plain water if needed and wipe gently using a clean microfiber cloth."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-aviator-sunglasses-x125cwf",
+      "name": "Fastrack Aviator Sunglasses",
+      "shortName": "Fastrack Aviator Sunglasses",
+      "brand": "Fastrack",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Watches & Sunglasses",
+      "categorySlug": "watches-sunglasses",
+      "subCategory": "Sunglasses",
+      "affiliateUrl": "https://fktr.in/x125CWf",
+      "searchKeywords": "fastrack aviator sunglasses fastrack flipkart watches & sunglasses sunglasses aviator sunglasses eyewear",
+      "seoTitle": "Fastrack Aviator Sunglasses | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Fastrack Aviator Sunglasses by Fastrack. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Fastrack Aviator Sunglasses by Fastrack features a classic aviator frame style suited for sunny commutes, travel, and outdoor weekends. Check lens UV rating, frame width, and live pricing directly on Flipkart.",
+      "benefits": [
+        "Timeless aviator frame silhouette from Fastrack that suits a wide range of face shapes.",
+        "Lightweight accessory for commuting, driving, vacations, and daytime outings.",
+        "Official Flipkart listing details lens material, UV protection specs, and frame dimensions."
+      ],
+      "bestFor": [
+        "Buyers looking for classic aviator sunglasses for daily outdoor use.",
+        "Travelers and commuters wanting practical eye shade.",
+        "Shoppers who check frame measurements and lens UV ratings before buying."
+      ],
+      "howToUse": [
+        "Verify frame width and bridge size on the product page for a comfortable fit.",
+        "Clean lenses with a microfiber cloth rather than rough fabric or paper towels.",
+        "Store inside a protective case when not in use to prevent scratches."
+      ],
+      "checkBeforeBuying": [
+        "Confirm UV protection rating (e.g., UV400) and whether lenses are polarized on Flipkart.",
+        "Check included case/pouch and manufacturer warranty terms.",
+        "Review live price, color variants, and return window."
+      ],
+      "faqs": [
+        {
+          "q": "Are Fastrack Aviator Sunglasses polarized?",
+          "a": "Polarization varies by exact SKU. Check the lens specifications on the Flipkart listing to confirm."
+        },
+        {
+          "q": "Where can I check the latest price?",
+          "a": "Click 'View Deal on Flipkart' to inspect live pricing and current availability."
+        },
+        {
+          "q": "How should I clean sunglasses lenses?",
+          "a": "Rinse dust off with plain water if needed and wipe gently using a clean microfiber cloth."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "american-tourister-valex-neo-34l-backpack-ky0c3ha",
+      "name": "American Tourister VALEX NEO 34L Backpack",
+      "shortName": "American Tourister VALEX NEO 34L Backpack",
+      "brand": "American Tourister",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Backpacks",
+      "affiliateUrl": "https://fktr.in/ky0C3ha",
+      "searchKeywords": "american tourister valex neo 34l backpack american tourister flipkart bags backpacks 34l travel college office backpack",
+      "seoTitle": "American Tourister VALEX NEO 34L Backpack | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for American Tourister VALEX NEO 34L Backpack by American Tourister. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The American Tourister VALEX NEO 34L Backpack by American Tourister is a practical choice in backpacks for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Flipkart.",
+      "benefits": [
+        "Functional everyday storage from American Tourister designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Flipkart."
+      ],
+      "bestFor": [
+        "Shoppers comparing American Tourister backpacks for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Flipkart.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Flipkart before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of American Tourister VALEX NEO 34L Backpack?",
+          "a": "Prices update frequently. Click 'View Deal on Flipkart' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Flipkart for the exact coverage period offered by American Tourister."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "american-tourister-valex-27-5l-backpack-hf9d3v4",
+      "name": "American Tourister VALEX 27.5L Backpack",
+      "shortName": "American Tourister VALEX 27.5L Backpack",
+      "brand": "American Tourister",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Backpacks",
+      "affiliateUrl": "https://fktr.in/hf9d3V4",
+      "searchKeywords": "american tourister valex 27.5l backpack american tourister flipkart bags backpacks 27.5l college office backpack",
+      "seoTitle": "American Tourister VALEX 27.5L Backpack | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for American Tourister VALEX 27.5L Backpack by American Tourister. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The American Tourister VALEX 27.5L Backpack by American Tourister is a practical choice in backpacks for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Flipkart.",
+      "benefits": [
+        "Functional everyday storage from American Tourister designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Flipkart."
+      ],
+      "bestFor": [
+        "Shoppers comparing American Tourister backpacks for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Flipkart.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Flipkart before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of American Tourister VALEX 27.5L Backpack?",
+          "a": "Prices update frequently. Click 'View Deal on Flipkart' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Flipkart for the exact coverage period offered by American Tourister."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "kamiliant-byte-30l-backpack-nixtdmj",
+      "name": "Kamiliant BYTE 30L Backpack",
+      "shortName": "Kamiliant BYTE 30L Backpack",
+      "brand": "Kamiliant",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Backpacks",
+      "affiliateUrl": "https://fktr.in/nixtdmj",
+      "searchKeywords": "kamiliant byte 30l backpack kamiliant flipkart bags backpacks 30l travel everyday backpack",
+      "seoTitle": "Kamiliant BYTE 30L Backpack | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Kamiliant BYTE 30L Backpack by Kamiliant. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Kamiliant BYTE 30L Backpack by Kamiliant is a practical choice in backpacks for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Flipkart.",
+      "benefits": [
+        "Functional everyday storage from Kamiliant designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Flipkart."
+      ],
+      "bestFor": [
+        "Shoppers comparing Kamiliant backpacks for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Flipkart.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Flipkart before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of Kamiliant BYTE 30L Backpack?",
+          "a": "Prices update frequently. Click 'View Deal on Flipkart' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Flipkart for the exact coverage period offered by Kamiliant."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "mamaearth-rice-water-face-wash-jcz6pju",
+      "name": "Mamaearth Rice Water Face Wash",
+      "shortName": "Mamaearth Rice Water Face Wash",
+      "brand": "Mamaearth",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Beauty",
+      "categorySlug": "beauty",
+      "subCategory": "Face Wash",
+      "affiliateUrl": "https://fktr.in/JcZ6Pju",
+      "searchKeywords": "mamaearth rice water face wash mamaearth flipkart beauty face wash rice water skincare cleanser",
+      "seoTitle": "Mamaearth Rice Water Face Wash | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Mamaearth Rice Water Face Wash by Mamaearth. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Mamaearth Rice Water Face Wash by Mamaearth is an everyday skincare cleanser formulated for daily face-washing routines. Check exact ingredients, skin-type suitability, pack size, and live pricing on Flipkart.",
+      "benefits": [
+        "Everyday facial cleanser from Mamaearth suited for simple morning and evening routines.",
+        "Easy tube/bottle format for home bathrooms or travel pouches.",
+        "Full ingredient list, net volume, and directions are available directly on Flipkart."
+      ],
+      "bestFor": [
+        "Shoppers looking to add a straightforward cleanser to their daily skincare routine.",
+        "Buyers comparing Mamaearth face washes by skin type on Flipkart.",
+        "Anyone who checks full ingredient lists before trying a new skincare product."
+      ],
+      "howToUse": [
+        "Wet your face with lukewarm water and gently massage a small amount onto skin.",
+        "Rinse thoroughly and pat dry with a clean towel.",
+        "Perform a quick patch test first if you have sensitive or reactive skin."
+      ],
+      "checkBeforeBuying": [
+        "Confirm net volume (ml), full ingredient list, and intended skin type on Flipkart.",
+        "Verify manufacturing/expiry window and seller authenticity.",
+        "Check live price, combo offers, and return policy (note: personal care items may be non-returnable)."
+      ],
+      "faqs": [
+        {
+          "q": "Which skin type is this face wash meant for?",
+          "a": "Check the official skin-type guidance and ingredient list on the Flipkart listing, and do a patch test if you have sensitive skin."
+        },
+        {
+          "q": "Where can I check the live price and pack size?",
+          "a": "Click 'View Deal on Flipkart' to confirm current pricing, pack volume, and available multipacks."
+        },
+        {
+          "q": "Can I return opened skincare products?",
+          "a": "Beauty and personal care items often have strict return rules. Review the return policy shown on Flipkart before ordering."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "mamaearth-ubtan-face-wash-vkjehmx",
+      "name": "Mamaearth Ubtan Face Wash",
+      "shortName": "Mamaearth Ubtan Face Wash",
+      "brand": "Mamaearth",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Beauty",
+      "categorySlug": "beauty",
+      "subCategory": "Face Wash",
+      "affiliateUrl": "https://fktr.in/vkjehmX",
+      "searchKeywords": "mamaearth ubtan face wash mamaearth flipkart beauty face wash ubtan skincare face cleanser",
+      "seoTitle": "Mamaearth Ubtan Face Wash | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Mamaearth Ubtan Face Wash by Mamaearth. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Mamaearth Ubtan Face Wash by Mamaearth is an everyday skincare cleanser formulated for daily face-washing routines. Check exact ingredients, skin-type suitability, pack size, and live pricing on Flipkart.",
+      "benefits": [
+        "Everyday facial cleanser from Mamaearth suited for simple morning and evening routines.",
+        "Easy tube/bottle format for home bathrooms or travel pouches.",
+        "Full ingredient list, net volume, and directions are available directly on Flipkart."
+      ],
+      "bestFor": [
+        "Shoppers looking to add a straightforward cleanser to their daily skincare routine.",
+        "Buyers comparing Mamaearth face washes by skin type on Flipkart.",
+        "Anyone who checks full ingredient lists before trying a new skincare product."
+      ],
+      "howToUse": [
+        "Wet your face with lukewarm water and gently massage a small amount onto skin.",
+        "Rinse thoroughly and pat dry with a clean towel.",
+        "Perform a quick patch test first if you have sensitive or reactive skin."
+      ],
+      "checkBeforeBuying": [
+        "Confirm net volume (ml), full ingredient list, and intended skin type on Flipkart.",
+        "Verify manufacturing/expiry window and seller authenticity.",
+        "Check live price, combo offers, and return policy (note: personal care items may be non-returnable)."
+      ],
+      "faqs": [
+        {
+          "q": "Which skin type is this face wash meant for?",
+          "a": "Check the official skin-type guidance and ingredient list on the Flipkart listing, and do a patch test if you have sensitive skin."
+        },
+        {
+          "q": "Where can I check the live price and pack size?",
+          "a": "Click 'View Deal on Flipkart' to confirm current pricing, pack volume, and available multipacks."
+        },
+        {
+          "q": "Can I return opened skincare products?",
+          "a": "Beauty and personal care items often have strict return rules. Review the return policy shown on Flipkart before ordering."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "mamaearth-tea-tree-face-wash-ernttcd",
+      "name": "Mamaearth Tea Tree Face Wash",
+      "shortName": "Mamaearth Tea Tree Face Wash",
+      "brand": "Mamaearth",
+      "store": "Flipkart",
+      "storeSlug": "flipkart",
+      "category": "Beauty",
+      "categorySlug": "beauty",
+      "subCategory": "Face Wash",
+      "affiliateUrl": "https://fktr.in/ErntTCD",
+      "searchKeywords": "mamaearth tea tree face wash mamaearth flipkart beauty face wash tea tree skincare cleanser",
+      "seoTitle": "Mamaearth Tea Tree Face Wash | Flipkart Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Mamaearth Tea Tree Face Wash by Mamaearth. Check live price, sizes, and buyer reviews directly on Flipkart.",
+      "intro": "The Mamaearth Tea Tree Face Wash by Mamaearth is an everyday skincare cleanser formulated for daily face-washing routines. Check exact ingredients, skin-type suitability, pack size, and live pricing on Flipkart.",
+      "benefits": [
+        "Everyday facial cleanser from Mamaearth suited for simple morning and evening routines.",
+        "Easy tube/bottle format for home bathrooms or travel pouches.",
+        "Full ingredient list, net volume, and directions are available directly on Flipkart."
+      ],
+      "bestFor": [
+        "Shoppers looking to add a straightforward cleanser to their daily skincare routine.",
+        "Buyers comparing Mamaearth face washes by skin type on Flipkart.",
+        "Anyone who checks full ingredient lists before trying a new skincare product."
+      ],
+      "howToUse": [
+        "Wet your face with lukewarm water and gently massage a small amount onto skin.",
+        "Rinse thoroughly and pat dry with a clean towel.",
+        "Perform a quick patch test first if you have sensitive or reactive skin."
+      ],
+      "checkBeforeBuying": [
+        "Confirm net volume (ml), full ingredient list, and intended skin type on Flipkart.",
+        "Verify manufacturing/expiry window and seller authenticity.",
+        "Check live price, combo offers, and return policy (note: personal care items may be non-returnable)."
+      ],
+      "faqs": [
+        {
+          "q": "Which skin type is this face wash meant for?",
+          "a": "Check the official skin-type guidance and ingredient list on the Flipkart listing, and do a patch test if you have sensitive skin."
+        },
+        {
+          "q": "Where can I check the live price and pack size?",
+          "a": "Click 'View Deal on Flipkart' to confirm current pricing, pack volume, and available multipacks."
+        },
+        {
+          "q": "Can I return opened skincare products?",
+          "a": "Beauty and personal care items often have strict return rules. Review the return policy shown on Flipkart before ordering."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "max-men-striped-t-shirt-j6bwifp",
+      "name": "MAX Men Striped T-shirt",
+      "shortName": "MAX Men Striped T-shirt",
+      "brand": "MAX",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://ajiio.in/j6BWiFp",
+      "searchKeywords": "max men striped t-shirt max ajio fashion t-shirts men striped casual tee",
+      "seoTitle": "MAX Men Striped T-shirt | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for MAX Men Striped T-shirt by MAX. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The MAX Men Striped T-shirt by MAX is a striped pattern staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Ajio.",
+      "benefits": [
+        "Versatile striped pattern styling from MAX that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Ajio with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing MAX t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Ajio listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of MAX Men Striped T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Ajio' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Ajio?",
+          "a": "Open the size chart on the Ajio product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Ajio seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "dnmx-men-print-t-shirt-xgzkvnu",
+      "name": "DNMX Men Print T-shirt",
+      "shortName": "DNMX Men Print T-shirt",
+      "brand": "DNMX",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://ajiio.in/XgZkvnU",
+      "searchKeywords": "dnmx men print t-shirt dnmx ajio fashion t-shirts men graphic print tee",
+      "seoTitle": "DNMX Men Print T-shirt | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for DNMX Men Print T-shirt by DNMX. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The DNMX Men Print T-shirt by DNMX is a printed design staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Ajio.",
+      "benefits": [
+        "Versatile printed design styling from DNMX that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Ajio with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing DNMX t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Ajio listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of DNMX Men Print T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Ajio' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Ajio?",
+          "a": "Open the size chart on the Ajio product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Ajio seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "teamspirit-men-polo-t-shirt-wnshs7w",
+      "name": "TEAMSPIRIT Men Polo T-shirt",
+      "shortName": "TEAMSPIRIT Men Polo T-shirt",
+      "brand": "TEAMSPIRIT",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://ajiio.in/wNsHs7w",
+      "searchKeywords": "teamspirit men polo t-shirt teamspirit ajio fashion t-shirts men polo collar tee",
+      "seoTitle": "TEAMSPIRIT Men Polo T-shirt | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for TEAMSPIRIT Men Polo T-shirt by TEAMSPIRIT. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The TEAMSPIRIT Men Polo T-shirt by TEAMSPIRIT is a polo collar staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Ajio.",
+      "benefits": [
+        "Versatile polo collar styling from TEAMSPIRIT that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Ajio with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing TEAMSPIRIT t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Ajio listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of TEAMSPIRIT Men Polo T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Ajio' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Ajio?",
+          "a": "Open the size chart on the Ajio product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Ajio seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "adidas-men-bos-t-shirt-pef1ym0",
+      "name": "ADIDAS Men BOS T-shirt",
+      "shortName": "ADIDAS Men BOS T-shirt",
+      "brand": "ADIDAS",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://ajiio.in/pef1ym0",
+      "searchKeywords": "adidas men bos t-shirt adidas ajio fashion t-shirts men sports logo tee",
+      "seoTitle": "ADIDAS Men BOS T-shirt | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for ADIDAS Men BOS T-shirt by ADIDAS. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The ADIDAS Men BOS T-shirt by ADIDAS is a everyday casual staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Ajio.",
+      "benefits": [
+        "Versatile everyday casual styling from ADIDAS that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Ajio with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing ADIDAS t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Ajio listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of ADIDAS Men BOS T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Ajio' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Ajio?",
+          "a": "Open the size chart on the Ajio product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Ajio seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "u-s-polo-assn-men-t-shirt-87jgt9z",
+      "name": "U.S. Polo Assn. Men T-shirt",
+      "shortName": "U.S. Polo Assn. Men T-shirt",
+      "brand": "U.S. Polo Assn.",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://ajiio.in/87JgT9Z",
+      "searchKeywords": "u.s. polo assn. men t-shirt u.s. polo assn. ajio fashion t-shirts men us polo assn tee",
+      "seoTitle": "U.S. Polo Assn. Men T-shirt | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for U.S. Polo Assn. Men T-shirt by U.S. Polo Assn.. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The U.S. Polo Assn. Men T-shirt by U.S. Polo Assn. is a polo collar staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Ajio.",
+      "benefits": [
+        "Versatile polo collar styling from U.S. Polo Assn. that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Ajio with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing U.S. Polo Assn. t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Ajio listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of U.S. Polo Assn. Men T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Ajio' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Ajio?",
+          "a": "Open the size chart on the Ajio product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Ajio seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "gap-men-logo-t-shirt-hkgurcu",
+      "name": "GAP Men Logo T-shirt",
+      "shortName": "GAP Men Logo T-shirt",
+      "brand": "GAP",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://ajiio.in/hkgURcU",
+      "searchKeywords": "gap men logo t-shirt gap ajio fashion t-shirts men logo casual tee",
+      "seoTitle": "GAP Men Logo T-shirt | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for GAP Men Logo T-shirt by GAP. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The GAP Men Logo T-shirt by GAP is a everyday casual staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Ajio.",
+      "benefits": [
+        "Versatile everyday casual styling from GAP that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Ajio with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing GAP t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Ajio listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of GAP Men Logo T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Ajio' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Ajio?",
+          "a": "Open the size chart on the Ajio product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Ajio seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "avaasa-women-floral-kurta-t0ge5ly",
+      "name": "AVAASA Women Floral Kurta",
+      "shortName": "AVAASA Women Floral Kurta",
+      "brand": "AVAASA",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://ajiio.in/T0ge5ly",
+      "searchKeywords": "avaasa women floral kurta avaasa ajio fashion kurtas women floral ethnic kurta",
+      "seoTitle": "AVAASA Women Floral Kurta | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for AVAASA Women Floral Kurta by AVAASA. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The AVAASA Women Floral Kurta from AVAASA offers a floral printed ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Ajio to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic floral printed look by AVAASA designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Ajio provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring AVAASA ethnicwear on Ajio.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Ajio.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does AVAASA Women Floral Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Ajio."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Ajio' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "indian-garage-co-men-jeans-mt4tv1b",
+      "name": "Indian Garage Co. Men Jeans",
+      "shortName": "Indian Garage Co. Men Jeans",
+      "brand": "Indian Garage Co.",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Jeans",
+      "affiliateUrl": "https://ajiio.in/Mt4tV1b",
+      "searchKeywords": "indian garage co. men jeans indian garage co. ajio fashion jeans men denim jeans",
+      "seoTitle": "Indian Garage Co. Men Jeans | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Indian Garage Co. Men Jeans by Indian Garage Co.. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The Indian Garage Co. Men Jeans by Indian Garage Co. is a everyday denim bottom-wear option built for daily outfits with T-shirts, polos, shirts, or sneakers. Check waist sizing, stretch composition, and live pricing on Ajio.",
+      "benefits": [
+        "Dependable everyday denim style from Indian Garage Co. that matches easily with casual tops and footwear.",
+        "Works across college, travel, casual office settings, and weekend plans.",
+        "Full sizing table, rise details, and close-up fabric images are available on Ajio."
+      ],
+      "bestFor": [
+        "Men updating everyday denim essentials.",
+        "Buyers comparing Indian Garage Co. jeans fits and washes on Ajio.",
+        "Shoppers who check inseam length and rise before placing an order."
+      ],
+      "howToUse": [
+        "Compare waist, hip, and inseam measurements on the size chart before selecting a size.",
+        "Wash denim sparingly and inside out to help retain color and shape.",
+        "Air dry in shade rather than using high heat."
+      ],
+      "checkBeforeBuying": [
+        "Check fabric blend (100% cotton vs. stretch cotton/elastane) on Ajio.",
+        "Confirm fit (slim, straight, tapered, or relaxed) and rise height.",
+        "Check live pricing, pin-code delivery timing, and exchange options."
+      ],
+      "faqs": [
+        {
+          "q": "How do I confirm whether Indian Garage Co. Men Jeans is stretchable?",
+          "a": "Open the product specifications on Ajio and check the fabric composition for elastane/spandex percentage."
+        },
+        {
+          "q": "What is the latest price for Indian Garage Co. Men Jeans?",
+          "a": "Denim prices fluctuate with store offers and sizes. Click 'View Deal on Ajio' for the current live price."
+        },
+        {
+          "q": "Should I check inseam length before ordering?",
+          "a": "Yes — comparing the listed inseam with a pair of jeans you already wear helps avoid unnecessary alterations."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "gap-men-straight-jeans-zggi2c6",
+      "name": "GAP Men Straight Jeans",
+      "shortName": "GAP Men Straight Jeans",
+      "brand": "GAP",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Jeans",
+      "affiliateUrl": "https://ajiio.in/ZgGi2c6",
+      "searchKeywords": "gap men straight jeans gap ajio fashion jeans men straight fit denim jeans",
+      "seoTitle": "GAP Men Straight Jeans | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for GAP Men Straight Jeans by GAP. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The GAP Men Straight Jeans by GAP is a straight fit bottom-wear option built for daily outfits with T-shirts, polos, shirts, or sneakers. Check waist sizing, stretch composition, and live pricing on Ajio.",
+      "benefits": [
+        "Dependable straight fit style from GAP that matches easily with casual tops and footwear.",
+        "Works across college, travel, casual office settings, and weekend plans.",
+        "Full sizing table, rise details, and close-up fabric images are available on Ajio."
+      ],
+      "bestFor": [
+        "Men updating everyday denim essentials.",
+        "Buyers comparing GAP jeans fits and washes on Ajio.",
+        "Shoppers who check inseam length and rise before placing an order."
+      ],
+      "howToUse": [
+        "Compare waist, hip, and inseam measurements on the size chart before selecting a size.",
+        "Wash denim sparingly and inside out to help retain color and shape.",
+        "Air dry in shade rather than using high heat."
+      ],
+      "checkBeforeBuying": [
+        "Check fabric blend (100% cotton vs. stretch cotton/elastane) on Ajio.",
+        "Confirm fit (slim, straight, tapered, or relaxed) and rise height.",
+        "Check live pricing, pin-code delivery timing, and exchange options."
+      ],
+      "faqs": [
+        {
+          "q": "How do I confirm whether GAP Men Straight Jeans is stretchable?",
+          "a": "Open the product specifications on Ajio and check the fabric composition for elastane/spandex percentage."
+        },
+        {
+          "q": "What is the latest price for GAP Men Straight Jeans?",
+          "a": "Denim prices fluctuate with store offers and sizes. Click 'View Deal on Ajio' for the current live price."
+        },
+        {
+          "q": "Should I check inseam length before ordering?",
+          "a": "Yes — comparing the listed inseam with a pair of jeans you already wear helps avoid unnecessary alterations."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "puma-men-daze-v2-shoes-s27fimq",
+      "name": "PUMA Men Daze V2 Shoes",
+      "shortName": "PUMA Men Daze V2 Shoes",
+      "brand": "PUMA",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Footwear",
+      "categorySlug": "footwear",
+      "subCategory": "Shoes",
+      "affiliateUrl": "https://ajiio.in/s27FiMq",
+      "searchKeywords": "puma men daze v2 shoes puma ajio footwear shoes men casual sports shoes",
+      "seoTitle": "PUMA Men Daze V2 Shoes | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for PUMA Men Daze V2 Shoes by PUMA. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The PUMA Men Daze V2 Shoes by PUMA is designed for everyday wear, casual outfits, or active routines depending on the sole and upper build. Always verify UK/EU sizing, cushioning details, and live pricing on Ajio.",
+      "benefits": [
+        "Signature PUMA design suited for daily stepping, casual styling, or sports sessions.",
+        "Easy to pair with jeans, joggers, shorts, and athleisure outfits.",
+        "Inspect sole material, upper mesh/synthetic build, and official sizing chart on Ajio."
+      ],
+      "bestFor": [
+        "Shoppers comparing comfortable everyday sneakers or sports shoes.",
+        "Buyers looking specifically for PUMA footwear on Ajio.",
+        "Anyone who checks foot length (cm) alongside UK size before purchasing."
+      ],
+      "howToUse": [
+        "Measure your foot length in centimeters and match it to the brand size chart.",
+        "Wear with clean socks and allow shoes to air out after heavy or outdoor use.",
+        "Spot-clean gently with a soft brush or damp cloth according to the upper material."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact upper material, sole type, and intended activity (casual, running, court, or cricket) on Ajio.",
+        "Read verified buyer notes on sizing (runs true to size, narrow, or snug).",
+        "Check live price, warranty/care terms, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "How do I avoid ordering the wrong shoe size?",
+          "a": "Measure your foot length in cm and match it with the PUMA UK/cm conversion chart on the Ajio product page."
+        },
+        {
+          "q": "Where can I check the current price of PUMA Men Daze V2 Shoes?",
+          "a": "Footwear prices vary by size and promotion. Use the 'View Deal on Ajio' button to see the live price."
+        },
+        {
+          "q": "Are these suitable for washing in a machine?",
+          "a": "Follow the manufacturer care instructions on the listing — most athletic and synthetic shoes are best wiped or hand-cleaned to preserve glue and cushioning."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "puma-court-shatter-sneakers-0iydzxf",
+      "name": "PUMA Court Shatter Sneakers",
+      "shortName": "PUMA Court Shatter Sneakers",
+      "brand": "PUMA",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Footwear",
+      "categorySlug": "footwear",
+      "subCategory": "Sneakers",
+      "affiliateUrl": "https://ajiio.in/0iYDZxf",
+      "searchKeywords": "puma court shatter sneakers puma ajio footwear sneakers court sneakers shoes",
+      "seoTitle": "PUMA Court Shatter Sneakers | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for PUMA Court Shatter Sneakers by PUMA. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The PUMA Court Shatter Sneakers by PUMA is designed for everyday wear, casual outfits, or active routines depending on the sole and upper build. Always verify UK/EU sizing, cushioning details, and live pricing on Ajio.",
+      "benefits": [
+        "Signature PUMA design suited for daily stepping, casual styling, or sports sessions.",
+        "Easy to pair with jeans, joggers, shorts, and athleisure outfits.",
+        "Inspect sole material, upper mesh/synthetic build, and official sizing chart on Ajio."
+      ],
+      "bestFor": [
+        "Shoppers comparing comfortable everyday sneakers or sports shoes.",
+        "Buyers looking specifically for PUMA footwear on Ajio.",
+        "Anyone who checks foot length (cm) alongside UK size before purchasing."
+      ],
+      "howToUse": [
+        "Measure your foot length in centimeters and match it to the brand size chart.",
+        "Wear with clean socks and allow shoes to air out after heavy or outdoor use.",
+        "Spot-clean gently with a soft brush or damp cloth according to the upper material."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact upper material, sole type, and intended activity (casual, running, court, or cricket) on Ajio.",
+        "Read verified buyer notes on sizing (runs true to size, narrow, or snug).",
+        "Check live price, warranty/care terms, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "How do I avoid ordering the wrong shoe size?",
+          "a": "Measure your foot length in cm and match it with the PUMA UK/cm conversion chart on the Ajio product page."
+        },
+        {
+          "q": "Where can I check the current price of PUMA Court Shatter Sneakers?",
+          "a": "Footwear prices vary by size and promotion. Use the 'View Deal on Ajio' button to see the live price."
+        },
+        {
+          "q": "Are these suitable for washing in a machine?",
+          "a": "Follow the manufacturer care instructions on the listing — most athletic and synthetic shoes are best wiped or hand-cleaned to preserve glue and cushioning."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "puma-cricket-square-shoes-o5h4tc2",
+      "name": "PUMA Cricket Square Shoes",
+      "shortName": "PUMA Cricket Square Shoes",
+      "brand": "PUMA",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Footwear",
+      "categorySlug": "footwear",
+      "subCategory": "Sports Shoes",
+      "affiliateUrl": "https://ajiio.in/o5H4tc2",
+      "searchKeywords": "puma cricket square shoes puma ajio footwear sports shoes cricket sports shoes",
+      "seoTitle": "PUMA Cricket Square Shoes | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for PUMA Cricket Square Shoes by PUMA. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The PUMA Cricket Square Shoes by PUMA is designed for everyday wear, casual outfits, or active routines depending on the sole and upper build. Always verify UK/EU sizing, cushioning details, and live pricing on Ajio.",
+      "benefits": [
+        "Signature PUMA design suited for daily stepping, casual styling, or sports sessions.",
+        "Easy to pair with jeans, joggers, shorts, and athleisure outfits.",
+        "Inspect sole material, upper mesh/synthetic build, and official sizing chart on Ajio."
+      ],
+      "bestFor": [
+        "Shoppers comparing comfortable everyday sneakers or sports shoes.",
+        "Buyers looking specifically for PUMA footwear on Ajio.",
+        "Anyone who checks foot length (cm) alongside UK size before purchasing."
+      ],
+      "howToUse": [
+        "Measure your foot length in centimeters and match it to the brand size chart.",
+        "Wear with clean socks and allow shoes to air out after heavy or outdoor use.",
+        "Spot-clean gently with a soft brush or damp cloth according to the upper material."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact upper material, sole type, and intended activity (casual, running, court, or cricket) on Ajio.",
+        "Read verified buyer notes on sizing (runs true to size, narrow, or snug).",
+        "Check live price, warranty/care terms, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "How do I avoid ordering the wrong shoe size?",
+          "a": "Measure your foot length in cm and match it with the PUMA UK/cm conversion chart on the Ajio product page."
+        },
+        {
+          "q": "Where can I check the current price of PUMA Cricket Square Shoes?",
+          "a": "Footwear prices vary by size and promotion. Use the 'View Deal on Ajio' button to see the live price."
+        },
+        {
+          "q": "Are these suitable for washing in a machine?",
+          "a": "Follow the manufacturer care instructions on the listing — most athletic and synthetic shoes are best wiped or hand-cleaned to preserve glue and cushioning."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "zouk-women-handbag-vwg0ctw",
+      "name": "ZOUK Women Handbag",
+      "shortName": "ZOUK Women Handbag",
+      "brand": "ZOUK",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Handbags",
+      "affiliateUrl": "https://ajiio.in/VWG0ctW",
+      "searchKeywords": "zouk women handbag zouk ajio bags handbags women everyday handbag tote",
+      "seoTitle": "ZOUK Women Handbag | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for ZOUK Women Handbag by ZOUK. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The ZOUK Women Handbag by ZOUK is a practical choice in handbags for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Ajio.",
+      "benefits": [
+        "Functional everyday storage from ZOUK designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Ajio."
+      ],
+      "bestFor": [
+        "Shoppers comparing ZOUK handbags for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Ajio.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Ajio before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of ZOUK Women Handbag?",
+          "a": "Prices update frequently. Click 'View Deal on Ajio' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Ajio for the exact coverage period offered by ZOUK."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "mochi-women-satchel-unqgq0y",
+      "name": "MOCHI Women Satchel",
+      "shortName": "MOCHI Women Satchel",
+      "brand": "MOCHI",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Satchels",
+      "affiliateUrl": "https://ajiio.in/UnqGq0Y",
+      "searchKeywords": "mochi women satchel mochi ajio bags satchels women satchel purse bag",
+      "seoTitle": "MOCHI Women Satchel | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for MOCHI Women Satchel by MOCHI. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The MOCHI Women Satchel by MOCHI is a practical choice in satchels for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Ajio.",
+      "benefits": [
+        "Functional everyday storage from MOCHI designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Ajio."
+      ],
+      "bestFor": [
+        "Shoppers comparing MOCHI satchels for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Ajio.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Ajio before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of MOCHI Women Satchel?",
+          "a": "Prices update frequently. Click 'View Deal on Ajio' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Ajio for the exact coverage period offered by MOCHI."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "fastrack-women-shoulder-bag-gt43ldh",
+      "name": "FASTRACK Women Shoulder Bag",
+      "shortName": "FASTRACK Women Shoulder Bag",
+      "brand": "FASTRACK",
+      "store": "Ajio",
+      "storeSlug": "ajio",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Shoulder Bags",
+      "affiliateUrl": "https://ajiio.in/GT43ldH",
+      "searchKeywords": "fastrack women shoulder bag fastrack ajio bags shoulder bags women shoulder bag",
+      "seoTitle": "FASTRACK Women Shoulder Bag | Ajio Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for FASTRACK Women Shoulder Bag by FASTRACK. Check live price, sizes, and buyer reviews directly on Ajio.",
+      "intro": "The FASTRACK Women Shoulder Bag by FASTRACK is a practical choice in shoulder bags for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Ajio.",
+      "benefits": [
+        "Functional everyday storage from FASTRACK designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Ajio."
+      ],
+      "bestFor": [
+        "Shoppers comparing FASTRACK shoulder bags for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Ajio.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Ajio before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of FASTRACK Women Shoulder Bag?",
+          "a": "Prices update frequently. Click 'View Deal on Ajio' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Ajio for the exact coverage period offered by FASTRACK."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "damensch-men-t-shirt-ytxflvk",
+      "name": "DAMENSCH Men T-shirt",
+      "shortName": "DAMENSCH Men T-shirt",
+      "brand": "DAMENSCH",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://myntr.it/YTxFlVk",
+      "searchKeywords": "damensch men t-shirt damensch myntra fashion t-shirts men everyday casual tee",
+      "seoTitle": "DAMENSCH Men T-shirt | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for DAMENSCH Men T-shirt by DAMENSCH. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The DAMENSCH Men T-shirt by DAMENSCH is a everyday casual staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Myntra.",
+      "benefits": [
+        "Versatile everyday casual styling from DAMENSCH that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Myntra with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing DAMENSCH t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Myntra listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of DAMENSCH Men T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Myntra' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Myntra?",
+          "a": "Open the size chart on the Myntra product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Myntra seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "jockey-men-t-shirt-mud7fr0",
+      "name": "Jockey Men T-shirt",
+      "shortName": "Jockey Men T-shirt",
+      "brand": "Jockey",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://myntr.it/mud7fR0",
+      "searchKeywords": "jockey men t-shirt jockey myntra fashion t-shirts men cotton casual tee",
+      "seoTitle": "Jockey Men T-shirt | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Jockey Men T-shirt by Jockey. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Jockey Men T-shirt by Jockey is a everyday casual staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Myntra.",
+      "benefits": [
+        "Versatile everyday casual styling from Jockey that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Myntra with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing Jockey t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Myntra listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of Jockey Men T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Myntra' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Myntra?",
+          "a": "Open the size chart on the Myntra product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Myntra seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "levis-men-t-shirt-sfqqvxj",
+      "name": "Levi's Men T-shirt",
+      "shortName": "Levi's Men T-shirt",
+      "brand": "Levi's",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://myntr.it/SfQQvXJ",
+      "searchKeywords": "levi's men t-shirt levi's myntra fashion t-shirts men levis casual tee",
+      "seoTitle": "Levi's Men T-shirt | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Levi's Men T-shirt by Levi's. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Levi's Men T-shirt by Levi's is a everyday casual staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Myntra.",
+      "benefits": [
+        "Versatile everyday casual styling from Levi's that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Myntra with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing Levi's t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Myntra listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of Levi's Men T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Myntra' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Myntra?",
+          "a": "Open the size chart on the Myntra product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Myntra seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "pepe-jeans-men-t-shirt-tuz2jqt",
+      "name": "Pepe Jeans Men T-shirt",
+      "shortName": "Pepe Jeans Men T-shirt",
+      "brand": "Pepe Jeans",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "T-Shirts",
+      "affiliateUrl": "https://myntr.it/tuZ2Jqt",
+      "searchKeywords": "pepe jeans men t-shirt pepe jeans myntra fashion t-shirts men casual tee",
+      "seoTitle": "Pepe Jeans Men T-shirt | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Pepe Jeans Men T-shirt by Pepe Jeans. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Pepe Jeans Men T-shirt by Pepe Jeans is a everyday casual staple suited for casual outings, college, work-from-home days, and relaxed weekend wear. Check live sizes, fabric details, and current pricing directly on Myntra.",
+      "benefits": [
+        "Versatile everyday casual styling from Pepe Jeans that pairs easily with jeans, chinos, or joggers.",
+        "Easy to layer under jackets, overshirts, or hoodies across seasons.",
+        "Listed on Myntra with official product photos, sizing options, and delivery estimates.",
+        "Simple wardrobe basic that works well for everyday rotation."
+      ],
+      "bestFor": [
+        "Shoppers comparing Pepe Jeans t-shirts for men looking for comfortable daily wear.",
+        "Everyday casual wear, travel packing, and relaxed weekend outfits.",
+        "Buyers who prefer checking real size charts and fabric specs before ordering."
+      ],
+      "howToUse": [
+        "Measure chest and shoulder width against the size chart on the store listing before choosing a size.",
+        "Follow the garment care label for wash temperature and ironing settings to help preserve color and fit.",
+        "Wash similar colors together inside out for longer print or fabric upkeep."
+      ],
+      "checkBeforeBuying": [
+        "Confirm fabric composition (cotton, blend, or polyester) on the Myntra listing.",
+        "Verify exact fit type (regular, slim, or relaxed) and customer fit feedback.",
+        "Check live price, pin-code delivery date, and return/exchange window before ordering."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I check the current price of Pepe Jeans Men T-shirt?",
+          "a": "Online prices and offers change frequently, so we do not hardcode prices. Click 'View Deal on Myntra' to check the live price, sizes, and offers."
+        },
+        {
+          "q": "How should I pick the right size on Myntra?",
+          "a": "Open the size chart on the Myntra product page and compare chest and length measurements with a T-shirt you already own that fits comfortably."
+        },
+        {
+          "q": "Can I return or exchange this if the fit is off?",
+          "a": "Return and exchange eligibility depends on the Myntra seller policy shown on the product page. Always review the return window before checkout."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "indo-era-women-kurta-lm30z9a",
+      "name": "Indo Era Women Kurta",
+      "shortName": "Indo Era Women Kurta",
+      "brand": "Indo Era",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://myntr.it/lM30Z9a",
+      "searchKeywords": "indo era women kurta indo era myntra fashion kurtas women ethnic kurta",
+      "seoTitle": "Indo Era Women Kurta | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Indo Era Women Kurta by Indo Era. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Indo Era Women Kurta from Indo Era offers a straight-cut ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Myntra to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic straight-cut look by Indo Era designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Myntra provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring Indo Era ethnicwear on Myntra.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Myntra.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does Indo Era Women Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Myntra."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Myntra' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "anayna-women-kurta-afpdlwx",
+      "name": "anayna Women Kurta",
+      "shortName": "anayna Women Kurta",
+      "brand": "anayna",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://myntr.it/aFPDLwX",
+      "searchKeywords": "anayna women kurta anayna myntra fashion kurtas women everyday kurta",
+      "seoTitle": "anayna Women Kurta | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for anayna Women Kurta by anayna. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The anayna Women Kurta from anayna offers a straight-cut ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Myntra to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic straight-cut look by anayna designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Myntra provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring anayna ethnicwear on Myntra.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Myntra.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does anayna Women Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Myntra."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Myntra' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "rimline-women-kurta-mbrj15d",
+      "name": "Rimline Women Kurta",
+      "shortName": "Rimline Women Kurta",
+      "brand": "Rimline",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Kurtas",
+      "affiliateUrl": "https://myntr.it/mbrJ15d",
+      "searchKeywords": "rimline women kurta rimline myntra fashion kurtas women ethnic kurta",
+      "seoTitle": "Rimline Women Kurta | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Rimline Women Kurta by Rimline. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Rimline Women Kurta from Rimline offers a straight-cut ethnic silhouette suited for festive gatherings, office ethnic days, and everyday wear. Visit Myntra to inspect fabric details, colors, sizes, and live pricing.",
+      "benefits": [
+        "Classic straight-cut look by Rimline designed for versatile ethnic and casual pairing.",
+        "Pairs cleanly with straight pants, palazzos, leggings, or dupattas.",
+        "Official listing on Myntra provides detailed photos, size options, and care instructions.",
+        "Comfortable option for daytime outings, family events, and casual office wear."
+      ],
+      "bestFor": [
+        "Women looking for everyday or festive-ready kurtas without guesswork.",
+        "Shoppers exploring Rimline ethnicwear on Myntra.",
+        "Those who prefer styling one kurta across multiple bottoms and accessories."
+      ],
+      "howToUse": [
+        "Check bust, waist, and kurta length measurements against the retailer size guide.",
+        "Review the wash care label — especially for embellished or printed sections.",
+        "Steam or iron inside out on the recommended fabric setting to keep prints neat."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact fabric type, sleeve length, and neckline details on Myntra.",
+        "Confirm whether the listing includes only the kurta or a full bottom/dupatta set.",
+        "Review live price, color photos, delivery estimate, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "Does Rimline Women Kurta include bottoms or a dupatta?",
+          "a": "Most standalone kurta listings include only the kurta unless noted otherwise. Check the 'Package Contains' or product details section on Myntra."
+        },
+        {
+          "q": "Where can I see the current price and sizes?",
+          "a": "Click 'View Deal on Myntra' to view live pricing, available sizes, and color options directly on the retailer page."
+        },
+        {
+          "q": "How do I care for printed or embellished kurtas?",
+          "a": "Always follow the garment care tag and turn prints or embellishments inside out before washing or ironing."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "snitch-men-jeans-f9w5tdv",
+      "name": "Snitch Men Jeans",
+      "shortName": "Snitch Men Jeans",
+      "brand": "Snitch",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Jeans",
+      "affiliateUrl": "https://myntr.it/f9W5TdV",
+      "searchKeywords": "snitch men jeans snitch myntra fashion jeans men denim jeans",
+      "seoTitle": "Snitch Men Jeans | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Snitch Men Jeans by Snitch. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Snitch Men Jeans by Snitch is a everyday denim bottom-wear option built for daily outfits with T-shirts, polos, shirts, or sneakers. Check waist sizing, stretch composition, and live pricing on Myntra.",
+      "benefits": [
+        "Dependable everyday denim style from Snitch that matches easily with casual tops and footwear.",
+        "Works across college, travel, casual office settings, and weekend plans.",
+        "Full sizing table, rise details, and close-up fabric images are available on Myntra."
+      ],
+      "bestFor": [
+        "Men updating everyday denim essentials.",
+        "Buyers comparing Snitch jeans fits and washes on Myntra.",
+        "Shoppers who check inseam length and rise before placing an order."
+      ],
+      "howToUse": [
+        "Compare waist, hip, and inseam measurements on the size chart before selecting a size.",
+        "Wash denim sparingly and inside out to help retain color and shape.",
+        "Air dry in shade rather than using high heat."
+      ],
+      "checkBeforeBuying": [
+        "Check fabric blend (100% cotton vs. stretch cotton/elastane) on Myntra.",
+        "Confirm fit (slim, straight, tapered, or relaxed) and rise height.",
+        "Check live pricing, pin-code delivery timing, and exchange options."
+      ],
+      "faqs": [
+        {
+          "q": "How do I confirm whether Snitch Men Jeans is stretchable?",
+          "a": "Open the product specifications on Myntra and check the fabric composition for elastane/spandex percentage."
+        },
+        {
+          "q": "What is the latest price for Snitch Men Jeans?",
+          "a": "Denim prices fluctuate with store offers and sizes. Click 'View Deal on Myntra' for the current live price."
+        },
+        {
+          "q": "Should I check inseam length before ordering?",
+          "a": "Yes — comparing the listed inseam with a pair of jeans you already wear helps avoid unnecessary alterations."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "pepe-jeans-men-jeans-ubegrme",
+      "name": "Pepe Jeans Men Jeans",
+      "shortName": "Pepe Jeans Men Jeans",
+      "brand": "Pepe Jeans",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Jeans",
+      "affiliateUrl": "https://myntr.it/uBegRME",
+      "searchKeywords": "pepe jeans men jeans pepe jeans myntra fashion jeans men denim jeans",
+      "seoTitle": "Pepe Jeans Men Jeans | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Pepe Jeans Men Jeans by Pepe Jeans. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Pepe Jeans Men Jeans by Pepe Jeans is a everyday denim bottom-wear option built for daily outfits with T-shirts, polos, shirts, or sneakers. Check waist sizing, stretch composition, and live pricing on Myntra.",
+      "benefits": [
+        "Dependable everyday denim style from Pepe Jeans that matches easily with casual tops and footwear.",
+        "Works across college, travel, casual office settings, and weekend plans.",
+        "Full sizing table, rise details, and close-up fabric images are available on Myntra."
+      ],
+      "bestFor": [
+        "Men updating everyday denim essentials.",
+        "Buyers comparing Pepe Jeans jeans fits and washes on Myntra.",
+        "Shoppers who check inseam length and rise before placing an order."
+      ],
+      "howToUse": [
+        "Compare waist, hip, and inseam measurements on the size chart before selecting a size.",
+        "Wash denim sparingly and inside out to help retain color and shape.",
+        "Air dry in shade rather than using high heat."
+      ],
+      "checkBeforeBuying": [
+        "Check fabric blend (100% cotton vs. stretch cotton/elastane) on Myntra.",
+        "Confirm fit (slim, straight, tapered, or relaxed) and rise height.",
+        "Check live pricing, pin-code delivery timing, and exchange options."
+      ],
+      "faqs": [
+        {
+          "q": "How do I confirm whether Pepe Jeans Men Jeans is stretchable?",
+          "a": "Open the product specifications on Myntra and check the fabric composition for elastane/spandex percentage."
+        },
+        {
+          "q": "What is the latest price for Pepe Jeans Men Jeans?",
+          "a": "Denim prices fluctuate with store offers and sizes. Click 'View Deal on Myntra' for the current live price."
+        },
+        {
+          "q": "Should I check inseam length before ordering?",
+          "a": "Yes — comparing the listed inseam with a pair of jeans you already wear helps avoid unnecessary alterations."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "highlander-men-jeans-i8dzpnf",
+      "name": "Highlander Men Jeans",
+      "shortName": "Highlander Men Jeans",
+      "brand": "Highlander",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Fashion",
+      "categorySlug": "fashion",
+      "subCategory": "Jeans",
+      "affiliateUrl": "https://myntr.it/i8dZpnf",
+      "searchKeywords": "highlander men jeans highlander myntra fashion jeans men denim jeans",
+      "seoTitle": "Highlander Men Jeans | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Highlander Men Jeans by Highlander. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Highlander Men Jeans by Highlander is a everyday denim bottom-wear option built for daily outfits with T-shirts, polos, shirts, or sneakers. Check waist sizing, stretch composition, and live pricing on Myntra.",
+      "benefits": [
+        "Dependable everyday denim style from Highlander that matches easily with casual tops and footwear.",
+        "Works across college, travel, casual office settings, and weekend plans.",
+        "Full sizing table, rise details, and close-up fabric images are available on Myntra."
+      ],
+      "bestFor": [
+        "Men updating everyday denim essentials.",
+        "Buyers comparing Highlander jeans fits and washes on Myntra.",
+        "Shoppers who check inseam length and rise before placing an order."
+      ],
+      "howToUse": [
+        "Compare waist, hip, and inseam measurements on the size chart before selecting a size.",
+        "Wash denim sparingly and inside out to help retain color and shape.",
+        "Air dry in shade rather than using high heat."
+      ],
+      "checkBeforeBuying": [
+        "Check fabric blend (100% cotton vs. stretch cotton/elastane) on Myntra.",
+        "Confirm fit (slim, straight, tapered, or relaxed) and rise height.",
+        "Check live pricing, pin-code delivery timing, and exchange options."
+      ],
+      "faqs": [
+        {
+          "q": "How do I confirm whether Highlander Men Jeans is stretchable?",
+          "a": "Open the product specifications on Myntra and check the fabric composition for elastane/spandex percentage."
+        },
+        {
+          "q": "What is the latest price for Highlander Men Jeans?",
+          "a": "Denim prices fluctuate with store offers and sizes. Click 'View Deal on Myntra' for the current live price."
+        },
+        {
+          "q": "Should I check inseam length before ordering?",
+          "a": "Yes — comparing the listed inseam with a pair of jeans you already wear helps avoid unnecessary alterations."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "hrx-men-sports-shoes-mizkcxs",
+      "name": "HRX Men Sports Shoes",
+      "shortName": "HRX Men Sports Shoes",
+      "brand": "HRX",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Footwear",
+      "categorySlug": "footwear",
+      "subCategory": "Sports Shoes",
+      "affiliateUrl": "https://myntr.it/mIZKCxS",
+      "searchKeywords": "hrx men sports shoes hrx myntra footwear sports shoes men running training sports shoes",
+      "seoTitle": "HRX Men Sports Shoes | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for HRX Men Sports Shoes by HRX. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The HRX Men Sports Shoes by HRX is designed for everyday wear, casual outfits, or active routines depending on the sole and upper build. Always verify UK/EU sizing, cushioning details, and live pricing on Myntra.",
+      "benefits": [
+        "Signature HRX design suited for daily stepping, casual styling, or sports sessions.",
+        "Easy to pair with jeans, joggers, shorts, and athleisure outfits.",
+        "Inspect sole material, upper mesh/synthetic build, and official sizing chart on Myntra."
+      ],
+      "bestFor": [
+        "Shoppers comparing comfortable everyday sneakers or sports shoes.",
+        "Buyers looking specifically for HRX footwear on Myntra.",
+        "Anyone who checks foot length (cm) alongside UK size before purchasing."
+      ],
+      "howToUse": [
+        "Measure your foot length in centimeters and match it to the brand size chart.",
+        "Wear with clean socks and allow shoes to air out after heavy or outdoor use.",
+        "Spot-clean gently with a soft brush or damp cloth according to the upper material."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact upper material, sole type, and intended activity (casual, running, court, or cricket) on Myntra.",
+        "Read verified buyer notes on sizing (runs true to size, narrow, or snug).",
+        "Check live price, warranty/care terms, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "How do I avoid ordering the wrong shoe size?",
+          "a": "Measure your foot length in cm and match it with the HRX UK/cm conversion chart on the Myntra product page."
+        },
+        {
+          "q": "Where can I check the current price of HRX Men Sports Shoes?",
+          "a": "Footwear prices vary by size and promotion. Use the 'View Deal on Myntra' button to see the live price."
+        },
+        {
+          "q": "Are these suitable for washing in a machine?",
+          "a": "Follow the manufacturer care instructions on the listing — most athletic and synthetic shoes are best wiped or hand-cleaned to preserve glue and cushioning."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "campus-men-sports-shoes-cdx3a7c",
+      "name": "Campus Men Sports Shoes",
+      "shortName": "Campus Men Sports Shoes",
+      "brand": "Campus",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Footwear",
+      "categorySlug": "footwear",
+      "subCategory": "Sports Shoes",
+      "affiliateUrl": "https://myntr.it/CdX3A7c",
+      "searchKeywords": "campus men sports shoes campus myntra footwear sports shoes men running sports shoes",
+      "seoTitle": "Campus Men Sports Shoes | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Campus Men Sports Shoes by Campus. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Campus Men Sports Shoes by Campus is designed for everyday wear, casual outfits, or active routines depending on the sole and upper build. Always verify UK/EU sizing, cushioning details, and live pricing on Myntra.",
+      "benefits": [
+        "Signature Campus design suited for daily stepping, casual styling, or sports sessions.",
+        "Easy to pair with jeans, joggers, shorts, and athleisure outfits.",
+        "Inspect sole material, upper mesh/synthetic build, and official sizing chart on Myntra."
+      ],
+      "bestFor": [
+        "Shoppers comparing comfortable everyday sneakers or sports shoes.",
+        "Buyers looking specifically for Campus footwear on Myntra.",
+        "Anyone who checks foot length (cm) alongside UK size before purchasing."
+      ],
+      "howToUse": [
+        "Measure your foot length in centimeters and match it to the brand size chart.",
+        "Wear with clean socks and allow shoes to air out after heavy or outdoor use.",
+        "Spot-clean gently with a soft brush or damp cloth according to the upper material."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact upper material, sole type, and intended activity (casual, running, court, or cricket) on Myntra.",
+        "Read verified buyer notes on sizing (runs true to size, narrow, or snug).",
+        "Check live price, warranty/care terms, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "How do I avoid ordering the wrong shoe size?",
+          "a": "Measure your foot length in cm and match it with the Campus UK/cm conversion chart on the Myntra product page."
+        },
+        {
+          "q": "Where can I check the current price of Campus Men Sports Shoes?",
+          "a": "Footwear prices vary by size and promotion. Use the 'View Deal on Myntra' button to see the live price."
+        },
+        {
+          "q": "Are these suitable for washing in a machine?",
+          "a": "Follow the manufacturer care instructions on the listing — most athletic and synthetic shoes are best wiped or hand-cleaned to preserve glue and cushioning."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "hrx-unisex-sports-shoes-fvvjgds",
+      "name": "HRX Unisex Sports Shoes",
+      "shortName": "HRX Unisex Sports Shoes",
+      "brand": "HRX",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Footwear",
+      "categorySlug": "footwear",
+      "subCategory": "Sports Shoes",
+      "affiliateUrl": "https://myntr.it/fVVjgdS",
+      "searchKeywords": "hrx unisex sports shoes hrx myntra footwear sports shoes unisex running training sports shoes",
+      "seoTitle": "HRX Unisex Sports Shoes | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for HRX Unisex Sports Shoes by HRX. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The HRX Unisex Sports Shoes by HRX is designed for everyday wear, casual outfits, or active routines depending on the sole and upper build. Always verify UK/EU sizing, cushioning details, and live pricing on Myntra.",
+      "benefits": [
+        "Signature HRX design suited for daily stepping, casual styling, or sports sessions.",
+        "Easy to pair with jeans, joggers, shorts, and athleisure outfits.",
+        "Inspect sole material, upper mesh/synthetic build, and official sizing chart on Myntra."
+      ],
+      "bestFor": [
+        "Shoppers comparing comfortable everyday sneakers or sports shoes.",
+        "Buyers looking specifically for HRX footwear on Myntra.",
+        "Anyone who checks foot length (cm) alongside UK size before purchasing."
+      ],
+      "howToUse": [
+        "Measure your foot length in centimeters and match it to the brand size chart.",
+        "Wear with clean socks and allow shoes to air out after heavy or outdoor use.",
+        "Spot-clean gently with a soft brush or damp cloth according to the upper material."
+      ],
+      "checkBeforeBuying": [
+        "Verify exact upper material, sole type, and intended activity (casual, running, court, or cricket) on Myntra.",
+        "Read verified buyer notes on sizing (runs true to size, narrow, or snug).",
+        "Check live price, warranty/care terms, and return policy."
+      ],
+      "faqs": [
+        {
+          "q": "How do I avoid ordering the wrong shoe size?",
+          "a": "Measure your foot length in cm and match it with the HRX UK/cm conversion chart on the Myntra product page."
+        },
+        {
+          "q": "Where can I check the current price of HRX Unisex Sports Shoes?",
+          "a": "Footwear prices vary by size and promotion. Use the 'View Deal on Myntra' button to see the live price."
+        },
+        {
+          "q": "Are these suitable for washing in a machine?",
+          "a": "Follow the manufacturer care instructions on the listing — most athletic and synthetic shoes are best wiped or hand-cleaned to preserve glue and cushioning."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "mochi-women-handbag-qc99c7m",
+      "name": "Mochi Women Handbag",
+      "shortName": "Mochi Women Handbag",
+      "brand": "Mochi",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Handbags",
+      "affiliateUrl": "https://myntr.it/qc99c7M",
+      "searchKeywords": "mochi women handbag mochi myntra bags handbags women handbag purse",
+      "seoTitle": "Mochi Women Handbag | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Mochi Women Handbag by Mochi. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Mochi Women Handbag by Mochi is a practical choice in handbags for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Myntra.",
+      "benefits": [
+        "Functional everyday storage from Mochi designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Myntra."
+      ],
+      "bestFor": [
+        "Shoppers comparing Mochi handbags for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Myntra.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Myntra before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of Mochi Women Handbag?",
+          "a": "Prices update frequently. Click 'View Deal on Myntra' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Myntra for the exact coverage period offered by Mochi."
+        }
+      ],
+      "dateAdded": "2026-12-25"
+    },
+    {
+      "slug": "zouk-women-handbag-0gx8w3y",
+      "name": "Zouk Women Handbag",
+      "shortName": "Zouk Women Handbag",
+      "brand": "Zouk",
+      "store": "Myntra",
+      "storeSlug": "myntra",
+      "category": "Bags",
+      "categorySlug": "bags",
+      "subCategory": "Handbags",
+      "affiliateUrl": "https://myntr.it/0gx8W3Y",
+      "searchKeywords": "zouk women handbag zouk myntra bags handbags women everyday handbag",
+      "seoTitle": "Zouk Women Handbag | Myntra Deal – My Budget Deal 99",
+      "seoDescription": "Details, highlights, care tips, and FAQs for Zouk Women Handbag by Zouk. Check live price, sizes, and buyer reviews directly on Myntra.",
+      "intro": "The Zouk Women Handbag by Zouk is a practical choice in handbags for commuting, college, work, or daily errands. Confirm exact dimensions, compartment layout, material, and live pricing on Myntra.",
+      "benefits": [
+        "Functional everyday storage from Zouk designed for daily essentials.",
+        "Easy to carry for office commutes, college days, weekend trips, or errands.",
+        "Detailed capacity, strap, and pocket photos are listed directly on Myntra."
+      ],
+      "bestFor": [
+        "Shoppers comparing Zouk handbags for everyday use.",
+        "Students, commuters, and travelers who want organized storage.",
+        "Buyers who verify laptop compatibility or strap drop length before ordering."
+      ],
+      "howToUse": [
+        "Compare bag dimensions (length, width, height) with the items you carry daily, such as a laptop or bottle.",
+        "Avoid overloading seams and zippers beyond normal everyday weight.",
+        "Wipe clean with a soft cloth and follow care instructions for fabric or faux leather surfaces."
+      ],
+      "checkBeforeBuying": [
+        "Confirm capacity (liters), compartment count, and material on Myntra.",
+        "Verify water-resistance claims and warranty coverage if applicable.",
+        "Check live price, delivery timing, and return/replacement terms."
+      ],
+      "faqs": [
+        {
+          "q": "Will this fit my laptop or daily essentials?",
+          "a": "Measure your device diagonally and compare it with the exact dimensions listed on Myntra before purchasing."
+        },
+        {
+          "q": "Where do I check the current price of Zouk Women Handbag?",
+          "a": "Prices update frequently. Click 'View Deal on Myntra' to view live pricing and seller availability."
+        },
+        {
+          "q": "Is there a warranty on this bag?",
+          "a": "Check the product details and warranty tab on Myntra for the exact coverage period offered by Zouk."
+        }
+      ],
+      "dateAdded": "2026-12-25"
     }
   ]
 }
