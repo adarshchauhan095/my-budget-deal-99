@@ -1,0 +1,199 @@
+{
+  "site": {
+    "name": "My Budget Deal 99",
+    "baseUrl": "https://adarshchauhan095.github.io/my-budget-deal-99",
+    "disclosure": "#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.",
+    "allCategories": [
+      { "slug": "kitchen", "name": "Kitchen", "description": "Roz ke kitchen kaam ko aasan banane wale useful tools aur electric choppers." },
+      { "slug": "home", "name": "Home", "description": "Ghar aur furniture ko safe aur saaf rakhne wale practical covers aur essentials." },
+      { "slug": "beauty", "name": "Beauty", "description": "Daily beauty aur skincare utility finds." },
+      { "slug": "personal-care", "name": "Personal Care", "description": "Grooming aur self-care ke useful products." },
+      { "slug": "fashion", "name": "Fashion", "description": "Everyday wear aur practical fashion picks." },
+      { "slug": "toys", "name": "Toys", "description": "Kids ke liye fun aur useful toys." }
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/mybudgetdeal99",
+      "youtube": "https://www.youtube.com/@MyBudgetDeal99",
+      "telegram": "https://t.me/budgetdeal99"
+    }
+  },
+  "products": [
+    {
+      "slug": "pigeon-ultra-fast-electric-chopper-400w-600ml",
+      "name": "Pigeon Ultra Fast Electric Chopper 400W 600ml",
+      "shortName": "Pigeon 400W Electric Chopper (600ml)",
+      "brand": "Pigeon",
+      "category": "Kitchen",
+      "categorySlug": "kitchen",
+      "affiliateUrl": "https://link.amazon/B0imZzfRz",
+      "shortBenefit": "400W motor aur 600ml bowl ke saath pyaaz, lasun aur sabzi jaldi chop karein.",
+      "cardTag": "400W • 600ml",
+      "searchKeywords": "pyaaz kaatne ki machine electric chopper vegetable chopper sabzi chopper lasun mirchi chopper pigeon 400w 600ml kitchen chopper",
+      "seoTitle": "Pigeon Ultra Fast Electric Chopper 400W 600ml | Kitchen Deal – My Budget Deal 99",
+      "seoDescription": "Pigeon Ultra Fast Electric Chopper 400W 600ml ke fayde, kiske liye sahi hai, use karne ka tarika aur FAQ. Latest price aur availability Amazon par dekhein.",
+      "intro": "Agar roz pyaaz kaatne me waqt lagta hai ya aankhon me jalan hoti hai, to Pigeon Ultra Fast Electric Chopper 400W 600ml ek practical kitchen helper hai. 600ml capacity roz ki sabzi tadka, chutney aur salad prep ke liye kaam aati hai.",
+      "benefits": [
+        "400W electric motor se pyaaz, lasun, adrak, mirchi aur naram sabziyan haath se kaatne ke muqable kaafi jaldi chop hoti hain.",
+        "600ml bowl size Indian family ke rozana tadka, salsa ya gravy base banane ke liye balanced capacity deta hai.",
+        "Compact design hone ki wajah se chhoti kitchen shelf ya slab par aasani se store ho jata hai.",
+        "Electric operation se manual string-pull chopper jaisi baar-baar kheenchne ki mehnat nahi lagti.",
+        "Cooking prep ka time bachane ke liye kaam aata hai, khaaskar subah ke breakfast aur office tiffin ke dauran."
+      ],
+      "bestFor": [
+        "Jin gharo me roz tadka, pyaaz-tamatar masala ya chutney banti hai.",
+        "Working professionals aur students jo jaldi khana banana chahte hain.",
+        "Jo manual chopper ya chaaku se pyaaz kaatne ki jagah simple electric option chahte hain.",
+        "Chhoti se medium family jinki daily chopping need 600ml bowl me poori ho jati hai."
+      ],
+      "howToUse": [
+        "Pehle sabzi ko chhote-medium tukdon me kaat kar bowl me daalein aur blade properly lock karein.",
+        "Bowl ko overfill na karein; lid ko sahi se band karke hi motor unit upar lagayein.",
+        "Chhote pulses (2–3 second ke intervals) me chalayein taaki pyaaz paste na ban jaye aur texture aapki pasand ka rahe.",
+        "Kaam hone ke baad plug nikaal kar blade ko savdhani se alag karein aur bowl saaf kar lein (motor unit ko paani me na duboyein)."
+      ],
+      "checkBeforeBuying": [
+        "Amazon page par blade material, bowl material (plastic/glass) aur box contents confirm kar lein.",
+        "Warranty duration aur Pigeon service center availability apne shehar me check karein.",
+        "Motor overheat protection aur exact wattage/plug specs listing me padh lein.",
+        "Current price, delivery date aur return policy hamesha Amazon par check karein."
+      ],
+      "faqs": [
+        {
+          "q": "Kya isme pyaaz, lasun aur tamatar aasani se chop ho sakte hain?",
+          "a": "Haan, 400W electric chopper pyaaz, lasun, adrak, mirchi aur aam sabziyon ki chopping ke liye hi design hota hai. Behtar result ke liye sabzi ko chhote tukdon me daal kar pulse mode me chalayein."
+        },
+        {
+          "q": "600ml capacity kitne logon ke khane ke liye sahi rehti hai?",
+          "a": "600ml bowl daily tadka, chutney aur 2–4 logon ki sabzi prep ke liye practical size maana jata hai. Ek saath bahut zyada quantity chop karne se pehle batch me chalana behtar rehta hai."
+        },
+        {
+          "q": "Kya motor unit ko paani se dho sakte hain?",
+          "a": "Nahi, kisi bhi electric chopper ke motor head ko paani ke neeche nahi dhona chahiye. Sirf bowl aur blade ko dhoyein aur motor unit ko halka geela ya sukhe kapde se saaf karein."
+        },
+        {
+          "q": "Pigeon 400W Electric Chopper ka latest price aur warranty kaise check karein?",
+          "a": "Price aur offers badalte rehte hain, isliye hum yahan fixed price nahi likhte. Sahi price, warranty aur customer reviews dekhne ke liye upar ya neeche diye gaye 'Amazon par dekho' button par click karein."
+        }
+      ],
+      "dateAdded": "2026-12-24"
+    },
+    {
+      "slug": "taococo-polyester-recliner-slipcover-waterproof-2-seater-brown",
+      "name": "TAOCOCO Polyester Recliner Slipcover Waterproof 2 Seater Brown",
+      "shortName": "TAOCOCO Waterproof 2 Seater Recliner Cover (Brown)",
+      "brand": "TAOCOCO",
+      "category": "Home",
+      "categorySlug": "home",
+      "affiliateUrl": "https://link.amazon/B0hrgRB87",
+      "shortBenefit": "2 seater recliner ko paani ke chhinte aur dhool se bachaye — waterproof brown cover.",
+      "cardTag": "2 Seater • Waterproof",
+      "searchKeywords": "sofa cover waterproof recliner cover 2 seater recliner slipcover brown sofa protector polyester sofa cover taococo",
+      "seoTitle": "TAOCOCO Polyester Recliner Slipcover Waterproof 2 Seater Brown | Home Deal – My Budget Deal 99",
+      "seoDescription": "TAOCOCO 2 seater waterproof recliner sofa cover (Brown) ki khaas baatein, fitting tips, use karne ka tarika aur FAQ. Price aur size Amazon par check karein.",
+      "intro": "Ghar ke 2 seater recliner sofa ko chai, paani girne, dhool aur roz ke istemaal se bachana chahte hain to waterproof sofa cover ek kaam ki cheez hai. TAOCOCO ka ye brown polyester recliner slipcover furniture ko clean look dene ke liye banaya gaya hai.",
+      "benefits": [
+        "Waterproof slipcover design recliner seat ko achanak gire paani, chai ya drinks se bachane me madad karta hai.",
+        "Polyester fabric daily use ke liye smooth aur practical cover layer deta hai.",
+        "2 seater recliner layout ke liye design kiya gaya hai, jo living room ke standard double recliner ko cover karne me madad karta hai.",
+        "Brown color neutral aur earthy look deta hai, jisse zyada tar Indian living room interiors ke saath aasani se match ho jata hai.",
+        "Purane ya thode gande ho chuke sofa ko naya sa dikhane aur naye recliner ko safe rakhne dono ke kaam aata hai."
+      ],
+      "bestFor": [
+        "Chhote bachhon wale ghar jahan sofa par paani, juice ya khana girne ka darr rehta hai.",
+        "Jin logon ne naya 2 seater recliner liya hai aur uski original upholstery safe rakhna chahte hain.",
+        "Rented flat ya living room jahan purane sofa ka look refresh karna ho.",
+        "Ghar jahan dhool-mitti ki wajah se sofa jaldi ganda ho jata hai."
+      ],
+      "howToUse": [
+        "Cover lagane se pehle apne 2 seater recliner ki chaudai (width) aur backrest ka size naap lein.",
+        "Slipcover ko sofa par phaila kar backrest, seat aur armrests par barabar set karein.",
+        "Amazon listing me bataye gaye straps, flaps ya tuck-in strips (agar included hon) ko sahi jagah fit karein taaki cover baar-baar sarke nahi.",
+        "Safai se pehle product tag/listing ke washing instructions zaroor padhein."
+      ],
+      "checkBeforeBuying": [
+        "Apne 2 seater recliner ka exact size aur seat width Amazon listing ke size chart se zaroor match karein.",
+        "Confirm karein ki aapke recliner me center console hai ya nahi, taaki fitting sahi rahe.",
+        "Listing me waterproof level, strap count aur machine-wash instructions check karein.",
+        "Current price, Brown shade ki real photos aur return policy Amazon par check karein."
+      ],
+      "faqs": [
+        {
+          "q": "Kya ye sofa cover 2 seater recliner ke alawa normal sofa par chalega?",
+          "a": "Ye specifically 2 seater recliner slipcover ke taur par listed hai. Normal sofa par fitting alag ho sakti hai, isliye kharidne se pehle Amazon par diya gaya size chart apne sofa ke measurements se zaroor mila lein."
+        },
+        {
+          "q": "Waterproof cover ka matlab kya hai — chai ya paani girne par kya karein?",
+          "a": "Waterproof slipcover surface ko spills se bachane me madad karta hai, lekin kisi bhi liquid ke girte hi usko sukhe kapde se turant ponch dena best practice hai. Exact waterproof specification ke liye Amazon product description check karein."
+        },
+        {
+          "q": "Cover ko kaise dhona aur maintain karna chahiye?",
+          "a": "Exact wash temperature aur machine-wash ya gentle-wash guidelines har variant me alag ho sakti hain. Order karne se pehle ya dhone se pehle Amazon listing aur cover ke care label ko zaroor padhein."
+        },
+        {
+          "q": "TAOCOCO 2 Seater Recliner Slipcover ka current price kahan milega?",
+          "a": "Amazon par prices aur discounts samay ke saath badalte rehte hain. Taaza price, delivery time aur stock status dekhne ke liye 'Amazon par dekho' button par click karein."
+        }
+      ],
+      "dateAdded": "2026-12-24"
+    },
+    {
+      "slug": "taococo-loveseat-recliner-cover-with-console-pet-cover-ink-black",
+      "name": "TAOCOCO Loveseat Recliner Cover with Console Pet Cover Ink Black",
+      "shortName": "TAOCOCO Loveseat Recliner Cover with Console (Ink Black)",
+      "brand": "TAOCOCO",
+      "category": "Home",
+      "categorySlug": "home",
+      "affiliateUrl": "https://link.amazon/B0e4Pw32W",
+      "shortBenefit": "Console wale loveseat recliner ke liye ink black pet cover — baal aur dhool se safety.",
+      "cardTag": "With Console • Pet Cover",
+      "searchKeywords": "recliner cover with console loveseat recliner cover pet cover for sofa dog cat sofa cover ink black sofa cover taococo",
+      "seoTitle": "TAOCOCO Loveseat Recliner Cover with Console Pet Cover Ink Black | Home Deal – My Budget Deal 99",
+      "seoDescription": "Center console wale loveseat recliner ke liye TAOCOCO Pet Cover (Ink Black) ke fayde, kiske liye sahi hai, fitting guide aur FAQ. Price Amazon par check karein.",
+      "intro": "Center console wale loveseat recliner par normal cover sahi se fit nahi hota. TAOCOCO ka ye Ink Black pet cover khaaskar console wale loveseat recliner ke liye banaya gaya hai, taaki pets ke baal, panje aur roz ki dhool se sofa safe rahe.",
+      "benefits": [
+        "Console wale loveseat recliner ke shape ke hisaab se bana hai, jisme regular flat cover ki tarah beech ka hissa ajeeb nahi dikhta.",
+        "Pet cover ke roop me designed hai, jo pets ke baal, dhool aur roz ke nishan se sofa upholstery ko bachane me madad karta hai.",
+        "Ink Black color deep aur classic look deta hai, aur halka daily dirt ya scuff easily nazar nahi aata.",
+        "Armrests aur seating area ke liye dedicated coverage dene se cleaning ka kaam kaafi aasan ho jata hai.",
+        "Ghar me pets ya frequent guests hone par furniture ki original fabric lifespan badhane me helpful option hai."
+      ],
+      "bestFor": [
+        "Jin logon ke paas center console wala loveseat (2-seater) recliner sofa hai.",
+        "Pet owners (dog/cat wale ghar) jo sofa ko baal aur dirt se bachana chahte hain.",
+        "Dark theme ya modern Ink Black look pasand karne wale living rooms ke liye.",
+        "Jo log sofa clean rakhne ke liye easily removable protector cover chahte hain."
+      ],
+      "howToUse": [
+        "Pehle apne loveseat recliner ke console ki width aur dono seats ka measurement le kar size chart se match karein.",
+        "Cover ko sofa par lagakar console cutout/flap aur armrests ko sahi jagah align karein.",
+        "Slipcover me diye gaye straps ya tuck-in strips ko tightly set karein taaki pet ke koodne par cover baar-baar khiske nahi.",
+        "Pet ke baal jhadne ya kapde se saaf karne ke liye regularly dust off karein aur wash care label follow karein."
+      ],
+      "checkBeforeBuying": [
+        "Ye confirm zaroor karein ki aapke loveseat recliner me beech ka console hai aur size chart aapke sofa se match karta hai.",
+        "Amazon listing me check karein ki ye variant waterproof ya water-resistant hai ya sirf pet/dirt cover.",
+        "Included pieces count (seat cover, console cover, armrest covers) aur strap design dekh lein.",
+        "Latest price, stock availability aur return policy Amazon product page par check karein."
+      ],
+      "faqs": [
+        {
+          "q": "Kya ye cover bina console wale 2-seater recliner par lag sakta hai?",
+          "a": "Ye model specially 'with Console' loveseat recliner ke liye banaya gaya hai. Agar aapke recliner me center console nahi hai, to standard 2-seater recliner cover zyada sahi fit hoga."
+        },
+        {
+          "q": "Pet cover se sofa ko kya fayda milta hai?",
+          "a": "Pet cover sofa ki original upholstery par ek protective layer banata hai, jisse dogs ya cats ke baal, dhool aur daily wear seedha sofa ke fabric par nahi lagta aur safai aasan ho jati hai."
+        },
+        {
+          "q": "Kya TAOCOCO Ink Black Loveseat Cover waterproof hai?",
+          "a": "Product title me pet cover aur console compatibility mention hai. Waterproof ya spill-resistant feature confirm karne ke liye hamesha Amazon product description aur specifications section zaroor padhein."
+        },
+        {
+          "q": "Iska exact price aur delivery time kaise pata karein?",
+          "a": "Price aur offers regular basis par badalte hain. Sahi price, pin-code delivery date aur verified buyer reviews dekhne ke liye upar ya neeche diye gaye 'Amazon par dekho' button par click karein."
+        }
+      ],
+      "dateAdded": "2026-12-24"
+    }
+  ]
+}

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://adarshchauhan095.github.io/my-budget-deal-99/sitemap.xml

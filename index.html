@@ -1,205 +1,197 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-IN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="My Budget Deal 99 discovers useful, affordable gadgets, everyday products and smart budget finds.">
-  <meta name="theme-color" content="#0b0d12">
-  <title>My Budget Deal 99 | Useful Finds. Smart Spending.</title>
-  <style>
-    :root{
-      --bg:#08090c; --panel:#11141a; --panel2:#171b23; --text:#f7f8fb;
-      --muted:#a8afbd; --yellow:#ffd21c; --red:#ff3b30; --line:#272c36;
-      --max:1120px; --radius:22px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:
-      radial-gradient(circle at 85% 0%,rgba(255,210,28,.13),transparent 28rem),
-      radial-gradient(circle at 0% 35%,rgba(255,59,48,.09),transparent 24rem),
-      var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(calc(100% - 36px),var(--max));margin:auto}
-    header{position:sticky;top:0;z-index:20;background:rgba(8,9,12,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
-    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.5px}
-    .brand img{width:42px;height:42px;object-fit:contain}
-    .brand span{font-size:18px}
-    .navlinks{display:flex;gap:22px;color:#cbd0da;font-size:14px;font-weight:700}
-    .navlinks a:hover{color:var(--yellow)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 18px;font-weight:900;cursor:pointer}
-    .btn-yellow{background:var(--yellow);color:#111}
-    .btn-outline{border:1px solid #3a404c;color:#fff;background:transparent}
-    .hero{padding:78px 0 58px}
-    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}
-    .eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #353b47;background:#10131a;padding:7px 11px;border-radius:999px;color:#e8ebf0;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
-    .dot{width:7px;height:7px;background:var(--red);border-radius:50%;box-shadow:0 0 14px var(--red)}
-    h1{font-size:clamp(42px,6vw,74px);line-height:.98;letter-spacing:-3px;margin:20px 0}
-    h1 span{color:var(--yellow)}
-    .lead{font-size:18px;color:var(--muted);max-width:650px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-    .hero-card{background:linear-gradient(145deg,#171a22,#0e1015);border:1px solid var(--line);border-radius:30px;padding:24px;box-shadow:0 24px 80px rgba(0,0,0,.35);position:relative;overflow:hidden}
-    .hero-card:after{content:"";position:absolute;inset:auto -40px -70px auto;width:180px;height:180px;border-radius:50%;background:rgba(255,210,28,.14);filter:blur(8px)}
-    .hero-card img{display:block;width:min(100%,360px);margin:auto;filter:drop-shadow(0 24px 24px rgba(0,0,0,.4))}
-    section{padding:72px 0}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:25px}
-    h2{font-size:clamp(30px,4vw,46px);letter-spacing:-1.8px;line-height:1.05;margin:0}
-    .section-head p{color:var(--muted);max-width:520px;margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .card{background:linear-gradient(145deg,var(--panel),#0d0f14);border:1px solid var(--line);border-radius:var(--radius);padding:23px;transition:.2s transform,.2s border-color}
-    .card:hover{transform:translateY(-3px);border-color:#4a505d}
-    .icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#20242d;font-size:23px;margin-bottom:18px}
-    .card h3{margin:0 0 8px;font-size:19px}
-    .card p{margin:0;color:var(--muted);font-size:14px}
-    .guide{min-height:175px}
-    .tag{display:inline-block;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#151515;background:var(--yellow);padding:5px 8px;border-radius:7px;margin-bottom:13px}
-    .guide h3{font-size:18px}
-    .disclosure{background:#0f1218;border:1px solid #303642;border-radius:24px;padding:26px}
-    .disclosure strong{color:var(--yellow)}
-    .social{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;background:linear-gradient(135deg,#171a22,#101217);border:1px solid var(--line);border-radius:28px;padding:32px}
-    .social p{color:var(--muted);margin:8px 0 0}
-    footer{border-top:1px solid var(--line);padding:35px 0 50px;color:#8f97a5;font-size:13px}
-    footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .small-links{display:flex;gap:18px;flex-wrap:wrap}
-    .small-links a:hover{color:#fff}
-    @media(max-width:820px){
-      .navlinks{display:none}
-      .hero{padding-top:48px}
-      .hero-grid{grid-template-columns:1fr}
-      .hero-card{max-width:480px;margin:auto}
-      .grid{grid-template-columns:1fr 1fr}
-      .social{grid-template-columns:1fr}
-    }
-    @media(max-width:560px){
-      .wrap{width:min(calc(100% - 24px),var(--max))}
-      .grid{grid-template-columns:1fr}
-      h1{letter-spacing:-2px}
-      section{padding:52px 0}
-      .brand span{font-size:15px}
-      .brand img{width:36px;height:36px}
-    }
-  </style>
+  <title>My Budget Deal 99 – Useful Kitchen &amp; Home Amazon Deals India</title>
+  <meta name="description" content="My Budget Deal 99 par useful Amazon kitchen aur home products ki saaf Hinglish guide — electric chopper, waterproof sofa cover, recliner pet cover aur FAQ. Price Amazon par check karein.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://adarshchauhan095.github.io/my-budget-deal-99/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:site_name" content="My Budget Deal 99">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="My Budget Deal 99 – Useful Kitchen &amp; Home Amazon Deals India">
+  <meta property="og:description" content="My Budget Deal 99 par useful Amazon kitchen aur home products ki saaf Hinglish guide — electric chopper, waterproof sofa cover, recliner pet cover aur FAQ. Price Amazon par check karein.">
+  <meta property="og:url" content="https://adarshchauhan095.github.io/my-budget-deal-99/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="My Budget Deal 99 – Useful Kitchen &amp; Home Amazon Deals India">
+  <meta name="twitter:description" content="My Budget Deal 99 par useful Amazon kitchen aur home products ki saaf Hinglish guide — electric chopper, waterproof sofa cover, recliner pet cover aur FAQ. Price Amazon par check karein.">
+  <meta name="theme-color" content="#18181b">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "My Budget Deal 99",
+  "url": "https://adarshchauhan095.github.io/my-budget-deal-99/",
+  "description": "Useful Amazon kitchen aur home deals — honest Hindi+English guide bina fake price aur bina fake rating ke."
+}
+</script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <nav>
-      <a class="brand" href="#top" aria-label="My Budget Deal 99 home">
-        <img src="logo.png" alt="My Budget Deal 99 logo">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="disclosure-bar" role="note" aria-label="Affiliate disclosure">
+    <div class="container">
+      <p>#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.</p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#18181b"/><path d="M18 22h28l-3 26H21l-3-26z" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/><path d="M24 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="36" r="4.5" fill="#f59e0b"/></svg>
         <span>My Budget Deal 99</span>
       </a>
-      <div class="navlinks">
-        <a href="#about">About</a>
-        <a href="#categories">Categories</a>
-        <a href="#guides">Guides</a>
-        <a href="#disclosure">Disclosure</a>
-      </div>
-      <a class="btn btn-yellow" href="https://www.instagram.com/mybudgetdeal99?stkn=MXRhMDMxc2Q3cDF3bw%3D%3D&utm_source=qr" target="_blank" rel="noopener">Follow Us</a>
-    </nav>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="./" aria-current="page">All Deals</a><a href="category/kitchen/">Kitchen</a><a href="category/home/">Home</a><a href="about/">About</a><a href="contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+  <div class="container hero-inner">
+    <span class="eyebrow">My Budget Deal 99</span>
+    <h1>Kaam Ke Amazon Deals, Seedhi Hindi + English Guide</h1>
+    <p class="hero-lead">Pyaaz kaatne ki machine se lekar sofa cover waterproof options tak — har product ki saaf detail, fayde aur FAQ. Price aur stock hamesha Amazon par check karein.</p>
+    <div class="search-box" role="search">
+      <label class="sr-only" for="product-search">Products search karein</label>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="product-search" class="search-input" type="search" placeholder="Search: chopper, sofa cover, pet cover..." autocomplete="off">
+      <button id="search-clear" class="search-clear" type="button" aria-label="Search clear karein">&times;</button>
+    </div>
+    <div class="chip-row" role="group" aria-label="Category filters">
+      <button type="button" class="chip active" aria-pressed="true" data-filter-chip="all">All <span class="chip-count">(3)</span></button><button type="button" class="chip" aria-pressed="false" data-filter-chip="kitchen">Kitchen <span class="chip-count">(1)</span></button><button type="button" class="chip" aria-pressed="false" data-filter-chip="home">Home <span class="chip-count">(2)</span></button><button type="button" class="chip" aria-pressed="false" data-filter-chip="beauty">Beauty</button><button type="button" class="chip" aria-pressed="false" data-filter-chip="personal-care">Personal Care</button><button type="button" class="chip" aria-pressed="false" data-filter-chip="fashion">Fashion</button><button type="button" class="chip" aria-pressed="false" data-filter-chip="toys">Toys</button>
+    </div>
   </div>
-</header>
+</section>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow"><span class="dot"></span> Smart finds • Better spending</div>
-        <h1>Find it. <span>Compare it.</span><br>Buy smarter.</h1>
-        <p class="lead">My Budget Deal 99 discovers useful, affordable products and practical gadgets that can make everyday life easier — without wasting money.</p>
-        <div class="actions">
-          <a class="btn btn-yellow" href="#guides">Explore Our Guides</a>
-          <a class="btn btn-outline" href="https://youtube.com/@mybudgetdeal99?si=hGGl_YLn93roSoA4" target="_blank" rel="noopener">Watch on YouTube</a>
-        </div>
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Curated Products</h2>
+      <p id="result-count" class="result-count">3 products</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card" data-product-card data-category="kitchen" data-search="pigeon ultra fast electric chopper 400w 600ml pigeon kitchen 400w motor aur 600ml bowl ke saath pyaaz, lasun aur sabzi jaldi chop karein. pyaaz kaatne ki machine electric chopper vegetable chopper sabzi chopper lasun mirchi chopper pigeon 400w 600ml kitchen chopper">
+  <a class="card-visual card-visual--kitchen" href="products/pigeon-ultra-fast-electric-chopper-400w-600ml/" aria-label="Pigeon Ultra Fast Electric Chopper 400W 600ml details dekhein">
+    <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h10l-1 9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2L7 9Z"/><path d="M6 9h12"/><path d="M9 5h6l1 4H8l1-4Z"/><path d="M12 12v4"/></svg></span>
+    <span class="card-tag">400W • 600ml</span>
+  </a>
+  <div class="card-body">
+    <a class="badge badge--kitchen" href="category/kitchen/">Kitchen</a>
+    <h3 class="card-title"><a href="products/pigeon-ultra-fast-electric-chopper-400w-600ml/">Pigeon Ultra Fast Electric Chopper 400W 600ml</a></h3>
+    <p class="card-benefit">400W motor aur 600ml bowl ke saath pyaaz, lasun aur sabzi jaldi chop karein.</p>
+    <div class="card-actions">
+      <a class="btn btn-amazon" href="https://link.amazon/B0imZzfRz" target="_blank" rel="nofollow sponsored noopener">
+        <span>Amazon par dekho</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+      </a>
+      <a class="btn btn-secondary" href="products/pigeon-ultra-fast-electric-chopper-400w-600ml/">Details aur FAQ dekhein</a>
+      <p class="ad-note">#ad • Price &amp; availability Amazon par check karein.</p>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-product-card data-category="home" data-search="taococo polyester recliner slipcover waterproof 2 seater brown taococo home 2 seater recliner ko paani ke chhinte aur dhool se bachaye — waterproof brown cover. sofa cover waterproof recliner cover 2 seater recliner slipcover brown sofa protector polyester sofa cover taococo">
+  <a class="card-visual card-visual--home" href="products/taococo-polyester-recliner-slipcover-waterproof-2-seater-brown/" aria-label="TAOCOCO Polyester Recliner Slipcover Waterproof 2 Seater Brown details dekhein">
+    <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/><path d="M2 13a2 2 0 0 1 2 2v3h16v-3a2 2 0 1 1 4 0v2"/><path d="M5 18v2M19 18v2"/><path d="M7 13h10"/></svg></span>
+    <span class="card-tag">2 Seater • Waterproof</span>
+  </a>
+  <div class="card-body">
+    <a class="badge badge--home" href="category/home/">Home</a>
+    <h3 class="card-title"><a href="products/taococo-polyester-recliner-slipcover-waterproof-2-seater-brown/">TAOCOCO Polyester Recliner Slipcover Waterproof 2 Seater Brown</a></h3>
+    <p class="card-benefit">2 seater recliner ko paani ke chhinte aur dhool se bachaye — waterproof brown cover.</p>
+    <div class="card-actions">
+      <a class="btn btn-amazon" href="https://link.amazon/B0hrgRB87" target="_blank" rel="nofollow sponsored noopener">
+        <span>Amazon par dekho</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+      </a>
+      <a class="btn btn-secondary" href="products/taococo-polyester-recliner-slipcover-waterproof-2-seater-brown/">Details aur FAQ dekhein</a>
+      <p class="ad-note">#ad • Price &amp; availability Amazon par check karein.</p>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-product-card data-category="home" data-search="taococo loveseat recliner cover with console pet cover ink black taococo home console wale loveseat recliner ke liye ink black pet cover — baal aur dhool se safety. recliner cover with console loveseat recliner cover pet cover for sofa dog cat sofa cover ink black sofa cover taococo">
+  <a class="card-visual card-visual--home" href="products/taococo-loveseat-recliner-cover-with-console-pet-cover-ink-black/" aria-label="TAOCOCO Loveseat Recliner Cover with Console Pet Cover Ink Black details dekhein">
+    <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/><path d="M2 13a2 2 0 0 1 2 2v3h16v-3a2 2 0 1 1 4 0v2"/><path d="M5 18v2M19 18v2"/><path d="M7 13h10"/></svg></span>
+    <span class="card-tag">With Console • Pet Cover</span>
+  </a>
+  <div class="card-body">
+    <a class="badge badge--home" href="category/home/">Home</a>
+    <h3 class="card-title"><a href="products/taococo-loveseat-recliner-cover-with-console-pet-cover-ink-black/">TAOCOCO Loveseat Recliner Cover with Console Pet Cover Ink Black</a></h3>
+    <p class="card-benefit">Console wale loveseat recliner ke liye ink black pet cover — baal aur dhool se safety.</p>
+    <div class="card-actions">
+      <a class="btn btn-amazon" href="https://link.amazon/B0e4Pw32W" target="_blank" rel="nofollow sponsored noopener">
+        <span>Amazon par dekho</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+      </a>
+      <a class="btn btn-secondary" href="products/taococo-loveseat-recliner-cover-with-console-pet-cover-ink-black/">Details aur FAQ dekhein</a>
+      <p class="ad-note">#ad • Price &amp; availability Amazon par check karein.</p>
+    </div>
+  </div>
+</article>
+    </div>
+    <div id="empty-state" class="empty-state" hidden>
+      <h3 id="empty-title">Is category me abhi koi product listed nahi hai</h3>
+      <p id="empty-text">Abhi sirf verified active deals hi dikhai ja rahi hain.</p>
+      <button id="reset-filters" type="button" class="btn btn-secondary">Sabhi Products Dekhein</button>
+    </div>
+
+    <div class="trust-grid" aria-label="Hamari policy">
+      <div class="trust-card">
+        <h3>Koi Fixed Price Nahi</h3>
+        <p>Amazon par price aur offers roz badalte hain, isliye yahan purana ya galat price nahi likha jata.</p>
       </div>
-      <div class="hero-card">
-        <img src="logo.png" alt="My Budget Deal 99">
+      <div class="trust-card">
+        <h3>Koi Fake Rating Nahi</h3>
+        <p>Asli buyer reviews aur star ratings seedha Amazon product page par hi dekhein.</p>
+      </div>
+      <div class="trust-card">
+        <h3>Seedhe Official Links</h3>
+        <p>Har 'Amazon par dekho' button seedha official Amazon affiliate link par khulta hai.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+  </main>
 
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head">
-        <div><h2>What is My Budget Deal 99?</h2></div>
-        <p>We are building a content-first destination for people who want practical products, useful gadgets and budget-friendly buying ideas.</p>
-      </div>
-      <div class="card">
-        <p>Our goal is simple: research products, explain what they are useful for, highlight important things to consider before buying, and help readers make more informed purchasing decisions. We focus on value, usefulness and honest recommendations rather than simply promoting products.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="categories">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>What we cover</h2>
-        <p>Content will expand as the My Budget Deal 99 community grows.</p>
-      </div>
-      <div class="grid">
-        <article class="card"><div class="icon">💻</div><h3>Tech & Accessories</h3><p>Practical accessories, desk gadgets, device-care products and everyday tech.</p></article>
-        <article class="card"><div class="icon">🏠</div><h3>Home Finds</h3><p>Small products and clever tools designed to solve common household problems.</p></article>
-        <article class="card"><div class="icon">🚗</div><h3>Car Accessories</h3><p>Useful accessories and maintenance helpers for everyday drivers.</p></article>
-        <article class="card"><div class="icon">✈️</div><h3>Travel Essentials</h3><p>Compact, practical products that can make travel easier and more organised.</p></article>
-        <article class="card"><div class="icon">🍳</div><h3>Kitchen Helpers</h3><p>Simple tools and gadgets that save time or make everyday cooking easier.</p></article>
-        <article class="card"><div class="icon">🎯</div><h3>Problem Solvers</h3><p>Interesting products selected because they solve a specific everyday problem.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="guides">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Our buying guides</h2>
-        <p>Original, practical content designed to answer “Is this actually useful?” before you buy.</p>
-      </div>
-      <div class="grid">
-        <article class="card guide"><span class="tag">Tech</span><h3>How to choose a laptop & keyboard cleaning kit</h3><p>What to check in a cleaning kit, which tools are useful, and what to avoid.</p></article>
-        <article class="card guide"><span class="tag">Gadgets</span><h3>5 things to check before buying a budget gadget</h3><p>A simple checklist covering build quality, usefulness, compatibility and value.</p></article>
-        <article class="card guide"><span class="tag">Home</span><h3>Small products that solve everyday problems</h3><p>How to identify genuinely useful problem-solving products instead of impulse buys.</p></article>
-        <article class="card guide"><span class="tag">Travel</span><h3>How to build a practical travel kit on a budget</h3><p>Prioritise compact, reusable and genuinely useful travel essentials.</p></article>
-        <article class="card guide"><span class="tag">Tech</span><h3>Desk accessories worth considering</h3><p>A practical framework for deciding whether a desk gadget deserves your money.</p></article>
-        <article class="card guide"><span class="tag">Buying Tips</span><h3>Cheap vs. good value: what is the difference?</h3><p>Low price does not always mean good value. Here is how to think about it.</p></article>
-        <article class="card guide"><span class="tag">Home</span><h3>Before you buy a cleaning gadget</h3><p>Check the actual use case, included tools, durability and replacement needs.</p></article>
-        <article class="card guide"><span class="tag">Car</span><h3>How to evaluate a car accessory</h3><p>Look at compatibility, installation, safety and whether it solves a real need.</p></article>
-        <article class="card guide"><span class="tag">Smart Spending</span><h3>A simple budget-buying checklist</h3><p>Need, quality, alternatives, reviews and total cost — five things to consider.</p></article>
-        <article class="card guide"><span class="tag">Our Method</span><h3>How My Budget Deal 99 selects products</h3><p>We focus on usefulness, practical value and clear explanations rather than hype.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="disclosure">
-    <div class="wrap">
-      <div class="disclosure">
-        <h2>Affiliate Disclosure</h2>
-        <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
-        <p>Some product links on this website may be affiliate links. If you purchase through an eligible link, we may earn a commission at no additional cost to you. Product availability, pricing and offers can change, so please check the retailer's current information before purchasing.</p>
-        <p>My Budget Deal 99 is an independent content brand and is not owned, operated or endorsed by Amazon.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="social">
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
         <div>
-          <h2>Follow the finds</h2>
-          <p>Short product discoveries, useful gadgets and budget-friendly ideas.</p>
+          <div class="footer-brand">My Budget Deal 99</div>
+          <p class="footer-text">Roz ke kaam ke useful Amazon products — seedhi jaankari, bina fake price aur bina fake rating ke.</p>
         </div>
-        <a class="btn btn-yellow" href="https://www.instagram.com/mybudgetdeal99?stkn=MXRhMDMxc2Q3cDF3bw%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram @mybudgetdeal99</a>
+        <div>
+          <h3>Categories</h3>
+          <ul class="footer-links">
+            <li><a href="./">All Deals</a></li>
+            <li><a href="category/kitchen/">Kitchen</a></li>
+<li><a href="category/home/">Home</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Info</h3>
+          <ul class="footer-links">
+            <li><a href="about/">About</a></li>
+            <li><a href="privacy/">Privacy Policy</a></li>
+            <li><a href="contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow Us</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/mybudgetdeal99" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></li>
+            <li><a href="https://www.youtube.com/@MyBudgetDeal99" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg><span>YouTube</span></a></li>
+            <li><a href="https://t.me/budgetdeal99" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Telegram</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclosure">#ad - As an Amazon Associate I earn from qualifying purchases. Price aur availability Amazon par check karein.</p>
+        <p>&copy; 2026 My Budget Deal 99. Product names aur trademarks unke respective owners ke hain.</p>
       </div>
     </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <div>© 2026 My Budget Deal 99. All rights reserved.</div>
-    <div class="small-links">
-      <a href="#about">About</a>
-      <a href="#disclosure">Affiliate Disclosure</a>
-      <a href="mailto:contact@mybudgetdeal99.com">Contact</a>
-    </div>
-  </div>
-</footer>
+  </footer>
+  <script src="assets/app.js" defer></script>
 </body>
 </html>
