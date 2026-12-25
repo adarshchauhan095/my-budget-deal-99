@@ -474,7 +474,13 @@ def build_homepage(site: dict, products: list[dict], active_categories: list[dic
             for idx, p in enumerate(products, start=1)
         ],
     }
-    extra_head = json_ld_script(website_ld) + "\n  " + json_ld_script(item_list_ld)
+    verification_token = site.get("googleSiteVerification", "").strip()
+    verification_meta = (
+        f'<meta name="google-site-verification" content="{e(verification_token)}" />\n  '
+        if verification_token
+        else ""
+    )
+    extra_head = verification_meta + json_ld_script(website_ld) + "\n  " + json_ld_script(item_list_ld)
 
     body = f"""<section class="hero">
   <div class="container hero-grid">
