@@ -1,0 +1,42 @@
+name: Fix homepage counts (one-time)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update counts
+        run: |
+          python3 - <<'PY'
+          import re, collections
+          idx=open('index.html',encoding='utf-8').read()
+          cards=re.findall(r'<article class="product-card"[^>]*>',idx)
+          total=len(cards)
+          stores=collections.Counter(re.search(r'data-store="([^"]+)"',c).group(1) for c in cards)
+          cats=collections.Counter(re.search(r'data-category="([^"]+)"',c).group(1) for c in cards)
+          codes=re.findall(r'data-code="([A-Z]+-\d+)"',idx)
+          print(total,dict(stores),dict(cats),'codes',len(codes),len(set(codes)))
+          assert total==113 and len(codes)==60 and len(set(codes))==60
+          idx=re.sub(r'Browse \d+ handpicked','Browse '+str(total)+' handpicked',idx)
+          idx=re.sub(r'Browse All \d+ Picks','Browse All '+str(total)+' Picks',idx)
+          idx=re.sub(r'>53<','>'+str(total)+'<',idx)
+          idx=re.sub(r'All Categories \(\d+\)','All Categories ('+str(total)+')',idx)
+          idx=re.sub(r'Showing \d+ of \d+','Showing '+str(total)+' of '+str(total),idx)
+          for name,key in [('Amazon','amazon'),('Flipkart','flipkart'),('Ajio','ajio'),('Myntra','myntra')]:
+              idx=re.sub(name+r'\s*(?:·|&middot;)\s*\d+',name+' · '+str(stores[key]),idx)
+          for label,key in [('Fashion','fashion'),('Footwear','footwear'),('Watches &amp; Sunglasses','watches-sunglasses'),('Watches & Sunglasses','watches-sunglasses'),('Bags','bags'),('Beauty','beauty'),('Home &amp; Kitchen','home-kitchen'),('Home & Kitchen','home-kitchen')]:
+              idx=re.sub('('+re.escape(label)+r'.{0,120}?)\d+ items',lambda m:m.group(1)+str(cats[key])+' items',idx,count=1,flags=re.S)
+          open('index.html','w',encoding='utf-8').write(idx)
+          print('done')
+          PY
+      - name: Commit counts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/fix-counts.yml
+          git add index.html
+          git commit -m "Update homepage product counts to 113"
+          git push
