@@ -37,9 +37,10 @@ jobs:
               search=g(r'data-search="([^"]*)"',a)
               meta=re.sub(r'<[^>]+>','',g(r'deal-card__meta">(.*?)</p>',a))
               brand=html.unescape(meta.split('·')[-1].strip())
-              href=g(r'<h3><a href="([^"]+)"',a); title=g(r'<h3><a href="[^"]+">(.*?)</a>',a)
+              href=g(r'deal-card__cta" href="([^"]+)"',a) or g(r'<h3[^>]*><a href="([^"]+)"',a)
+              title=g(r'<h3[^>]*><a href="[^"]+"[^>]*>(.*?)</a>',a)
               desc=g(r'deal-card__desc">(.*?)</p>',a)
-              cta=g(r'deal-card__cta" href="[^"]+">(.*?)</a>',a,'Check price on '+store)
+              cta=g(r'deal-card__cta" href="[^"]+"[^>]*>(.*?)</a>',a,'Check price on '+store)
               assert code and store and href and title, (code,store,href,title)
               cs=catmap(cat); ss=slug(store)
               search=(search+' '+code.lower()+' '+code.lower().replace('-','')).strip()
@@ -59,7 +60,7 @@ jobs:
               depth+= 1 if t.group(0).startswith('<div') else -1
               if depth==0: pos=m.end()+t.start(); break
           assert pos
-          idx=idx[:pos]+'\n'.join(new)+'\n'+idx[pos:]
+          idx=idx[:pos]+chr(10).join(new)+chr(10)+idx[pos:]
           head=idx.split('</header>')[0]
           if 't.me/budgetdeal99' not in head:
               links=('<nav class="header-social" aria-label="Follow My Budget Deal 99" style="display:flex;gap:14px;flex-wrap:wrap;padding:8px 16px;font-size:14px">'
