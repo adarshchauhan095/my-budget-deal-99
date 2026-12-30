@@ -1,0 +1,100 @@
+name: Merge new deal cards (one-time)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge cards into homepage
+        run: |
+          python3 - <<'PY'
+          import re, html, collections
+          idx=open('index.html',encoding='utf-8').read()
+          src=open('site-cards.html',encoding='utf-8').read()
+          arts=re.findall(r'<article class="deal-card".*?</article>',src,re.S)
+          print('parsed cards',len(arts))
+          assert len(arts)==60, len(arts)
+          def g(p,s,d=''):
+              m=re.search(p,s,re.S); return m.group(1).strip() if m else d
+          def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+          def catmap(c):
+              c=c.lower()
+              if 'beauty' in c or 'baby' in c or 'personal care' in c: return 'beauty'
+              if 'footwear' in c or 'shoe' in c: return 'footwear'
+              if 'watch' in c or 'sunglass' in c or 'eyewear' in c: return 'watches-sunglasses'
+              if 'bag' in c: return 'bags'
+              if 'home' in c or 'kitchen' in c: return 'home-kitchen'
+              return 'fashion'
+          icons={'beauty':'🧴','footwear':'👟','watches-sunglasses':'⌚','bags':'👜','home-kitchen':'🏠','fashion':'👕'}
+          new=[]; codes=[]
+          for a in arts:
+              code=g(r'data-code="([^"]+)"',a); codes.append(code)
+              if 'data-code="'+code+'"' in idx: print('skip dup',code); continue
+              store=g(r'data-store="([^"]+)"',a); cat=g(r'data-category="([^"]+)"',a)
+              search=g(r'data-search="([^"]*)"',a)
+              meta=re.sub(r'<[^>]+>','',g(r'deal-card__meta">(.*?)</p>',a))
+              brand=html.unescape(meta.split('·')[-1].strip())
+              href=g(r'<h3><a href="([^"]+)"',a); title=g(r'<h3><a href="[^"]+">(.*?)</a>',a)
+              desc=g(r'deal-card__desc">(.*?)</p>',a)
+              cta=g(r'deal-card__cta" href="[^"]+">(.*?)</a>',a,'Check price on '+store)
+              assert code and store and href and title, (code,store,href,title)
+              cs=catmap(cat); ss=slug(store)
+              search=(search+' '+code.lower()+' '+code.lower().replace('-','')).strip()
+              card=('<article class="product-card" data-product-card id="'+code.lower()+'" data-code="'+code+'" data-name="'+title+' '+code+'" data-brand="'+html.escape(brand,quote=True)+'" data-store="'+ss+'" data-category="'+cs+'" data-search="'+search+'">'
+               '<div class="card-visual card-visual--'+cs+'"><div class="card-visual-top"><span class="store-badge store-badge--'+ss+'">'+store+'</span><span>#ad</span></div>'
+               '<span class="card-icon" aria-hidden="true">'+icons[cs]+'</span><span class="card-brand-watermark">'+html.escape(brand)+'</span></div>'
+               '<div class="card-body"><div class="card-meta-row"><span class="card-brand">'+html.escape(brand)+'</span><span>·</span><span>'+cat+'</span></div>'
+               '<h3 class="card-title"><a href="'+href+'" target="_blank" rel="sponsored nofollow noopener">'+title+'</a></h3>'
+               '<p>'+desc+'</p><p>Product code: <strong>'+code+'</strong></p>'
+               '<div class="card-actions"><a class="btn btn-primary" href="'+href+'" target="_blank" rel="sponsored nofollow noopener">'+cta+'</a></div>'
+               '<p class="card-ad-line">#ad · Affiliate link — check the live price on '+store+'.</p></div></article>')
+              new.append(card)
+          print('new cards',len(new),'codes',codes[0],codes[-1])
+          m=re.search(r'id="product-grid"[^>]*>',idx); assert m
+          depth=1; pos=None
+          for t in re.finditer(r'<div\b[^>]*>|</div>',idx[m.end():]):
+              depth+= 1 if t.group(0).startswith('<div') else -1
+              if depth==0: pos=m.end()+t.start(); break
+          assert pos
+          idx=idx[:pos]+'\n'.join(new)+'\n'+idx[pos:]
+          head=idx.split('</header>')[0]
+          if 't.me/budgetdeal99' not in head:
+              links=('<nav class="header-social" aria-label="Follow My Budget Deal 99" style="display:flex;gap:14px;flex-wrap:wrap;padding:8px 16px;font-size:14px">'
+               '<a href="https://t.me/budgetdeal99" target="_blank" rel="noopener">Telegram</a>'
+               '<a href="https://www.instagram.com/mybudgetdeal99/" target="_blank" rel="noopener">Instagram @mybudgetdeal99</a>'
+               '<a href="https://www.youtube.com/@MyBudgetDeal99" target="_blank" rel="noopener">YouTube @MyBudgetDeal99</a></nav>')
+              idx=idx.replace('</header>',links+'</header>',1)
+          cards=re.findall(r'<article class="product-card"[^>]*>',idx)
+          total=len(cards)
+          stores=collections.Counter(re.search(r'data-store="([^"]+)"',c).group(1) for c in cards)
+          cats=collections.Counter(re.search(r'data-category="([^"]+)"',c).group(1) for c in cards)
+          print('total',total,'stores',dict(stores),'cats',dict(cats))
+          idx=re.sub(r'Browse \d+ curated','Browse '+str(total)+' curated',idx)
+          idx=re.sub(r'\d+ curated picks',str(total)+' curated picks',idx)
+          idx=re.sub(r'All \(\d+\)','All ('+str(total)+')',idx)
+          for name,key in [('Amazon','amazon'),('Flipkart','flipkart'),('Ajio','ajio'),('Myntra','myntra')]:
+              idx=re.sub(name+r' \(\d+\)',name+' ('+str(stores.get(key,0))+')',idx)
+          for label,key in [('Fashion','fashion'),('Footwear','footwear'),('Bags','bags'),('Beauty','beauty')]:
+              idx=re.sub(label+r' \(\d+\)',label+' ('+str(cats.get(key,0))+')',idx)
+          idx=re.sub(r'(Watches (?:&amp;|&) Sunglasses) \(\d+\)',lambda m:m.group(1)+' ('+str(cats.get('watches-sunglasses',0))+')',idx)
+          idx=re.sub(r'(Home (?:&amp;|&) Kitchen) \(\d+\)',lambda m:m.group(1)+' ('+str(cats.get('home-kitchen',0))+')',idx)
+          for code in codes:
+              assert idx.count('data-code="'+code+'"')==1, code
+          assert 'images/' not in ''.join(new)
+          open('index.html','w',encoding='utf-8').write(idx)
+          sm=open('sitemap.xml',encoding='utf-8').read()
+          sm=re.sub(r'<lastmod>[^<]*</lastmod>','<lastmod>2026-12-30</lastmod>',sm,count=1)
+          open('sitemap.xml','w',encoding='utf-8').write(sm)
+          print('done')
+          PY
+      - name: Commit merged homepage
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q site-cards.html .github/workflows/merge-cards.yml
+          git add index.html sitemap.xml
+          git commit -m "Add 60 new deals (28-30 Dec), header social links, sitemap date"
+          git push
