@@ -20,3 +20,23 @@ input,select,textarea{padding:12px;border-radius:10px;border:1px solid #343a5e;b
 form .row{margin-bottom:12px}label{display:block;margin-bottom:5px;color:#c9cbe0;font-size:14px}
 table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px;border-bottom:1px solid #262c4d;text-align:left}
 .small{padding:6px 10px;border-radius:8px;border:0;cursor:pointer}.del{background:#e63946;color:#fff}.edit{background:#343a5e;color:#fff}
+
+/* Admin panel upgrade (31 Dec 2026) */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:18px 0}
+.stat{background:#171b31;border:1px solid #262c4d;border-radius:14px;padding:14px;text-align:center}
+.stat b{display:block;font-size:26px;color:#ffd166}.stat span{color:#a8abc4;font-size:13px}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 14px}
+.linkbox{background:#171b31;border:1px solid #262c4d;border-radius:14px;padding:14px 16px;margin:6px 0 16px}
+.linkbox summary{cursor:pointer;font-weight:700;color:#ffd166}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:14px 0 6px}
+.toolbar input[type=search]{flex:2;min-width:220px}
+.toolbar select{flex:1;min-width:130px;width:auto}
+.toolbar .datelabel{margin:0}.toolbar .datelabel input{width:auto;margin-top:5px}
+.smallbtn{padding:10px 16px}
+.pager{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.pager button:disabled{opacity:.4;cursor:default}.pgon{background:#ffd166;color:#191919;font-weight:800}
+.admintable td{vertical-align:top}.admintable .nowrap{white-space:nowrap}
+.admintable .links{min-width:180px}
+.lchip{display:inline-block;padding:3px 10px;margin:0 4px 6px 0;border-radius:999px;background:#262c4d;
+  color:#ffd166;font-size:12px;font-weight:700;text-decoration:none}
+.lchip:hover{background:#343a5e}

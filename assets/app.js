@@ -8,6 +8,9 @@ async function load(){
   ALL=products.filter(p=>p.status!=='hidden');
   const cats=[...new Set(ALL.map(p=>p.category).filter(Boolean))].sort();
   document.getElementById('cat').innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option>${c}</option>`).join('');
+  // Admin se "Website" link ?q=CODE ke saath aata hai — wahi product khule.
+  const qParam=new URLSearchParams(location.search).get('q');
+  if(qParam)document.getElementById('q').value=qParam;
   render();schema();
 }
 function render(){
