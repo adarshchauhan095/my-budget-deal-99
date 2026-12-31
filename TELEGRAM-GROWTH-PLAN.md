@@ -33,6 +33,32 @@ Growth is compounding: first 100 is slowest per subscriber, later phases snowbal
 - SEO/AEO/GEO: deals site pages titled with questions people ask AI/search (best budget X under Y in India, today Amazon offers), FAQ section, Telegram link on every page; Pinterest pins with keyword titles linking site; site linked from channel description/pinned.
 - Invite-link tracking: create separate Telegram invite links per source (IG, YT, site, WhatsApp) in channel settings to see which source actually brings subscribers. Double down on winner.
 
+
+## 7-10 Day Sprint (31 Dec 2026 - 9 Jan 2027) - updated 31 Dec
+Target: Telegram 2 -> 200-400 in 1-1.5 weeks is a stretch goal, NO guarantee. Realistic organic outcome depends on Shorts/Reels reach and forwards. Zero investment, no bot/paid/fake subs, no personal WhatsApp spam.
+
+Daily fixed routine (IST):
+- 11:00 AM + 7:00 PM: 1 Short each (already scheduled till 5 Jan). First 2 seconds = Hinglish hook (problem/question), on-screen product code, last 2 sec = Telegram + Subscribe CTA. Title = hook first, code at end, #ad #shorts. Pinned comment within 10 min of publish: Telegram join + subscribe line.
+- 12:00 PM: 1 single hero-deal Telegram post (hook + fayda + code + link + #ad + join/share CTA), forward-worthy, no prices.
+- 4:00 PM: 1 Pinterest pin (hero deal or channel pin), destination = Telegram or deals site.
+- 8:00-9:00 PM: Telegram digest (20 deals) + poll. Reply to every comment/DM.
+- Community post on YouTube every alternate day (poll/question + Telegram link).
+- IG reel same Short video (separate connector), caption first line = Telegram join.
+
+Day-wise focus:
+- 31 Dec (done): YT account switch verified @MyBudgetDeal99, community post live, pinned comments on all 4 live Shorts, channel About SEO + links, 3 hero Telegram posts, Pinterest channel pin. YT: 4 public Shorts, 10 scheduled (31 Dec 7PM - 5 Jan), 1,230 subs shown in Studio (verify daily).
+- 1 Jan: New Year sale angle hero deals; check AJ-016/MY-016/AMZ-018 pinned comments; Reddit rules check only (no self-promo where banned).
+- 2 Jan: Baby-care theme (AMZ-019/AJ-018 scheduled); forward hero post to 2-3 allowed discussion groups with different wording, value first.
+- 3 Jan: Fashion theme (AJ-019/AMZ-025); Pinterest 2 pins; community poll.
+- 4 Jan: Home/kitchen theme (AMZ-026/AMZ-027); review analytics: best hook/title pattern, repeat it.
+- 5 Jan: Last scheduled Short (AMZ-029 11AM) - schedule next 11 Shorts same day so pipeline never breaks.
+- 6-7 Jan: Sale/loot watch (Amazon/Flipkart/Myntra/Ajio), extra hero post only for genuine price drops. Cross-promo swap outreach to 5 small deals channels.
+- 8-9 Jan: Best-of-week roundup post (forward-friendly), subscriber count review vs 200-400 target, decide next sprint. No fake boosting if short of target - extend timeline honestly.
+
+Hooks bank (first 2 sec, Hinglish): Ye galti mat karo / Sirf code se milega / Baby ke liye ye try kiya? / Ghar ka ye kaam 2 minute me / Sale khatam hone se pehle dekho. Title format: Hook? Product fayda! CODE #ad #shorts
+
+Metrics daily 9:30 PM: Telegram subs, YT subs/views per Short, IG followers, Pinterest impressions, site clicks. Kill weak format after 3 tries, double down on best.
+
 ## Phase 3: 1,000 to 10,000 (months 6-15)
 - Sale-event war rooms: Prime Day, Great Indian Festival, Big Billion Days, EORS, Republic/Independence Day sales - hourly loot alerts those days only, pre-post join reminder 3 days before.
 - Bigger swaps (5k-50k channels), guest value posts in large groups with admin permission.
