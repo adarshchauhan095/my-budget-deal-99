@@ -1,245 +1,35 @@
-(function () {
-  "use strict";
-
-  // Mobile header store menu toggle
-  var navToggle = document.querySelector(".nav-toggle");
-  var headerStores = document.getElementById("header-stores");
-  if (navToggle && headerStores) {
-    navToggle.addEventListener("click", function () {
-      var isOpen = headerStores.classList.toggle("open");
-      navToggle.setAttribute("aria-expanded", String(isOpen));
-    });
+const cfg=window.DEALS_CONFIG;let ALL=[],platform='All';
+async function load(){
+  let products=null;
+  if(cfg.APPS_SCRIPT_URL){
+    try{const r=await fetch(cfg.APPS_SCRIPT_URL+'?action=products');const j=await r.json();if(j.ok)products=j.products;}catch(e){}
   }
-
-  // Header search works both on catalog pages (live filter) and subpages (redirects to home with ?q=)
-  var searchForm = document.getElementById("header-search-form");
-  var searchInput = document.getElementById("product-search");
-  var searchClear = document.getElementById("search-clear");
-  var grid = document.getElementById("product-grid");
-  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll("[data-product-card]")) : [];
-
-  if (searchForm && !cards.length) {
-    searchForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var q = searchInput ? searchInput.value.trim() : "";
-      var homeUrl = searchForm.getAttribute("data-home-url") || "./";
-      window.location.href = q ? homeUrl + "?q=" + encodeURIComponent(q) : homeUrl;
-    });
-    return;
-  }
-
-  if (!cards.length) {
-    return;
-  }
-
-  if (searchForm) {
-    searchForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      applyFilters();
-      var anchor = document.getElementById("catalog");
-      if (anchor) {
-        anchor.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    });
-  }
-
-  var categoryChips = Array.prototype.slice.call(document.querySelectorAll("[data-filter-category]"));
-  var storeChips = Array.prototype.slice.call(document.querySelectorAll("[data-filter-store]"));
-  var sortSelect = document.getElementById("sort-select");
-  var resultCount = document.getElementById("result-count");
-  var emptyState = document.getElementById("empty-state");
-  var emptyTitle = document.getElementById("empty-title");
-  var emptyText = document.getElementById("empty-text");
-  var resetBtn = document.getElementById("reset-filters");
-
-  var activeCategory = "all";
-  var activeStore = "all";
-
-  // Preserve original featured order
-  cards.forEach(function (card, idx) {
-    card.setAttribute("data-order", String(idx));
-  });
-
-  function updateHeaderStoreActive() {
-    if (!headerStores) return;
-    var links = headerStores.querySelectorAll("[data-header-store]");
-    Array.prototype.forEach.call(links, function (a) {
-      var st = a.getAttribute("data-header-store") || "";
-      a.classList.toggle("active", st === activeStore);
-    });
-  }
-
-  function applySort() {
-    if (!grid || !sortSelect) return;
-    var mode = sortSelect.value || "featured";
-    var sorted = cards.slice().sort(function (a, b) {
-      if (mode === "name-asc") {
-        return (a.getAttribute("data-name") || "").localeCompare(b.getAttribute("data-name") || "");
-      }
-      if (mode === "name-desc") {
-        return (b.getAttribute("data-name") || "").localeCompare(a.getAttribute("data-name") || "");
-      }
-      if (mode === "store") {
-        var sd = (a.getAttribute("data-store") || "").localeCompare(b.getAttribute("data-store") || "");
-        if (sd !== 0) return sd;
-        return (a.getAttribute("data-name") || "").localeCompare(b.getAttribute("data-name") || "");
-      }
-      if (mode === "brand") {
-        var bd = (a.getAttribute("data-brand") || "").localeCompare(b.getAttribute("data-brand") || "");
-        if (bd !== 0) return bd;
-        return (a.getAttribute("data-name") || "").localeCompare(b.getAttribute("data-name") || "");
-      }
-      return Number(a.getAttribute("data-order")) - Number(b.getAttribute("data-order"));
-    });
-    var frag = document.createDocumentFragment();
-    sorted.forEach(function (card) {
-      frag.appendChild(card);
-    });
-    grid.appendChild(frag);
-  }
-
-  function applyFilters() {
-    var query = searchInput ? searchInput.value.trim().toLowerCase() : "";
-    var visible = 0;
-
-    if (searchClear) {
-      searchClear.classList.toggle("visible", query.length > 0);
-    }
-
-    cards.forEach(function (card) {
-      var cat = card.getAttribute("data-category") || "";
-      var store = card.getAttribute("data-store") || "";
-      var haystack = (card.getAttribute("data-search") || "").toLowerCase();
-
-      var matchCat = activeCategory === "all" || cat === activeCategory;
-      var matchStore = activeStore === "all" || store === activeStore;
-      var matchQuery = !query || query.split(/\s+/).every(function (term) {
-        return haystack.indexOf(term) !== -1;
-      });
-
-      var show = matchCat && matchStore && matchQuery;
-      card.hidden = !show;
-      if (show) {
-        visible += 1;
-      }
-    });
-
-    if (resultCount) {
-      resultCount.textContent = "Showing " + visible + " of " + cards.length + (cards.length === 1 ? " product" : " products");
-    }
-
-    updateHeaderStoreActive();
-
-    if (emptyState) {
-      emptyState.hidden = visible > 0;
-      if (visible === 0 && emptyTitle && emptyText) {
-        emptyTitle.textContent = "No matching products found";
-        if (query) {
-          emptyText.textContent = 'No products matched "' + query + '" with the current filters. Try clearing your search or selecting All stores/categories.';
-        } else {
-          emptyText.textContent = "No products match the selected store and category combination. Reset filters to view all deals.";
-        }
-      }
-    }
-  }
-
-  function setCategory(slug) {
-    activeCategory = slug || "all";
-    categoryChips.forEach(function (chip) {
-      var isActive = chip.getAttribute("data-filter-category") === activeCategory;
-      chip.classList.toggle("active", isActive);
-      chip.setAttribute("aria-pressed", String(isActive));
-    });
-    applyFilters();
-  }
-
-  function setStore(slug) {
-    activeStore = slug || "all";
-    storeChips.forEach(function (chip) {
-      var isActive = chip.getAttribute("data-filter-store") === activeStore;
-      chip.classList.toggle("active", isActive);
-      chip.setAttribute("aria-pressed", String(isActive));
-    });
-    applyFilters();
-  }
-
-  categoryChips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      setCategory(chip.getAttribute("data-filter-category") || "all");
-    });
-  });
-
-  storeChips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      setStore(chip.getAttribute("data-filter-store") || "all");
-    });
-  });
-
-  // Intercept header store links on the homepage for instant client-side filtering
-  if (headerStores && categoryChips.length) {
-    var hLinks = headerStores.querySelectorAll("[data-header-store]");
-    Array.prototype.forEach.call(hLinks, function (link) {
-      link.addEventListener("click", function (e) {
-        var st = link.getAttribute("data-header-store") || "all";
-        if (st) {
-          e.preventDefault();
-          setStore(st);
-          var catalogEl = document.getElementById("catalog");
-          if (catalogEl) {
-            catalogEl.scrollIntoView({ behavior: "smooth", block: "start" });
-          }
-          headerStores.classList.remove("open");
-          if (navToggle) navToggle.setAttribute("aria-expanded", "false");
-        }
-      });
-    });
-  }
-
-  if (sortSelect) {
-    sortSelect.addEventListener("change", function () {
-      applySort();
-      applyFilters();
-    });
-  }
-
-  if (searchInput) {
-    searchInput.addEventListener("input", applyFilters);
-  }
-
-  if (searchClear && searchInput) {
-    searchClear.addEventListener("click", function () {
-      searchInput.value = "";
-      searchInput.focus();
-      applyFilters();
-    });
-  }
-
-  if (resetBtn) {
-    resetBtn.addEventListener("click", function () {
-      if (searchInput) searchInput.value = "";
-      if (sortSelect) sortSelect.value = "featured";
-      setCategory("all");
-      setStore("all");
-      applySort();
-    });
-  }
-
-  // Read optional URL params (?store=flipkart&category=fashion&q=puma)
-  try {
-    var params = new URLSearchParams(window.location.search);
-    var pStore = (params.get("store") || "").toLowerCase();
-    var pCat = (params.get("category") || "").toLowerCase();
-    var pQ = params.get("q") || "";
-    if (pQ && searchInput) searchInput.value = pQ;
-    if (pStore && storeChips.some(function (c) { return c.getAttribute("data-filter-store") === pStore; })) {
-      setStore(pStore);
-    }
-    if (pCat && categoryChips.some(function (c) { return c.getAttribute("data-filter-category") === pCat; })) {
-      setCategory(pCat);
-    }
-  } catch (err) {
-    // Ignore URLSearchParams issues on older browsers
-  }
-
-  applyFilters();
-})();
+  if(!products){const r=await fetch('data/products-fallback.json');products=(await r.json()).products;}
+  ALL=products.filter(p=>p.status!=='hidden');
+  const cats=[...new Set(ALL.map(p=>p.category).filter(Boolean))].sort();
+  document.getElementById('cat').innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option>${c}</option>`).join('');
+  render();schema();
+}
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase().replace('-','');
+  const cat=document.getElementById('cat').value;
+  const list=ALL.filter(p=>(platform==='All'||p.platform===platform)&&(!cat||p.category===cat)&&
+    (!q||(p.code+p.name+p.brand+p.keywords).toLowerCase().replace('-','').includes(q)));
+  document.getElementById('count').textContent=list.length+' deals showing';
+  document.getElementById('grid').innerHTML=list.map(p=>`<article class="card">
+    ${p.image?`<img src="${p.image}" alt="${p.name}" loading="lazy">`:''}
+    <span class="badge">${p.platform}</span><span class="badge">${p.category||''}</span>
+    <h3>${p.name}</h3><div class="muted">${p.brand||''}</div>
+    <div>Product code: <span class="code">${p.code}</span></div>
+    <a class="buy" href="${p.link}" target="_blank" rel="sponsored nofollow noopener">Check price on ${p.platform}</a>
+    <div class="muted" style="margin-top:8px">#ad · Affiliate link — live price site par dekho.</div></article>`).join('')
+    ||'<p class="muted">No deal found. Check the code — e.g. AMZ-001</p>';
+}
+function schema(){
+  const s={"@context":"https://schema.org","@type":"ItemList","name":"Daily Deals Worldwide - My Budget Deal 99",
+    "itemListElement":ALL.slice(0,50).map((p,i)=>({"@type":"ListItem","position":i+1,"item":{"@type":"Product","name":p.name,"sku":p.code,"brand":p.brand||undefined,"offers":{"@type":"Offer","url":p.link,"availability":"https://schema.org/InStock"}}}))};
+  const el=document.createElement('script');el.type='application/ld+json';el.textContent=JSON.stringify(s);document.head.appendChild(el);
+}
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');platform=c.dataset.p;render();});
+document.getElementById('q').oninput=render;document.getElementById('cat').onchange=render;
+load();
